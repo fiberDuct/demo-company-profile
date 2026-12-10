@@ -1,0 +1,20 @@
+{
+  "name": "company-profile",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "cms:index": "node scripts/build-cms-index.cjs",
+    "prebuild": "node scripts/build-cms-index.cjs",
+    "predev": "node scripts/build-cms-index.cjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^7.4.1"
+  }
+}

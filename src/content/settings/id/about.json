@@ -1,0 +1,135 @@
+{
+  "facilities": {
+    "eyebrow": "KUNJUNGI KAWASAN PABRIK SUZHOU",
+    "title": "Kemampuan Manufaktur Kami",
+    "description": "Operasi manufaktur terintegrasi penuh di atas lahan 20.000+ m² dengan 10+ lini ekstrusi presisi, 20+ mesin cetak injeksi otomatis, dan fasilitas perawatan cetakan mandiri."
+  },
+  "engineering_support": {
+    "eyebrow": "DUKUNGAN TEKNIS KOMPREHENSIF",
+    "title": "Dukungan Rekayasa Teknik Komprehensif untuk Proyek Anda",
+    "description": "Kirimkan denah jalur atau daftar kebutuhan komponen Anda untuk mendiskusikan ukuran saluran, jenis fitting, posisi drop outlet, dan braket penopang. Untuk perluasan pada sistem yang sudah terpasang, sertakan nomor model dan dimensi sambungannya.",
+    "image": "/images/Fiber-raceway-drawing-overview.webp",
+    "image_alt": "Gambar kerja teknik CAD fiber raceway dengan spesifikasi dimensi dan fitting",
+    "docs": [
+      {
+        "title": "Katalog Format PDF",
+        "desc": "Akses katalog produk lengkap kami untuk spesifikasi dimensi rinci, ukuran penampang, dan opsi fitting modular."
+      },
+      {
+        "title": "Gambar CAD 2D & Model 3D",
+        "desc": "Unduh model DWG/STEP untuk verifikasi spasial presisi, perhitungan jarak braket, dan perencanaan perutean BIM."
+      },
+      {
+        "title": "Lembar Data Material (TDS)",
+        "desc": "Dapatkan data teknis mendalam untuk setiap formulasi polimer, termasuk indeks ketahanan api, densitas asap, dan kekuatan mekanik."
+      }
+    ],
+    "closing": "Tim insinyur kami selalu siap membantu memberikan respons cepat untuk permintaan kustomisasi khusus dan verifikasi teknis."
+  },
+  "cases": {
+    "eyebrow": "PENYEBARAN PROYEK GLOBAL",
+    "title": "Dipercaya oleh Operator Telekomunikasi & Data Center Dunia",
+    "description": "Sistem kami telah terpasang di berbagai pusat data internasional, ruang peralatan telekomunikasi, dan infrastruktur komunikasi gedung bertingkat. Perencanaan rute kabel harus mencakup keseluruhan jalur: bentang lurus, perubahan arah horizontal/vertikal, percabangan cabang, titik drop ke rak, serta akses pemeliharaan berkala. Pilihlah fitting dan braket gantungan yang sesuai dengan kapasitas beban kabel dan ruang instalasi yang tersedia."
+  },
+  "meta": {
+    "title": "Tentang FIBER DUCT | 20+ Tahun Manufaktur Fiber Raceway",
+    "description": "Sedang Dalam Pengerjaan"
+  },
+  "materials": {
+    "eyebrow": "SPESIALISASI MATERIAL",
+    "title": "Sistem Fiber Raceway Berbahan PPO dan PC+ABS",
+    "intro": "Kami memproduksi sistem fiber raceway untuk perutean kabel serat optik berdensitas tinggi antara area distribusi, rak server, dan lemari kabinet. Rangkaian produk mencakup duct lurus dan komponen fitting presisi untuk belokan, percabangan, reduksi ukuran, serta titik keluar kabel. Pilihlah sistem berdasarkan dimensi struktural, desain sambungan, metode instalasi, dan sertifikasi pengujian terverifikasi—bukan hanya dari nama bahan semata.",
+    "image": "/images/Fiber-raceway-material-rjdslqirpmkd822m0z4bzn003ygie6engjhkfjmq2k.webp",
+    "image_alt": "Perbandingan karakteristik teknis material raceway PPO dan PC+ABS",
+    "items": [
+      {
+        "title": "Sistem Snap-Fit PPO",
+        "description": "Duct, cover, dan fitting dengan mekanisme sambungan snap-fit tanpa alat. Ketahanan panas tinggi (>105°C) dan performa Low-Smoke Zero-Halogen (LSZH) sempurna untuk ruang data center Tier IV dan hall komputasi AI.",
+        "link": "/id/ppo/"
+      },
+      {
+        "title": "Sistem PC+ABS",
+        "description": "Saluran duct modular berkekuatan benturan tinggi untuk rute kabel backbone. Desain sambungan baut kokoh, ketahanan api teruji UL94 V-0, dan ideal untuk bentang gantung panjang di ruang telekomunikasi.",
+        "link": "/id/pc-abs/"
+      }
+    ]
+  },
+  "manufacturing_support": {
+    "eyebrow": "PENGADAAN PROYEK & PESANAN ULANG",
+    "title": "Dukungan Manufaktur untuk Proyek dan Pesanan Ulang",
+    "description": "Pemesanan fiber raceway tidak hanya mencakup jalur atau saluran lurus. Penutup, komponen belokan, percabangan, outlet, serta aksesori pemasangan juga perlu dicantumkan dalam daftar kebutuhan. Kami membantu pelanggan memeriksa jumlah setiap item serta memisahkan komponen standar dari kebutuhan khusus (custom).\nUntuk pemesanan ulang, silakan bagikan model sebelumnya, gambar teknis, atau sampel yang telah disetujui agar kami dapat memeriksa spesifikasinya sebelum memberikan penawaran harga. Waktu produksi dan pengaturan pengiriman akan dikonfirmasi untuk setiap pesanan.",
+    "image": "/images/Zhongliang-fiber-raceway-annual-sales-2048x1152.webp",
+    "image_alt": "Grafik pertumbuhan penjualan dan kapasitas ekstrusi tahunan Fiber Duct"
+  },
+  "history": {
+    "eyebrow": "DUA DEKADE KEUNGGULAN",
+    "title": "Sejarah Fiber Duct",
+    "items": []
+  },
+  "certifications": {
+    "eyebrow": "JAMINAN MUTU & PENGUJIAN",
+    "title": "Jaminan Mutu dan Sertifikasi Industri",
+    "subtitle": "Sertifikasi yang Membangun Kepercayaan & Memenangkan Tender Proyek",
+    "description": "Mintalah dokumen mutu yang relevan dengan jenis material dan model yang Anda pilih. Periksa identifikasi produk, metode pengujian standar, rincian sampel uji, dan laporan hasil resmi terhadap spesifikasi proyek Anda. Laporan pengujian untuk satu jenis sampel tidak boleh dianggap mewakili seluruh lini produk. Pastikan kelengkapan dokumen yang berlaku sebelum persetujuan sampel atau pemesanan skala besar.",
+    "items": [
+      {
+        "title": "Sertifikasi ISO 9001:2015",
+        "description": "Memastikan seluruh proses manufaktur dan rantai mutu kami memenuhi standar manajemen kualitas internasional.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "Laporan Uji Performa Fiber Raceway PC-ABS",
+        "description": "Mencakup pengujian dimensi visual, defleksi lengkung, ketahanan benturan, kapasitas beban struktural, serta insulasi elektrikal.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "Laporan Uji Ketahanan Api & Fisik Polimer",
+        "description": "Mencakup verifikasi dimensi, defleksi beban gantung, ketahanan mekanis, dan pengujian karakteristik mudah terbakar untuk keselamatan operasional.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "20+ TAHUN KEUNGGULAN MANUFAKTUR",
+    "title": "Pabrik Fiber Raceway untuk Data Center dan Jaringan Telekomunikasi",
+    "description": "FIBER DUCT merupakan perusahaan yang mengkhususkan diri dalam menyediakan solusi cable tray dan raceway berkualitas tinggi untuk kabel Fiber Optic (FO) dan UTP, yang dirancang untuk kebutuhan data center, infrastruktur telekomunikasi, serta instalasi jaringan.\n\nProduk kami dirancang untuk mendukung sistem penataan jalur kabel yang efisien, instalasi yang rapi dan terorganisir, serta perlindungan kabel yang optimal. Dengan demikian, kami membantu menciptakan infrastruktur jaringan yang bersih, aman, dan tertata dengan baik.\n\nDengan komitmen terhadap kualitas, ketahanan, dan inovasi, FIBER DUCT menghadirkan solusi manajemen kabel yang praktis dan andal untuk mendukung kebutuhan konektivitas modern serta perkembangan infrastruktur yang terus meningkat.",
+    "button_text": "Lihat Fasilitas Produksi",
+    "button_link": "#facilities",
+    "image": "/uploads/building-under-construction-banner.png",
+    "image_alt": "Sedang Dalam Proses Pengerjaan"
+  },
+  "team": {
+    "eyebrow": "KEPEMIMPINAN TEKNIS & DUKUNGAN GLOBAL",
+    "title": "Tim Profesional Fiber Duct",
+    "items": [
+      {
+        "role": "R&D & Rekayasa Teknik",
+        "title": "12 Insinyur Senior",
+        "description": "Rata-rata 8+ tahun pengalaman dalam cetakan injeksi serat optik dan ilmu material polimer. Pemegang 3 paten fungsional dalam sistem snap-fit raceway. Berdedikasi penuh untuk kustomisasi dan bantuan CAD teknis.",
+        "icon": "chip"
+      },
+      {
+        "role": "Penjualan & Layanan Pelanggan",
+        "title": "Manajer Akun Global",
+        "description": "Tim multibahasa yang melayani klien di 30+ negara. Berpengalaman luas dalam pengadaan proyek data center dan telekomunikasi internasional. Respons cepat untuk penawaran formal dan koordinasi logistik.",
+        "icon": "support"
+      },
+      {
+        "role": "Kepemimpinan Perusahaan",
+        "title": "Para Veteran Industri",
+        "description": "Mantan direktur teknis infrastruktur telekomunikasi terkemuka dengan 20+ tahun keahlian manufaktur polimer. Memimpin strategi pertumbuhan berkelanjutan dan sertifikasi kepatuhan global (ISO, RoHS, UL94).",
+        "icon": "leadership"
+      }
+    ]
+  },
+  "stats": []
+}

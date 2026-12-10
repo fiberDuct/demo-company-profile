@@ -1,0 +1,13 @@
+---
+import PrivacyPage from "../../components/pages/PrivacyPage.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "id" } },
+    { params: { lang: "ko" } },
+  ];
+}
+
+const { lang } = Astro.params;
+---
+<PrivacyPage lang={lang} />

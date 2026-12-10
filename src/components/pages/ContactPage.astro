@@ -1,0 +1,389 @@
+---
+import "../../styles/contact.css";
+import MainLayout from "../../layouts/MainLayout.astro";
+import QuoteForm from "../QuoteForm.astro";
+import { getContactSettings, getSiteSettings, normalizeLang } from "../../utils/i18n";
+
+interface Props {
+  lang?: string;
+}
+
+const { lang: rawLang = "en" } = Astro.props;
+const lang = normalizeLang(rawLang);
+const contact = getContactSettings(lang);
+const site = getSiteSettings(lang);
+
+const {
+  meta,
+  hero,
+  complete_route,
+  workflow,
+  faq,
+  location,
+} = contact as any;
+
+// Global single source of truth from site.json (editable in Decap CMS Header/Footer/Topbar)
+const globalEmail = site.topbar?.email || "sales@fiber-raceway.com";
+const globalPhone = site.topbar?.phone || "+86 159 0615 5870";
+const rawPhoneDigits = globalPhone.replace(/[^\d]/g, "");
+const cleanTel = `tel:${globalPhone.replace(/[^\d+]/g, "")}`;
+const waUrl = `https://wa.me/${rawPhoneDigits}`;
+const globalAddress = location?.address || (site.footer as any)?.address || site.topbar?.address || "Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China";
+
+const successMessage =
+  lang === "id"
+    ? "Pesan Anda berhasil dikirim. Tim kami akan menghubungi Anda segera."
+    : lang === "ko"
+    ? "문의가 성공적으로 접수되었습니다. 담당자가 곧 연락드리겠습니다."
+    : "Thank you for reaching out. We will review your project and get back to you shortly.";
+---
+
+<MainLayout title={meta.title} description={meta.description} lang={lang}>
+  <div class="fr-contact-page">
+    <!-- 1. Hero Section (Planning Intro + Request a Quote Card) -->
+    <section class="fr-hero">
+      <div class="fr-inner fr-hero-grid">
+        <div>
+          <p class="fr-kicker">{hero.eyebrow}</p>
+          <h1>{hero.title}</h1>
+          <p class="fr-lead">{hero.description}</p>
+          {hero.bullet_points && (
+            <ul class="fr-benefits">
+              {hero.bullet_points.map((pt: string) => (
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>{pt}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+
+          <!-- Unified Contact List (driven by single source of truth) -->
+          <dl class="fr-contact-list">
+            <div>
+              <dt>{lang === "id" ? "Email" : lang === "ko" ? "이메일" : "Email"}</dt>
+              <dd>
+                <a href={`mailto:${globalEmail}`}>{globalEmail}</a>
+              </dd>
+            </div>
+            <div>
+              <dt>{lang === "id" ? "WhatsApp / Telepon" : lang === "ko" ? "WhatsApp / 전화" : "WhatsApp / Phone"}</dt>
+              <dd>
+                <a href={waUrl} target="_blank" rel="noopener noreferrer nofollow">{globalPhone}</a>
+                <a class="fr-call" href={cleanTel}>
+                  {lang === "id" ? `Telepon ${globalPhone}` : lang === "ko" ? `전화 문의 ${globalPhone}` : `Call ${globalPhone}`}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>{lang === "id" ? "Lokasi Pabrik" : lang === "ko" ? "공장 위치" : "Location"}</dt>
+              <dd>
+                <a href="#location">{globalAddress}</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Embedded Request a Quote Card -->
+        <QuoteForm lang={lang} />
+      </div>
+    </section>
+
+    <!-- 2. Capability / Complete Route Section -->
+    {complete_route && (
+      <section class="fr-capability" aria-label="Project discussion topics">
+        <div class="fr-inner">
+          <div class="fr-section-heading">
+            <div>
+              <p class="fr-kicker">{complete_route.eyebrow}</p>
+              <h2>{complete_route.title}</h2>
+            </div>
+            <p>{complete_route.description}</p>
+          </div>
+
+          <div class="fr-capability-grid">
+            <div class="fr-photos">
+              {complete_route.visual_cards?.map((vc: any) => (
+                <figure>
+                  <img
+                    class="fr-photo js-lightbox-trigger"
+                    src={vc.image}
+                    alt={vc.title}
+                    loading="lazy"
+                    decoding="async"
+                    data-full-img={vc.image}
+                    data-title={vc.title}
+                    data-spec={vc.spec}
+                    role="button"
+                    tabindex="0"
+                  />
+                  <figcaption>
+                    <strong>{vc.title}</strong>
+                    {vc.desc}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+
+            <div>
+              <ul class="fr-scenarios">
+                {complete_route.scenarios?.map((sc: any) => (
+                  <li>
+                    <h3>{sc.title}</h3>
+                    <p>{sc.desc}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
+
+    <!-- 3. Process Section (5 Numbered Steps) -->
+    {workflow && (
+      <section class="fr-process" aria-label="Fiber runner ordering process">
+        <div class="fr-inner">
+          <div class="fr-section-heading">
+            <div>
+              <p class="fr-kicker">{workflow.eyebrow}</p>
+              <h2>{workflow.title}</h2>
+            </div>
+            <p>{workflow.description}</p>
+          </div>
+
+          <ol class="fr-steps">
+            {workflow.steps?.map((st: any) => (
+              <li>
+                <span class="fr-number" aria-hidden="true">{st.number}</span>
+                <h3>{st.title}</h3>
+                <p>{st.description}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    <!-- 4. FAQ Section (Matched with HomePage Style: Sticky Header + Animated Chevron Accordion) -->
+    {faq && (
+      <div class="fr-faq-wrap" id="faq">
+        <section class="fr-inner fr-faq" aria-label="Before your first order">
+          <div class="fr-faq-grid">
+            <div class="fr-faq-intro">
+              <p class="fr-kicker">{faq.eyebrow}</p>
+              <h2>{faq.title}</h2>
+              <p>{faq.description}</p>
+              <div class="fr-compact-contacts">
+                <a href={`mailto:${globalEmail}`}>
+                  Email: {globalEmail}
+                </a>
+                <a href={waUrl} rel="noopener noreferrer nofollow" target="_blank">
+                  WhatsApp: {globalPhone}
+                </a>
+              </div>
+            </div>
+
+            <div class="fr-faq-list">
+              {faq.items?.map((item: any, idx: number) => (
+                <details class="faq-item" open={idx === 0}>
+                  <summary class="faq-question">
+                    <span class="faq-q-num">{String(idx + 1).padStart(2, "0")}</span>
+                    <span class="faq-q-text">{item.question}</span>
+                    <span class="faq-chevron" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path class="faq-icon-v" d="M9 4V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        <path class="faq-icon-h" d="M4 9H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                      </svg>
+                    </span>
+                  </summary>
+                  <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                      <p>{item.answer}</p>
+                      {item.cta_text && (
+                        <a href={item.cta_link || "#fr-inquiry"}>
+                          {item.cta_text}
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      </div>
+    )}
+
+    <!-- 5. Location Section & Placeholder Embed Map -->
+    {location && (
+      <>
+        <section class="fr-location" aria-label="Company location and contact details" id="location">
+          <div class="fr-inner fr-location-grid">
+            <div>
+              <p class="fr-kicker">{location.eyebrow}</p>
+              <h2>{location.title}</h2>
+              <address>{globalAddress}</address>
+              {location.note && <p>{location.note}</p>}
+            </div>
+
+            <div class="fr-compact-contacts">
+              <a href={`mailto:${globalEmail}`}>
+                Email: {globalEmail}
+              </a>
+              <a href={waUrl} rel="noopener noreferrer nofollow" target="_blank">
+                WhatsApp: {globalPhone}
+              </a>
+              <a href={cleanTel}>
+                Phone: {globalPhone}
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Placeholder Map Embed as requested -->
+        <div class="fr-map-section">
+          <div class="fr-map-inner">
+            <div class="fr-map-wrap">
+              <iframe
+                src={location.map_embed_url || "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6810.281934995254!2d120.45551188911556!3d31.41024197188613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35b3993758e096b1%3A0xf829df0af1a77c4b!2sBrother%20Industry%20Community!5e0!3m2!1sen!2sus!4v1772433009023!5m2!1sen!2sus"}
+                width="600"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Plant Location"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </>
+    )}
+  </div>
+
+  <script>
+    // FAQ Accordion animation matching HomePage
+    const initFaqAccordion = () => {
+      const items = Array.from(
+        document.querySelectorAll<HTMLDetailsElement>(".fr-faq-wrap details.faq-item")
+      );
+
+      const DURATION = 320;
+      const EASING = "cubic-bezier(0.2, 0.8, 0.2, 1)";
+      const animMap = new WeakMap<HTMLDetailsElement, Animation>();
+
+      const closeItem = (detail: HTMLDetailsElement) => {
+        const answer = detail.querySelector<HTMLElement>(".faq-answer");
+        const inner = detail.querySelector<HTMLElement>(".faq-answer-inner");
+        if (!answer || !inner || !detail.open) {
+          return;
+        }
+
+        const existingAnim = animMap.get(detail);
+        if (existingAnim) {
+          existingAnim.cancel();
+        }
+
+        const currentHeight = answer.getBoundingClientRect().height;
+
+        const anim = answer.animate(
+          [
+            { height: `${currentHeight}px` },
+            { height: "0px" },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        inner.animate(
+          [
+            { opacity: 1, transform: "translateY(0)" },
+            { opacity: 0, transform: "translateY(-4px)" },
+          ],
+          { duration: DURATION * 0.7, easing: "ease-in" }
+        );
+
+        animMap.set(detail, anim);
+
+        anim.onfinish = () => {
+          detail.open = false;
+          answer.style.height = "";
+          animMap.delete(detail);
+        };
+      };
+
+      const openItem = (detail: HTMLDetailsElement) => {
+        const answer = detail.querySelector<HTMLElement>(".faq-answer");
+        const inner = detail.querySelector<HTMLElement>(".faq-answer-inner");
+        if (!answer || !inner) {
+          return;
+        }
+
+        const existingAnim = animMap.get(detail);
+        if (existingAnim) {
+          existingAnim.cancel();
+        }
+
+        const startHeight = detail.open ? answer.getBoundingClientRect().height : 0;
+
+        if (!detail.open) {
+          answer.style.height = "0px";
+          detail.open = true;
+        }
+
+        const targetHeight = inner.getBoundingClientRect().height;
+
+        const anim = answer.animate(
+          [
+            { height: `${startHeight}px` },
+            { height: `${targetHeight}px` },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        inner.animate(
+          [
+            { opacity: 0, transform: "translateY(-4px)" },
+            { opacity: 1, transform: "translateY(0)" },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        animMap.set(detail, anim);
+
+        anim.onfinish = () => {
+          answer.style.height = "";
+          animMap.delete(detail);
+        };
+      };
+
+      items.forEach((item) => {
+        const summary = item.querySelector("summary");
+        if (!summary) return;
+
+        summary.addEventListener("click", (e) => {
+          e.preventDefault();
+
+          if (item.open) {
+            closeItem(item);
+          } else {
+            items.forEach((other) => {
+              if (other !== item && other.open) {
+                closeItem(other);
+              }
+            });
+            openItem(item);
+          }
+        });
+      });
+    };
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initFaqAccordion);
+    } else {
+      initFaqAccordion();
+    }
+  </script>
+</MainLayout>

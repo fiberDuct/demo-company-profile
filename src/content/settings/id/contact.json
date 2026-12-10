@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "title": "Hubungi Kami & Rencanakan Proyek | Fiber Duct",
+    "description": "Hubungi Fiber Duct untuk merencanakan proyek perutean fiber Anda. Ukuran saluran, fitting kustom, gambar CAD, permintaan sampel, dan penawaran langsung dari pabrik."
+  },
+  "hero": {
+    "eyebrow": "Hubungi Fiber Duct",
+    "title": "Mari rencanakan proyek fiber runner Anda.",
+    "description": "Daftar komponen (BOM), gambar denah rute, atau pertanyaan teknis instalasi—mulailah dari apa yang Anda miliki saat ini. Diskusikan kebutuhan Anda sebelum menentukan sistem atau memesan.",
+    "bullet_points": [
+      "Ukuran saluran duct, fitting belokan, dan kebutuhan gantungan bracket.",
+      "Warna kustom, lubang slot, logo cetak, dan persetujuan sampel fisik.",
+      "Penawaran harga pabrik, jadwal produksi, dan ruang lingkup pengiriman."
+    ],
+    "direct_contacts": [
+      {
+        "label": "Email",
+        "type": "email"
+      },
+      {
+        "label": "WhatsApp / Telepon",
+        "type": "phone"
+      },
+      {
+        "label": "Lokasi Pabrik",
+        "type": "location"
+      }
+    ],
+    "button_text": "Ceritakan proyek Anda kepada kami ↓"
+  },
+  "complete_route": {
+    "eyebrow": "Rute Anda. Kebutuhan Anda.",
+    "title": "Dari bagian individual hingga rute jalur lengkap.",
+    "description": "Diskusikan saluran dan sambungannya secara menyeluruh. Belokan, percabangan tee, drop outlet ke kabinet, dan gantungan penyangga semuanya perlu dimasukkan dalam ruang lingkup pasokan.",
+    "visual_cards": [
+      {
+        "title": "Saluran Fiber dengan Penutup (Cover)",
+        "desc": "Bagian lurus untuk jalur utama kabel fiber optik.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "spec": "Saluran Lurus PPO & PC-ABS"
+      },
+      {
+        "title": "Horizontal Tee (Cabang 3 Arah)",
+        "desc": "Fitting 3 arah untuk percabangan koneksi jalur.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "spec": "Sambungan Snap-Fit & Baut Presisi"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "Sudah memiliki daftar komponen (BOM)?",
+        "desc": "Kirimkan jumlah barang, ukuran dimensi saluran, persyaratan material, dan negara tujuan agar penawaran dapat dihitung berdasarkan lingkup pasokan yang pasti."
+      },
+      {
+        "title": "Memperluas rute jalur raceway yang sudah ada?",
+        "desc": "Bagikan model sistem eksisting, dimensi antarmuka, dan foto sambungan serta dudukannya. Diskusikan kecocokan koneksi sebelum memesan komponen baru."
+      },
+      {
+        "title": "Membutuhkan komponen kustom khusus?",
+        "desc": "Kirimkan gambar bertanda untuk letak lubang, slot keluar, atau modifikasi lainnya. Identifikasi dimensi, warna, dan fitur mana yang memerlukan persetujuan sampel sebelum produksi massal."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "Dari pertanyaan hingga pengiriman",
+    "title": "Pesanan proyek Anda, langkah demi langkah.",
+    "description": "Perjelas ruang lingkup, konfirmasi persetujuan teknis, dan sepakati ketentuan pengiriman. Gunakan langkah-langkah ini untuk merencanakan pesanan bersama tim pengadaan dan instalasi Anda.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Bagikan detail proyek Anda",
+        "description": "Kirimkan ukuran saluran, kuantitas, fitting belokan, dan pelabuhan tujuan. Sertakan gambar teknik jika ada komponen kustom."
+      },
+      {
+        "number": "02",
+        "title": "Tinjau penawaran resmi",
+        "description": "Periksa spesifikasi material, daftar komponen, harga pabrik, dan syarat pengiriman. Tanyakan item yang belum jelas sebelum persetujuan."
+      },
+      {
+        "number": "03",
+        "title": "Setujui pesanan (Approval)",
+        "description": "Konfirmasi gambar kerja CAD atau sampel fisik, lalu atur deposit 40% sebagai tanda jadi dimulainya proses produksi."
+      },
+      {
+        "number": "04",
+        "title": "Produksi & kontrol mutu",
+        "description": "Pemeriksaan produk sesuai standar persetujuan dan pengemasan dalam karton tebal beralas palet kayu kokoh."
+      },
+      {
+        "number": "05",
+        "title": "Atur pengiriman ekspor",
+        "description": "Selesaikan sisa pelunasan 60% sebelum kapal diberangkatkan, serta konfirmasi alamat penerima dan dokumen ekspor resmi."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Sebelum pesanan pertama Anda",
+    "title": "Awal yang lebih jelas untuk proyek Anda.",
+    "description": "Diskusikan sampel uji coba, kuantitas minimal, dan ekspektasi jadwal sebelum berkomitmen ke produksi massal. Untuk pesanan berjalan, sertakan nomor referensi pesanan Anda.",
+    "items": [
+      {
+        "question": "Bisakah saya meminta sampel sebelum pesanan dalam jumlah besar?",
+        "answer": "Beri tahu kami saluran dan fitting mana yang ingin Anda evaluasi, serta apakah Anda perlu memeriksa kecocokan sambungan, sistem penguncian penutup, atau ketahanan fisik. Kami akan mengatur pengiriman sampel cepat ke lokasi Anda.",
+        "cta_text": "Tanyakan tentang sampel →",
+        "cta_link": "#fr-inquiry"
+      },
+      {
+        "question": "Bagaimana cara mengonfirmasi jumlah pesanan minimum (MOQ)?",
+        "answer": "Kirimkan rincian perkiraan kuantitas per item (saluran lurus dan tipe fitting). Beritahukan jika membutuhkan warna kustom atau cetak logo khusus agar kami dapat memberikan konfirmasi MOQ yang fleksibel."
+      },
+      {
+        "question": "Apa yang harus dikonfirmasi mengenai waktu tunggu (lead time)?",
+        "answer": "Sertakan target tanggal tiba di lokasi proyek Anda. Tim kami akan memisahkan estimasi durasi produksi di pabrik dan waktu transit kargo laut/udara.",
+        "cta_text": "Diskusikan jadwal pengiriman →",
+        "cta_link": "#fr-inquiry"
+      },
+      {
+        "question": "Bagaimana ketentuan pembayaran yang berlaku?",
+        "answer": "Ketentuan pembayaran standar internasional kami adalah deposit 40% saat pesanan disetujui, dan pelunasan 60% sebelum barang dikirim dari pabrik."
+      },
+      {
+        "question": "Bagaimana produk dikemas untuk pengiriman luar negeri?",
+        "answer": "Produk dikemas dalam karton ekspor tebal berlapis pelindung, disusun rapi di atas palet kayu kokoh berstandar fumigasi ISPM-15, dan dibungkus stretch film tahan cuaca."
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "Fiber Duct",
+    "title": "Pabrik Berbasis di Suzhou, China.",
+    "address": "Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China",
+    "note": "Untuk kunjungan langsung ke pabrik, harap hubungi kami terlebih dahulu guna memastikan jadwal dan konfirmasi kedatangan.",
+    "map_embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6810.281934995254!2d120.45551188911556!3d31.41024197188613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35b3993758e096b1%3A0xf829df0af1a77c4b!2sBrother%20Industry%20Community!5e0!3m2!1sen!2sus!4v1772433009023!5m2!1sen!2sus"
+  },
+  "intro": {
+    "eyebrow": "BAGAIMANA KAMI DAPAT MEMBANTU?",
+    "title": "Beri Tahu Kami Kebutuhan Anda",
+    "description": "Baik Anda memerlukan komponen standar raceway maupun solusi khusus, bagikan informasi yang Anda miliki saat ini.",
+    "benefits": [
+      {
+        "number": "01",
+        "title": "Pemilihan Produk",
+        "description": "Beri tahu kami apakah Anda tertarik pada material PPO, PC-ABS, atau fitting khusus."
+      },
+      {
+        "number": "02",
+        "title": "Spesifikasi Proyek",
+        "description": "Sertakan dimensi, fitting, estimasi kuantitas, dan persyaratan pemasangan jika tersedia."
+      },
+      {
+        "number": "03",
+        "title": "Kebutuhan Penawaran",
+        "description": "Bagikan lokasi pengiriman dan target jadwal Anda untuk membantu penyusunan estimasi penawaran yang akurat."
+      }
+    ],
+    "help_title": "Belum yakin memilih material yang tepat?",
+    "help_text": "Jelaskan aplikasi dan kondisi ruangan Anda. Anda juga dapat meninjau halaman PPO dan PC-ABS kami sebelum mengirimkan permintaan."
+  },
+  "form": {
+    "name_label": "Nama Lengkap *",
+    "turnstile_site_key": "0x4AAAAAAFnxGmo7Dl9rYYRw",
+    "endpoint_url": "",
+    "eyebrow": "MULAI SEKARANG",
+    "country_placeholder": "Negara / Wilayah",
+    "country_label": "Negara / Wilayah *",
+    "success_message": "Pesan Anda berhasil dikirim. Tim kami akan menghubungi Anda segera.",
+    "intro": "Bagikan detail yang Anda ketahui. Anda dapat mengonfirmasi sisa spesifikasi selama diskusi.",
+    "project_placeholder": "Ceritakan dimensi, preferensi material (PPO atau PC-ABS), estimasi jumlah, dan jadwal proyek...",
+    "project_label": "Detail Proyek & Persyaratan Material *",
+    "email_placeholder": "Email Bisnis",
+    "email_label": "Email Bisnis *",
+    "company_placeholder": "Nama Perusahaan",
+    "required_note": "Kolom bertanda * wajib diisi.",
+    "company_label": "Nama Perusahaan *",
+    "notice_text": "Pengiriman penawaran belum tersedia saat ini.",
+    "next_steps_title": "Apa langkah selanjutnya?",
+    "next_steps_desc": "Tim teknik kami akan mengklarifikasi daftar produk, kebutuhan sampel, dan memberikan rincian penawaran harga pabrik.",
+    "title": "Permintaan Penawaran Harga",
+    "submit_button": "Kirim Permintaan Penawaran",
+    "message_placeholder": "Pesan proyek / rincian kebutuhan...",
+    "name_placeholder": "Nama Lengkap"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "topbar": {
+    "phone": "+62 821 3010 2358 (Robin)",
+    "email": "sales@fiber-duct.com",
+    "address": "Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503.",
+    "map_link": "https://www.google.com/maps/search/Graha+Surveyor+Indonesia,+Jl.+Gatot+Subroto+No.+Kav.+56,+Lantai+15+Suite+1503,+Desa%2FKelurahan+Kuningan+Timur,+Kec.+Setiabudi,+Kota+Adm.+Jakarta+Selatan,+Provinsi+DKI+Jakarta,+Kode+Pos:+12950/@-6.2392888,106.829815,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTEwOC4wIKXMDSoASAFQAw%3D%3D",
+    "search_label": "검색"
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/fiber-duct",
+    "linkedin_enabled": false,
+    "youtube": "https://www.youtube.com/@fiberduct",
+    "youtube_enabled": false,
+    "instagram": "https://www.instagram.com/fiberduct",
+    "instagram_enabled": false
+  },
+  "header": {
+    "logo_image": "/images/logo-fiber-duct.webp",
+    "logo_text": "FIBER DUCT",
+    "contact_text": "견적 요청 →",
+    "contact_text_mobile": "견적 요청 →",
+    "contact_link": "/ko/contact/",
+    "navigation": [
+      {
+        "label": "홈",
+        "url": "/ko/"
+      },
+      {
+        "label": "회사소개",
+        "url": "/ko/about/"
+      },
+      {
+        "label": "PPO",
+        "url": "/ko/ppo/"
+      },
+      {
+        "label": "PC-ABS",
+        "url": "/ko/pc-abs/"
+      },
+      {
+        "label": "블로그",
+        "url": "/ko/blog/"
+      }
+    ]
+  },
+  "footer": {
+    "quick_links_title": "솔루션",
+    "opening_hours_title": "운영 시간",
+    "opening_hours_text": "월요일 – 금요일:\n08:00 – 11:00 (WIB)\n13:00 – 17:00 (WIB)\n\n토요일 – 일요일:\n20:00 – 23:00 (WIB)",
+    "visit_title": "본사 및 제조 공장",
+    "copyright_text": "FIBER DUCT Systems Ltd. 판권 소유.",
+    "address": "Headquarters & plant\n\nHeadquarts : Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503, Desa/Kelurahan Kuningan Timur, Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta, Kode Pos: 12950\n\nPlant : Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China",
+    "terms_url": "/ko/terms/",
+    "privacy_url": "/ko/privacy/",
+    "contact_title": "직통 문의",
+    "terms_label": "이용약관",
+    "description": "하이퍼스케일 데이터 센터, 통신 중앙국사 및 미션 크리티컬 네트워크 시설을 위해 설계된 엔지니어링 광 레이스웨이 라우팅 채널 및 무할로겐 광케이블 경로 솔루션 분야의 선도적인 제조업체입니다.",
+    "privacy_label": "개인정보처리방침"
+  }
+}

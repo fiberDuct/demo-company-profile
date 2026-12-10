@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "title": "PVC & PC-ABS 광케이블 레이스웨이 시스템 | 직영 제조",
+    "description": "통신 및 데이터센터 프로젝트를 위한 경제적인 볼트 고정식 PVC & PC-ABS 광케이블 레이스웨이 시스템. 50-600mm 규격 제공, 우수한 난연성."
+  },
+  "hero": {
+    "eyebrow": "PVC & PC-ABS 광 레이스웨이 시스템",
+    "title": "PVC & PC-ABS 광 레이스웨이 시스템",
+    "description": "통신국사 및 데이터센터 환경을 위한 견고하고 경제적인 볼트 체결식 광케이블 레이스웨이 배선 시스템입니다.",
+    "image": "/images/Banner-16.webp",
+    "image_alt": "PVC and PC-ABS fiber raceway system banner",
+    "highlights": [
+      "GB/T2408-2008 FV-0 난연 등급",
+      "다양한 규격 폭 지원 (50–600mm)",
+      "견고한 볼트 체결 기계식 구조",
+      "공장 직접 공급 및 OEM 맞춤 제작"
+    ],
+    "catalog_pdf": "/documents/PVC-PCABS-Fiber-Raceway-Catalog.pdf",
+    "button_quote_text": "견적 문의하기",
+    "button_catalog_text": "카탈로그 다운로드"
+  },
+  "overview": {
+    "eyebrow": "20년 이상의 제조 경험을 보유한 직접 생산 전문 공장",
+    "title": "제품 개요 (Product Overview)",
+    "badge_text": "다양한 규격 옵션 ｜ 정밀 볼트 조립 ｜ 우수한 난연성",
+    "images": [
+      {
+        "src": "/images/pc-abs-fiber-raceway-scaled.webp",
+        "alt": "PC-ABS fiber raceway straight channel section"
+      },
+      {
+        "src": "/images/pvc-fiber-raceway-scaled.webp",
+        "alt": "PVC fiber raceway finished channel section"
+      },
+      {
+        "src": "/images/fiber-raceway-tee-scaled.webp",
+        "alt": "PVC and PC-ABS fiber raceway horizontal tee fitting"
+      },
+      {
+        "src": "/images/fiber-raceway-reducer-scaled.webp",
+        "alt": "Fiber raceway transition reducer fitting"
+      }
+    ],
+    "paragraphs": [
+      "PVC 및 PC-ABS 광케이블 레이스웨이 시스템은 통신실 및 데이터센터 환경에서 광케이블을 체계적이고 안전하게 배선하도록 설계되었습니다.",
+      "볼트와 너트를 활용한 기계식 고정 구조를 통해 영구 인프라 프로젝트에 필수적인 탁월한 기계적 지지력과 장기적 구조 안정성을 보장합니다.",
+      "50mm부터 600mm까지 다양한 폭 규격을 갖추고 있어 소규모 분기 배선부터 대용량 백본 트렁크 시스템까지 유연하게 대응합니다.",
+      "엄격한 품질 관리 표준에 따라 제조되어 GB/T2408-2008 FV-0 난연 요건을 충족하며, 경제성과 신뢰성을 동시에 요구하는 대규모 네트워크 인프라에 널리 채택되고 있습니다."
+    ]
+  },
+  "material_table": {
+    "eyebrow": "광 레이스웨이 소재 옵션 비교",
+    "title": "PVC, PVC+ABS 및 PC+ABS 소재 특성 비교",
+    "description": "참고: PVC는 LSZH 규격이 아닙니다. PVC+ABS는 저연 특성을 제공할 수 있으나 무할로겐이 아닙니다. PC+ABS 및 PPO는 LSZH 요건을 완벽히 충족합니다.",
+    "headers": [
+      "구분 항목",
+      "PVC",
+      "PVC+ABS",
+      "PC+ABS"
+    ],
+    "rows": [
+      [
+        "Material Type",
+        "Polyvinyl Chloride",
+        "PVC + ABS Blend",
+        "Polycarbonate + ABS Blend"
+      ],
+      [
+        "Flame Rating",
+        "UL94 V-0 / V-1 (Optional)",
+        "UL94 V-0 (Optional)",
+        "UL94 V-0 (Optional)"
+      ],
+      [
+        "Operating Temperature",
+        "-10°C ~ +60°C",
+        "-15°C ~ +75°C",
+        "-20°C ~ +90°C"
+      ],
+      [
+        "Impact Resistance",
+        "Medium",
+        "Medium-High",
+        "High"
+      ],
+      [
+        "Mechanical Strength",
+        "Standard",
+        "Standard-Plus",
+        "High"
+      ],
+      [
+        "Low Smoke",
+        "Optional",
+        "Possible",
+        "Yes"
+      ],
+      [
+        "Halogen Free",
+        "No",
+        "No",
+        "Yes"
+      ],
+      [
+        "Application",
+        "Standard Indoor Cabling",
+        "Commercial / Indoor Cabling",
+        "Data Center / Telecom"
+      ]
+    ],
+    "note_html": "<strong>참고:</strong> PVC는 LSZH 규격이 <strong>아닙니다</strong>. PVC+ABS는 저연 특성을 제공할 수 있으나 무할로겐이 <strong>아닙니다</strong>. PC+ABS 및 PPO는 LSZH 요건을 완벽히 충족합니다. <span class=\"material-note-price\">가격: <span class=\"tag-pvc\">PVC</span> &lt; <span class=\"tag-pvc-abs\">PVC+ABS</span> &lt; <span class=\"tag-pc-abs\">PC+ABS</span></span>"
+  },
+  "capacity_table": {
+    "eyebrow": "케이블 수용 용량 기준",
+    "title": "케이블 수용 용량 기준표 (Cable Capacity Reference)",
+    "description": "최대 케이블 수용량은 케이블 외피 구조 및 현장 포설 조건에 따라 달라질 수 있습니다.",
+    "headers": [
+      "트레이 규격",
+      "1.6mm",
+      "2.0mm",
+      "3.0mm",
+      "5.2mm",
+      "6.1mm"
+    ],
+    "tables": [
+      {
+        "rate": "충전율 50% (50% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "650",
+            "450",
+            "200",
+            "60",
+            "40"
+          ],
+          [
+            "120×100",
+            "2300",
+            "1450",
+            "650",
+            "200",
+            "135"
+          ],
+          [
+            "150×100",
+            "2900",
+            "1850",
+            "800",
+            "250",
+            "175"
+          ],
+          [
+            "240×100",
+            "4750",
+            "2900",
+            "1300",
+            "425",
+            "300"
+          ],
+          [
+            "300×100",
+            "5850",
+            "3750",
+            "1650",
+            "550",
+            "380"
+          ],
+          [
+            "360×100",
+            "7000",
+            "4350",
+            "1950",
+            "650",
+            "460"
+          ],
+          [
+            "600×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ]
+        ]
+      },
+      {
+        "rate": "충전율 75% (75% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "975",
+            "675",
+            "300",
+            "90",
+            "60"
+          ],
+          [
+            "120×100",
+            "3450",
+            "2175",
+            "975",
+            "300",
+            "200"
+          ],
+          [
+            "150×100",
+            "4350",
+            "2775",
+            "1200",
+            "375",
+            "260"
+          ],
+          [
+            "240×100",
+            "6975",
+            "4350",
+            "1950",
+            "630",
+            "450"
+          ],
+          [
+            "300×100",
+            "8775",
+            "5625",
+            "2475",
+            "825",
+            "570"
+          ],
+          [
+            "360×100",
+            "10500",
+            "6525",
+            "2925",
+            "975",
+            "690"
+          ],
+          [
+            "600×100",
+            "17550",
+            "11250",
+            "4950",
+            "1650",
+            "1140"
+          ]
+        ]
+      },
+      {
+        "rate": "충전율 100% (100% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "1300",
+            "900",
+            "400",
+            "120",
+            "80"
+          ],
+          [
+            "120×100",
+            "4600",
+            "2900",
+            "1300",
+            "400",
+            "270"
+          ],
+          [
+            "150×100",
+            "5800",
+            "3700",
+            "1600",
+            "500",
+            "350"
+          ],
+          [
+            "240×100",
+            "9300",
+            "5800",
+            "2600",
+            "850",
+            "600"
+          ],
+          [
+            "300×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ],
+          [
+            "360×100",
+            "14000",
+            "8700",
+            "3900",
+            "1300",
+            "920"
+          ],
+          [
+            "600×100",
+            "23400",
+            "15000",
+            "6600",
+            "2200",
+            "1520"
+          ]
+        ]
+      }
+    ]
+  },
+  "load_table": {
+    "eyebrow": "하중 지지 성능 시험",
+    "title": "하중 지지 성능 시험 결과 (Load-Bearing Performance)",
+    "description": "표준 시공 조건에서 엄격한 하중 시험을 거쳤습니다. 하중 제거 후 트레이는 영구 변형 없이 원래 형상으로 복원됩니다. 처짐 기준: ≤ L/200 및 ≤ 7mm.",
+    "headers": [
+      "구분 항목",
+      "60×60",
+      "120×100",
+      "150×100",
+      "240×100",
+      "300×100",
+      "360×100",
+      "600×100"
+    ],
+    "groups": [
+      {
+        "span": "지지 간격 1000mm (Span 1000mm)",
+        "tag": "span-1000",
+        "rows": [
+          [
+            "허용 하중 (kg)",
+            "25 kg",
+            "45 kg",
+            "55 kg",
+            "90 kg",
+            "110 kg",
+            "130 kg",
+            "200 kg"
+          ],
+          [
+            "최대 처짐 (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "지지 간격 1500mm (Span 1500mm)",
+        "tag": "span-1500",
+        "rows": [
+          [
+            "허용 하중 (kg)",
+            "15 kg",
+            "30 kg",
+            "38 kg",
+            "60 kg",
+            "75 kg",
+            "90 kg",
+            "140 kg"
+          ],
+          [
+            "최대 처짐 (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "지지 간격 2000mm (Span 2000mm)",
+        "tag": "span-2000",
+        "rows": [
+          [
+            "허용 하중 (kg)",
+            "8 kg",
+            "18 kg",
+            "25 kg",
+            "40 kg",
+            "50 kg",
+            "60 kg",
+            "95 kg"
+          ],
+          [
+            "최대 처짐 (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "eyebrow": "시스템 부속품 일체",
+    "title": "볼트 체결식 시스템 부속품",
+    "description": "통신국사 및 현대 데이터센터의 모든 배선 시나리오를 완벽하게 지원하는 정밀 부속품 모듈입니다.",
+    "items": [
+      {
+        "title": "Fiber Raceway with Cover",
+        "spec": "120/240/300/360/600mm",
+        "image": "/images/Fiber-Raceway-with-Cover.webp",
+        "category": "Main Channel",
+        "video": "/videos/Fiber_Raceway_System_Installation.mp4"
+      },
+      {
+        "title": "Horizontal Elbow 90 Deg",
+        "spec": "Smooth R30 Direction Change",
+        "image": "/images/Horizontal-Elbow-90-deg.webp",
+        "category": "Turn Fitting",
+        "video": "/videos/PPO_90_Snap_Assembly_Trial.mp4"
+      },
+      {
+        "title": "Horizontal Tee",
+        "spec": "3-Way Distribution Junction",
+        "image": "/images/Horizontal-Tee.webp",
+        "category": "Branch Fitting",
+        "video": "/videos/PPO_220_Tee_Assembly.mp4"
+      },
+      {
+        "title": "Horizontal Cross",
+        "spec": "4-Way Optical Interconnect",
+        "image": "/images/Horizontal-Cross.webp",
+        "category": "Cross Fitting",
+        "video": "/videos/PPO_220_Cross_Assembly.mp4"
+      },
+      {
+        "title": "Reducer",
+        "spec": "Channel Transition Adapter",
+        "image": "/images/Reducer.webp",
+        "category": "Adapter",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Upward)",
+        "spec": "Vertical Elevation Rise",
+        "image": "/images/Vertical-Elbow-Upward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Downward)",
+        "spec": "Vertical Drop Route",
+        "image": "/images/Vertical-Elbow-Downward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Down_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Adjustable Fiber Drop Outlet",
+        "spec": "Direct Server Rack Exit",
+        "image": "/images/Adjustable-Fiber-Drop-Outlet.webp",
+        "category": "Drop Fitting",
+        "video": "/videos/PPO_Removable_Outlet_Assembly_v3.mp4"
+      },
+      {
+        "title": "End Cap",
+        "spec": "Channel Closure & Dust Protection",
+        "image": "/images/End-Cap.webp",
+        "category": "Termination"
+      },
+      {
+        "title": "End Cap Outlet",
+        "spec": "End Terminal Exit Drop",
+        "image": "/images/Drop-out-Outlet.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Flared Outlet",
+        "spec": "Gentle Radius Cable Discharge",
+        "image": "/images/Flared-Outlet.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Flexible Conduit",
+        "spec": "50mm Corrugated Protective Tubing",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Conduit Tube"
+      },
+      {
+        "title": "Support System",
+        "spec": "Suspension & Bracket Bracing",
+        "image": "/images/Support-System.webp",
+        "category": "Mounting Bracket"
+      },
+      {
+        "title": "Bolts & Nuts",
+        "spec": "Corrosion-Resistant Fasteners",
+        "image": "/images/Bolts-Nuts.webp",
+        "category": "Hardware"
+      },
+      {
+        "title": "Cover Fixing Clip",
+        "spec": "Secure Snap Clamp Closure",
+        "image": "/images/Cover-Fixing-Clip.webp",
+        "category": "Fastener"
+      },
+      {
+        "title": "Cable Clip",
+        "spec": "Fiber Patch Organizing Clip",
+        "image": "/images/Cable-Clip.webp",
+        "category": "Cable Retainer"
+      }
+    ]
+  },
+  "installation_system": {
+    "eyebrow": "기계식 체결 설치 기술",
+    "title": "볼트 조립식 설치 시스템",
+    "description": "표준화된 볼트-너트 체결 방식을 채택하여 장경간 설치에서도 흔들림 없는 완벽한 구조적 안정성을 제공합니다.",
+    "video": "/videos/Fiber_Raceway_System_Installation.mp4",
+    "cards": [
+      {
+        "title": "기계식 볼트 체결 구조",
+        "description": "모든 PVC 및 PC+ABS 레이스웨이 섹션과 부속품은 볼트와 너트로 결합되어 견고한 구조적 내구성을 발휘합니다."
+      },
+      {
+        "title": "고하중 구조 안정성",
+        "description": "볼트 결합 방식은 하중 지지력을 강화하여 장경간 설치 구간에서도 처짐 없이 안정성을 유지합니다."
+      },
+      {
+        "title": "정밀 모듈식 조립",
+        "description": "규격화된 트레이 섹션과 부속품이 정밀하게 일치하여 시스템 전체의 무결성을 보장합니다."
+      },
+      {
+        "title": "안전한 커버 고정",
+        "description": "전용 클립으로 커버를 견고히 고정하여 이탈을 방지하고 장기적으로 광케이블을 완벽히 보호합니다."
+      }
+    ]
+  },
+  "structural_strength": {
+    "eyebrow": "우수한 기계적 신뢰성",
+    "title": "구조적 강도 검증",
+    "description": "엄격한 하중 및 충격 시험을 통해 광케이블의 무손실 전송과 구조적 안전성을 완벽히 입증했습니다.",
+    "youtube_embed": "https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2",
+    "cards": [
+      {
+        "title": "구조적 신뢰성",
+        "description": "PVC 및 PC+ABS 레이스웨이는 높은 기계적 응력 하에서도 형상 변형 없이 구조적 무결성을 유지합니다."
+      },
+      {
+        "title": "우수한 압축 저항력",
+        "description": "무거운 외부 압력에도 균열이나 영구 변형 없이 원형과 지지력을 견고하게 유지합니다."
+      },
+      {
+        "title": "탁월한 내충격성",
+        "description": "고성능 폴리머 소재를 사용하여 운반 및 시공 현장에서 발생하는 우발적 충격을 효과적으로 흡수합니다."
+      },
+      {
+        "title": "장기 내구성 보장",
+        "description": "안정적인 화학적·물리적 특성을 바탕으로 데이터센터의 전체 수명 주기 동안 안정적인 성능을 발휘합니다."
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "맞춤형 OEM 제조",
+    "title": "광 레이스웨이 솔루션을 위한 맞춤형 OEM 제조",
+    "description": "ZhongLiang은 광 레이스웨이 시스템을 위한 포괄적인 OEM 맞춤형 서비스를 제공합니다. 효율적인 생산을 위해 금형은 표준화되어 있으나, 제품에 로고나 식별 마크를 직접 인쇄하여 브랜딩을 맞춤 구성할 수 있습니다. 당사 팀은 모든 맞춤 제작이 최고 품질 기준을 충족하도록 보장하여 프로젝트가 브랜드 가치와 납기를 모두 달성할 수 있도록 지원합니다.",
+    "items": [
+      {
+        "title": "맞춤 색상 (Custom Colors)",
+        "description": "기업 브랜딩 또는 프로젝트 사양에 맞추어 다양한 맞춤 색상을 선택할 수 있습니다.",
+        "image": "/images/Custom-Colors-1024x768.webp"
+      },
+      {
+        "title": "맞춤 타공 (Custom Perforations)",
+        "description": "필요에 따라 공기 순환 및 케이블 관리를 최적화할 수 있도록 타공 패턴을 맞춤 설계할 수 있습니다.",
+        "image": "/images/Custom-Perforations-1024x768.webp"
+      },
+      {
+        "title": "맞춤 인쇄 (Custom printing)",
+        "description": "광 레이스웨이 시스템에 귀사의 로고 또는 프로젝트 식별 기호를 직접 인쇄할 수 있습니다.",
+        "image": "/images/Custom-Logos-1024x768.webp"
+      }
+    ]
+  },
+  "certificates_section": {
+    "eyebrow": "인증 및 규격 준수",
+    "title": "공인 시험 성적서 및 인증 현황",
+    "description": "난연성, 환경 안전성 및 기계적 강도에 대해 국제 공인 시험 기관의 엄격한 검증을 완료했습니다.",
+    "features": [
+      {
+        "title": "ISO 9001 인증 생산 시스템",
+        "text": "생산 및 품질 관리의 전 과정이 ISO 9001 국제 품질경영시스템 표준에 따라 체계적으로 운영됩니다."
+      },
+      {
+        "title": "저연 및 환경 안전성 검증",
+        "text": "화재 시 연기 발생을 최소화하고 환경 유해성을 배제하기 위한 엄격한 소재 시험을 완료했습니다."
+      },
+      {
+        "title": "하중 지지 성능 시험 통과",
+        "text": "규정된 하중 조건에서 구조적 강도를 완벽히 검증하여 장기 설치 시 처짐과 붕괴를 예방합니다."
+      },
+      {
+        "title": "충격 저항 성능 시험",
+        "text": "운반 및 실제 시공 현장에서 발생할 수 있는 외력에 대비하여 우수한 내충격성을 입증했습니다."
+      },
+      {
+        "title": "난연 및 연소 시험 합격",
+        "text": "GB/T2408-2008 FV-0 등급 요건을 충족하여 화재 확산을 방지하는 안전성을 확보했습니다."
+      },
+      {
+        "title": "전기적 절연 성능 검증",
+        "text": "통신 및 전력 복합 환경에서 요구되는 전기 절연 기준을 완벽하게 만족합니다."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "PVC와 PC+ABS 레이스웨이의 주요 차이점은 무엇인가요?",
+      "answer": "PVC는 일반 실내 통신 배선에 가장 경제적인 비용 효율성을 제공합니다. 반면 PC+ABS는 내충격성이 더 우수하고 사용 온도 범위(-20°C ~ +90°C)가 넓으며 완전 무할로겐으로 고사양 데이터센터에 적합합니다."
+    },
+    {
+      "question": "PVC 및 PC-ABS 시스템의 체결 방식은 어떻게 되나요?",
+      "answer": "표준 볼트와 너트를 사용하는 견고한 기계식 체결 방식을 채택하여 진동이나 장경간 배선에서도 흔들림 없는 완벽한 구조적 안정성을 유지합니다."
+    },
+    {
+      "question": "화재 안전성 및 난연 등급은 어떻게 되나요?",
+      "answer": "두 소재 모두 GB/T2408-2008 FV-0 및 선택 사양으로 UL94 V-0 난연 요건을 충족하여 화재 시 자기소화성을 제공합니다."
+    },
+    {
+      "question": "트레이의 최대 허용 하중은 어느 정도인가요?",
+      "answer": "1m 지지 경간 기준으로 최대 200kg의 하중을 처짐 한계(≤ 7mm) 이내로 지지하며, 하중 제거 시 원형으로 탄성 복원됩니다."
+    },
+    {
+      "question": "지원되는 규격 크기는 무엇이 있나요?",
+      "answer": "50mm 소형 트레이부터 120mm, 150mm, 240mm, 300mm, 360mm, 600mm 초대형 백본 규격까지 폭넓게 생산 공급됩니다."
+    },
+    {
+      "question": "맞춤형 OEM 제작이 가능한가요?",
+      "answer": "네, 맞춤형 컬러 조색, 정밀 타공 가공, 고객사 브랜드 로고 인쇄 등 완벽한 OEM 제작 서비스를 제공합니다."
+    }
+  ],
+  "main_duct_table": {
+    "title": "메인 덕트 규격 사양 (Main Duct Specifications)",
+    "description": "케이블 배선 용량 요구사항에 따라 한 프로젝트 내에서 다양한 규격을 결합할 수 있습니다. 표준 길이는 시리즈에 따라 1000mm 또는 2000mm입니다. 요청 시 맞춤형 사양 제작이 가능합니다.",
+    "headers": [
+      "시리즈",
+      "제품명",
+      "내부 규격 (W×H×L mm)",
+      "외부 규격 (mm)"
+    ],
+    "rows": [
+      [
+        "50",
+        "50 덕트",
+        "50 × 50 × 2000",
+        "58 × 58 × 2000"
+      ],
+      [
+        "50",
+        "50 커버",
+        "50 × 7.5 × 2000",
+        "55 × 7.5 × 2000"
+      ],
+      [
+        "120",
+        "120 덕트",
+        "120 × 100 × 2000",
+        "158 × 118 × 2000"
+      ],
+      [
+        "120",
+        "120 커버",
+        "120 × 12 × 2000",
+        "155 × 12 × 2000"
+      ],
+      [
+        "240",
+        "240 덕트",
+        "240 × 100 × 2000",
+        "278 × 118 × 2000"
+      ],
+      [
+        "240",
+        "240 커버",
+        "240 × 12 × 2000",
+        "274 × 12 × 2000"
+      ],
+      [
+        "300",
+        "300 덕트",
+        "300 × 100 × 2000",
+        "329 × 113 × 2000"
+      ],
+      [
+        "360",
+        "360 덕트",
+        "360 × 100 × 2000",
+        "396 × 118 × 2000"
+      ],
+      [
+        "360",
+        "360 커버",
+        "360 × 12 × 2000",
+        "389 × 12 × 2000"
+      ],
+      [
+        "600",
+        "600 덕트",
+        "600 × 100 × 2000",
+        "629 × 118 × 2000"
+      ],
+      [
+        "600",
+        "600 커버",
+        "600 × 12 × 2000",
+        "620 × 12 × 2000"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1053 @@
+{
+  "certificates_section": {
+    "eyebrow": "CERTIFICATION & COMPLIANCE",
+    "title": "Certificates and testing reports",
+    "description": "Verified by international accredited laboratories for flammability, environmental impact, and mechanical safety.",
+    "items": [
+      {
+        "title": "UL94 V-0 Flame Retardant Rating",
+        "description": "PPO fiber raceway material achieves UL94 V-0 self-extinguishing rating, providing superior fire safety performance for data center and telecom installations."
+      },
+      {
+        "title": "Low Smoke Halogen-Free Test",
+        "description": "The PPO material is completely halogen-free and produces extremely low smoke in fire conditions, ensuring safer cable management in enclosed environments."
+      },
+      {
+        "title": "Impact Resistance Test",
+        "description": "High impact resistance ensures the raceway maintains structural integrity during transportation, installation, and long-term operation."
+      },
+      {
+        "title": "Load Bearing Test",
+        "description": "The duct structure is tested to withstand heavy cable loads while maintaining shape stability and preventing deformation."
+      },
+      {
+        "title": "Temperature Resistance Test",
+        "description": "PPO material demonstrates excellent performance under both high and low temperature environments, ensuring stable operation in demanding facilities."
+      },
+      {
+        "title": "Material Mechanical Strength Test",
+        "description": "Verified tensile strength, creep resistance, and durability to ensure long-term reliability for critical fiber infrastructure."
+      }
+    ]
+  },
+  "structural_strength": {
+    "eyebrow": "RUGGED RELIABILITY",
+    "title": "Structural Strength Verification",
+    "description": "Rigorous mechanical testing guarantees zero raceway sagging and complete fiber optic cable protection.",
+    "items": [
+      {
+        "title": "High Structural Strength",
+        "description": "The PPO fiber raceway structure is engineered to maintain shape stability under heavy external pressure without deformation."
+      },
+      {
+        "title": "Impact Resistance",
+        "description": "The material provides excellent impact resistance, protecting fiber cables from accidental external force during operation."
+      },
+      {
+        "title": "Load Bearing Performance",
+        "description": "The raceway system can withstand significant load while maintaining structural integrity and reliable cable protection."
+      },
+      {
+        "title": "Long-Term Durability",
+        "description": "High-performance PPO material ensures long-term mechanical stability without cracking, bending, or structural fatigue."
+      }
+    ]
+  },
+  "meta": {
+    "title": "PPO Snap-Fit Tool-Free Fiber Raceway System | FIBER DUCT",
+    "description": "Halogen-free optical raceway manufactured from high-performance PPO polymer. Engineered for AI data centers with zero toxic gas emissions, UL94 V-0 flame rating, and tool-free snap-fit installation."
+  },
+  "capacity_table": {
+    "eyebrow": "ENGINEERING REFERENCE TABLE",
+    "title": "Main Duct Specifications & Cable Capacity",
+    "description": "Recommended fiber cable capacity for different duct sizes and cable diameters across common routing configurations. Values are provided as engineering reference for data center fiber management.",
+    "headers": [
+      "Duct Size (mm)",
+      "Cable Diameter (mm)",
+      "Straight Duct",
+      "Over-the-Top Outlet",
+      "Duct with Ramp-Off",
+      "Vertical Tee Straight",
+      "Vertical Tee Drop"
+    ],
+    "rows": [
+      [
+        "50 × 50",
+        "3",
+        "120",
+        "100",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          "50 × 50"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "120"
+        ],
+        [
+          "3",
+          "100"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "155",
+        "120",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "2 ~ 2.4"
+        ],
+        [
+          "2",
+          "155"
+        ],
+        [
+          "3",
+          "120"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "265",
+        "200",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "1.6 ~ 2"
+        ],
+        [
+          "2",
+          "265"
+        ],
+        [
+          "3",
+          "200"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "100 × 100",
+        "3",
+        "500",
+        "300",
+        "300",
+        "500",
+        "500",
+        [
+          "0",
+          "100 × 100"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "500"
+        ],
+        [
+          "3",
+          "300"
+        ],
+        [
+          "4",
+          "300"
+        ],
+        [
+          "5",
+          "500"
+        ],
+        [
+          "6",
+          "500"
+        ]
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "700",
+        "400",
+        "400",
+        "700",
+        "700",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "2 ~ 2.4"
+        ],
+        [
+          "2",
+          "700"
+        ],
+        [
+          "3",
+          "400"
+        ],
+        [
+          "4",
+          "400"
+        ],
+        [
+          "5",
+          "700"
+        ],
+        [
+          "6",
+          "700"
+        ]
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "1200",
+        "700",
+        "700",
+        "1200",
+        "1200",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "1.6 ~ 2"
+        ],
+        [
+          "2",
+          "1200"
+        ],
+        [
+          "3",
+          "700"
+        ],
+        [
+          "4",
+          "700"
+        ],
+        [
+          "5",
+          "1200"
+        ],
+        [
+          "6",
+          "1200"
+        ]
+      ],
+      [
+        "220 × 100",
+        "3",
+        "1100",
+        "-",
+        "720",
+        "300",
+        "500",
+        [
+          "0",
+          "220 × 100"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "1100"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "720"
+        ],
+        [
+          "5",
+          "300"
+        ],
+        [
+          "6",
+          "500"
+        ]
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "1500",
+        "-",
+        "1000",
+        "400",
+        "700",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "2 ~ 2.4"
+        ],
+        [
+          "2",
+          "1500"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "1000"
+        ],
+        [
+          "5",
+          "400"
+        ],
+        [
+          "6",
+          "700"
+        ]
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "2500",
+        "-",
+        "1700",
+        "700",
+        "1200",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "1.6 ~ 2"
+        ],
+        [
+          "2",
+          "2500"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "1700"
+        ],
+        [
+          "5",
+          "700"
+        ],
+        [
+          "6",
+          "1200"
+        ]
+      ],
+      [
+        "300 × 100",
+        "3",
+        "1500",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          "300 × 100"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "1500"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "2100",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "2 ~ 2.4"
+        ],
+        [
+          "2",
+          "2100"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "3600",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "1.6 ~ 2"
+        ],
+        [
+          "2",
+          "3600"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "600 × 100",
+        "3",
+        "3000",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          "600 × 100"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "3000"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "4200",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "2 ~ 2.4"
+        ],
+        [
+          "2",
+          "4200"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "7200",
+        "-",
+        "-",
+        "-",
+        "-",
+        [
+          "0",
+          ""
+        ],
+        [
+          "1",
+          "1.6 ~ 2"
+        ],
+        [
+          "2",
+          "7200"
+        ],
+        [
+          "3",
+          "-"
+        ],
+        [
+          "4",
+          "-"
+        ],
+        [
+          "5",
+          "-"
+        ],
+        [
+          "6",
+          "-"
+        ]
+      ]
+    ]
+  },
+  "accessories": {
+    "eyebrow": "SYSTEM ACCESSORIES",
+    "title": "System Accessories",
+    "description": "Explore the components below. Complete fittings to support every routing scenario in modern optical pathways.",
+    "items": [
+      {
+        "title": "Fiber Raceway with Cover",
+        "spec": "120/240/300/360mm",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "category": "Main Channel",
+        "video": "/videos/Fiber_Raceway_System_Installation.mp4"
+      },
+      {
+        "title": "Horizontal Elbow 90°",
+        "spec": "Smooth R30 Bend",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "category": "Turn Fitting",
+        "video": "/videos/PPO_90_Snap_Assembly_Trial.mp4"
+      },
+      {
+        "title": "Horizontal Tee",
+        "spec": "3-Way Distribution",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "category": "Branch Fitting",
+        "video": "/videos/PPO_220_Tee_Assembly.mp4"
+      },
+      {
+        "title": "Horizontal Cross",
+        "spec": "4-Way Interconnect",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "category": "Cross Fitting",
+        "video": "/videos/PPO_220_Cross_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Upward)",
+        "spec": "Vertical Rise",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Downward)",
+        "spec": "Vertical Drop",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Down_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Adjustable Fiber Drop Outlet",
+        "spec": "Direct Rack Feed",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "category": "Drop Fitting",
+        "video": "/videos/PPO_Removable_Outlet_Assembly_v3.mp4"
+      },
+      {
+        "title": "Slotted End Cap",
+        "spec": "Dust & Cable Closure",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "category": "Termination",
+        "video": "/videos/PPO_End_Cap_Assembly.mp4"
+      },
+      {
+        "title": "Reducer",
+        "spec": "Dimension Transition",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "category": "Adapter"
+      },
+      {
+        "title": "Horizontal Elbow 45°",
+        "spec": "45° Direction Change",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbows-45-deg.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Horizontal Elbow 30°",
+        "spec": "30° Direction Change",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbows-30-deg.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Trumpet Outlets",
+        "spec": "Gentle Cable Exit",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Duct Outlets",
+        "spec": "Channel Side Outlets",
+        "image": "/images/Drop-out-Outlet.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Slotted Joiners",
+        "spec": "Snap-Fit Coupling",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "category": "Connector"
+      },
+      {
+        "title": "Mounting Kits",
+        "spec": "Unistrut & Bracket Support",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "category": "Mounting Bracket"
+      },
+      {
+        "title": "Tubing",
+        "spec": "50mm Flexible Corrugated Conduit",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Conduit Tube"
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "TAILORED MANUFACTURING",
+    "title": "OEM customization for fiber raceway solutions",
+    "description": "At FIBER DUCT, we offer comprehensive OEM customization services for our fiber raceway systems. While our molds are standardized for efficient production, we provide the option to customize the branding of your fiber raceway systems by printing your logo or other identifying marks directly on the product. Our team ensures that all customization is done to the highest quality standards, helping your projects stay on brand and on schedule.",
+    "items": [
+      {
+        "title": "Custom Colors",
+        "description": "Available in standard optical yellow, enterprise orange, grey, or tailored RAL color formulas.",
+        "image": "/images/Resin-raw-material-warehouse-1024x683.webp"
+      },
+      {
+        "title": "Custom Perforations",
+        "description": "Precision CNC cutouts and side exit patterns matching high-density jumper breakout demands.",
+        "image": "/images/Fiber-raceway-extrusion-Workshop-1024x683.webp"
+      },
+      {
+        "title": "Custom printing",
+        "description": "Direct pad printing or mold embossing of your corporate brand identity and warning labels.",
+        "image": "/images/Fiber-raceway-Injection-Molding-Workshop-1024x683.webp"
+      }
+    ]
+  },
+  "installation_system": {
+    "eyebrow": "SNAP-FIT MODULAR TECHNOLOGY",
+    "title": "Installation System",
+    "description": "Precision engineering eliminates the need for screws or nuts, streamlining optical backbone deployment.",
+    "items": [
+      {
+        "title": "Snap-Fit Connection",
+        "description": "The PPO fiber raceway adopts a precision snap-fit connection system that allows fast assembly without screws or additional hardware."
+      },
+      {
+        "title": "Tool-Free Installation",
+        "description": "Components can be connected directly by hand, significantly reducing installation time and simplifying deployment in large fiber networks."
+      },
+      {
+        "title": "Fast Project Deployment",
+        "description": "The lightweight structure and modular design allow quick routing and adjustments during installation, improving project efficiency."
+      },
+      {
+        "title": "Secure and Stable Structure",
+        "description": "The snap-fit locking design ensures a firm connection between components while maintaining the structural stability of the fiber routing system."
+      }
+    ]
+  },
+  "material_table": {
+    "eyebrow": "Choose the Right Material for Your Fiber Raceway System",
+    "title": "PPO Material Advantages",
+    "description": "Comparison of physical and safety performance across common raceway materials.",
+    "headers": [
+      "Material",
+      "PVC Raceway",
+      "PC+ABS Raceway",
+      "PPO Raceway"
+    ],
+    "rows": [
+      [
+        "Halogen Free",
+        "No",
+        "Low Halogen",
+        "100% Halogen-Free",
+        [
+          "0",
+          "Halogen Free"
+        ],
+        [
+          "1",
+          "No"
+        ],
+        [
+          "2",
+          "Low Halogen"
+        ],
+        [
+          "3",
+          "100% Halogen-Free"
+        ]
+      ],
+      [
+        "Fire Rating",
+        "UL94 V0 (Optional)",
+        "UL94 V0",
+        "UL94 V0",
+        [
+          "0",
+          "Fire Rating"
+        ],
+        [
+          "1",
+          "UL94 V0 (Optional)"
+        ],
+        [
+          "2",
+          "UL94 V0"
+        ],
+        [
+          "3",
+          "UL94 V0"
+        ]
+      ],
+      [
+        "Smoke Performance",
+        "Medium",
+        "Low Smoke",
+        "Ultra Low Smoke",
+        [
+          "0",
+          "Smoke Performance"
+        ],
+        [
+          "1",
+          "Medium"
+        ],
+        [
+          "2",
+          "Low Smoke"
+        ],
+        [
+          "3",
+          "Ultra Low Smoke"
+        ]
+      ],
+      [
+        "Installation",
+        "Screw + Nut",
+        "Screw + Nut",
+        "Snap-Fit System",
+        [
+          "0",
+          "Installation"
+        ],
+        [
+          "1",
+          "Screw + Nut"
+        ],
+        [
+          "2",
+          "Screw + Nut"
+        ],
+        [
+          "3",
+          "Snap-Fit System"
+        ]
+      ],
+      [
+        "Weight",
+        "Medium",
+        "Medium",
+        "Lightest",
+        [
+          "0",
+          "Weight"
+        ],
+        [
+          "1",
+          "Medium"
+        ],
+        [
+          "2",
+          "Medium"
+        ],
+        [
+          "3",
+          "Lightest"
+        ]
+      ],
+      [
+        "Temperature Resistance",
+        "Standard",
+        "Better",
+        "Best",
+        [
+          "0",
+          "Temperature Resistance"
+        ],
+        [
+          "1",
+          "Standard"
+        ],
+        [
+          "2",
+          "Better"
+        ],
+        [
+          "3",
+          "Best"
+        ]
+      ],
+      [
+        "Mechanical Strength",
+        "Good",
+        "Very Good",
+        "Excellent",
+        [
+          "0",
+          "Mechanical Strength"
+        ],
+        [
+          "1",
+          "Good"
+        ],
+        [
+          "2",
+          "Very Good"
+        ],
+        [
+          "3",
+          "Excellent"
+        ]
+      ],
+      [
+        "Cost Level",
+        "Lowest",
+        "Medium",
+        "Highest",
+        [
+          "0",
+          "Cost Level"
+        ],
+        [
+          "1",
+          "Lowest"
+        ],
+        [
+          "2",
+          "Medium"
+        ],
+        [
+          "3",
+          "Highest"
+        ]
+      ]
+    ]
+  },
+  "overview": {
+    "eyebrow": "A direct manufacturer with over 20 years of production experience",
+    "title": "Product Overview",
+    "badge_text": "Multiple Size Options ｜ Snap-fit Installation ｜ High Fire Safety",
+    "images": [
+      {
+        "src": "/images/PPO-fiber-raceway-stock.webp",
+        "alt": "PPO fiber raceway inventory ready stock for fast delivery in factory"
+      },
+      {
+        "src": "/images/PPO-fiber-raceway-finished.webp",
+        "alt": "PPO fiber raceway straight section finished product for cable routing system"
+      },
+      {
+        "src": "/images/PPO-fiber-raceway-on-production.webp",
+        "alt": "PPO fiber raceway manufacturing process production line in factory"
+      }
+    ],
+    "paragraphs": [
+      "The PPO Fiber Raceway System is a high-performance cable management solution designed for modern data centers and telecom networks.",
+      "Made from 100% halogen-free PPO material, it offers UL94 V-0 flame resistance, low smoke emission, and excellent thermal stability for critical infrastructure environments.",
+      "Featuring an innovative snap-fit connection design, the system enables fast installation without screws, significantly reducing installation time while maintaining secure cable routing.",
+      "With lighter weight, superior mechanical strength, and outstanding environmental performance, PPO raceway systems provide a safer and more efficient solution for high-standard fiber cable management."
+    ]
+  },
+  "hero": {
+    "button_catalog_text": "Download Catalog",
+    "image_alt": "PPO snap-fit fiber raceway system banner",
+    "button_link": "#specifications",
+    "eyebrow": "PPO SNAP-FIT FIBER RACEWAY SYSTEM",
+    "catalog_pdf": "/documents/PPO-Fiber-Raceway-Catalog.pdf",
+    "title": "PPO Snap-Fit Fiber Raceway System",
+    "button_text": "Explore System Specs",
+    "image": "/images/Banner-T7.webp",
+    "description": "Designed for high-performance data center cabling, the PPO fiber raceway system features a snap-fit connection design that enables fast installation without screws while providing superior strength and fire resistance.",
+    "button_quote_text": "Get a Quote",
+    "highlights": [
+      "Halogen-Free PPO Material",
+      "UL94 V-0 Flame Retardant",
+      "Tool-Free Installation",
+      "High Strength Structure"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What material is the PPO fiber raceway made of?",
+      "answer": "The raceway system is manufactured from high-performance PPO material, which is completely halogen-free and designed for demanding fiber management environments such as data centers and telecom facilities."
+    },
+    {
+      "question": "What are the advantages of PPO compared with PVC or PC+ABS raceways?",
+      "answer": "PPO raceways provide superior mechanical strength, higher temperature resistance, and a fully halogen-free composition. They also offer better impact resistance and long-term structural stability compared with PVC or PC+ABS systems."
+    },
+    {
+      "question": "Does the PPO fiber raceway require screws for installation?",
+      "answer": "No. The PPO raceway system uses a snap-fit connection design that allows quick assembly without screws or additional hardware, significantly reducing installation time."
+    },
+    {
+      "question": "Is PPO fiber raceway suitable for data center environments?",
+      "answer": "Yes. The low smoke, halogen-free material and UL94 V-0 flame-retardant rating make PPO raceways particularly suitable for modern data centers and high-density fiber routing applications."
+    },
+    {
+      "question": "How does PPO perform in high temperature environments?",
+      "answer": "PPO material offers excellent thermal resistance and maintains structural stability in environments where temperature fluctuations occur, making it ideal for demanding telecom infrastructure."
+    },
+    {
+      "question": "Can the raceway support heavy cable loads?",
+      "answer": "Yes. The structural design and mechanical properties of PPO provide excellent load-bearing capacity while maintaining the shape and integrity of the raceway."
+    },
+    {
+      "question": "Is the PPO raceway environmentally friendly?",
+      "answer": "Yes. The material is completely halogen-free and produces very low smoke during combustion, which improves safety and environmental performance in enclosed facilities."
+    },
+    {
+      "question": "What accessories are available for the PPO raceway system?",
+      "answer": "A full range of accessories is available, including elbows, tees, vertical drops, reducers, covers, and mounting components to support flexible fiber routing layouts."
+    }
+  ]
+}

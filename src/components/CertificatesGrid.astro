@@ -1,0 +1,112 @@
+---
+import { getCertificates, normalizeLang } from '../utils/i18n';
+
+interface Props {
+  lang?: string;
+  class?: string;
+}
+
+const { lang: rawLang = 'en', class: className = '' } = Astro.props;
+const lang = normalizeLang(rawLang);
+const certificates = getCertificates(lang);
+
+const labels = {
+  view: lang === 'id'
+    ? 'Lihat Sertifikat'
+    : lang === 'ko'
+      ? '인증서 보기'
+      : 'View Certificate',
+
+  download: lang === 'id'
+    ? 'Unduh PDF'
+    : lang === 'ko'
+      ? 'PDF 다운로드'
+      : 'Download PDF'
+};
+---
+
+<div class={`cert-grid ${className}`.trim()}>
+
+  {certificates.map((item: any) => (
+    <article class="cert-card cert-showcase-card reveal visible">
+
+      <!-- CERTIFICATE PREVIEW -->
+      <div
+        class="frame cert-showcase-media js-lightbox-trigger"
+        data-full-img={item.image}
+        data-title={item.title}
+        data-spec="Official Quality Test Report"
+        data-pdf={item.pdf || ''}
+        tabindex="0"
+        role="button"
+        aria-label={`View certificate: ${item.title}`}
+      >
+        <img
+          src={item.image}
+          alt={item.title}
+          loading="lazy"
+          decoding="async"
+        />
+
+        <span class="cert-preview-label">
+          {labels.view} ↗
+        </span>
+      </div>
+
+      <!-- CERTIFICATE INFORMATION -->
+      <div class="cert-showcase-body">
+
+        <h3 class="product-name">
+          {item.title}
+        </h3>
+
+        <p class="product-cat cert-showcase-desc">
+          {item.description}
+        </p>
+
+        <!-- CERTIFICATE ACTIONS -->
+        <div class="cert-showcase-actions">
+
+          <a
+            class="cert-action cert-action-view"
+            href={item.pdf || item.image}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {labels.view}
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          {item.pdf && item.pdf.trim() !== '' && (
+            <a
+              class="cert-action cert-action-download"
+              href={item.pdf}
+              download
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+
+              {labels.download}
+            </a>
+          )}
+
+        </div>
+      </div>
+
+    </article>
+  ))}
+
+</div>

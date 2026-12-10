@@ -1,0 +1,59 @@
+{
+  "topbar": {
+    "phone": "+62 00 000 000",
+    "email": "sales@fiber-duct.com",
+    "address": "Address lines 1",
+    "map_link": "https://maps.google.com",
+    "search_label": "Search"
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/fiber-duct",
+    "linkedin_enabled": false,
+    "youtube": "https://www.youtube.com/@fiberduct",
+    "youtube_enabled": false,
+    "instagram": "https://www.instagram.com/fiberduct",
+    "instagram_enabled": false
+  },
+  "header": {
+    "logo_image": "/images/logo-fiber-duct.webp",
+    "logo_text": "FIBER DUCT",
+    "contact_text": "QUOTE →",
+    "contact_link": "/contact/",
+    "navigation": [
+      {
+        "label": "HOME",
+        "url": "/"
+      },
+      {
+        "label": "ABOUT",
+        "url": "/about/"
+      },
+      {
+        "label": "PPO",
+        "url": "/ppo/"
+      },
+      {
+        "label": "PC-ABS",
+        "url": "/pc-abs/"
+      },
+      {
+        "label": "BLOG",
+        "url": "/blog/"
+      }
+    ]
+  },
+  "footer": {
+    "description": "Leading manufacturer of engineered optical raceway routing channels and halogen-free fiber pathway solutions designed for hyperscale data centers, telecom central offices, and mission-critical network facilities.",
+    "quick_links_title": "Solutions",
+    "opening_hours_title": "Business Hours",
+    "opening_hours_text": "Monday – Friday:\n08:00 AM – 11:00 AM\n13:00 PM – 17:00 PM\n\nSaturday – Sunday:\n08:00 PM – 11:00 PM",
+    "visit_title": "Headquarters & Plant",
+    "address": "Address lines 1\nAddress lines 2\nAddress lines 3",
+    "contact_title": "Direct Contact",
+    "privacy_label": "Privacy Policy",
+    "privacy_url": "/privacy/",
+    "terms_label": "Terms & Conditions",
+    "terms_url": "/terms/",
+    "copyright_text": "FIBER DUCT Systems Ltd. All rights reserved."
+  }
+}

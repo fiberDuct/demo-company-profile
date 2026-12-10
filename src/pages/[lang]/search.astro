@@ -1,0 +1,13 @@
+---
+import SearchPage from "../../components/pages/SearchPage.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "id" } },
+    { params: { lang: "ko" } },
+  ];
+}
+
+const { lang } = Astro.params;
+---
+<SearchPage lang={lang} />

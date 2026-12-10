@@ -1,0 +1,6 @@
+---
+import QuoteForm from './QuoteForm.astro';
+type Props = Parameters<typeof QuoteForm>[0];
+---
+
+<QuoteForm {...Astro.props} />

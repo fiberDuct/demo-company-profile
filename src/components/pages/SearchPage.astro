@@ -1,0 +1,141 @@
+---
+import "../../styles/search.css";
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getCollection } from "astro:content";
+import { getPpoSettings, getPcAbsSettings, getLocalizedPath, normalizeLang } from "../../utils/i18n";
+
+interface Props {
+  lang?: string;
+}
+
+const { lang: rawLang = "en" } = Astro.props;
+const lang = normalizeLang(rawLang);
+const ppo = getPpoSettings(lang);
+const pcAbs = getPcAbsSettings(lang);
+
+const articles = await getCollection("blog", ({ data }) => !data.draft);
+
+const products = [
+  {
+    url: getLocalizedPath("/ppo/", lang),
+    title: ppo.hero.title,
+    description: ppo.hero.description,
+    content: JSON.stringify(ppo),
+    type: lang === "id" ? "Produk" : lang === "ko" ? "제품" : "Product",
+  },
+  {
+    url: getLocalizedPath("/pc-abs/", lang),
+    title: pcAbs.hero.title,
+    description: pcAbs.hero.description,
+    content: JSON.stringify(pcAbs),
+    type: lang === "id" ? "Produk" : lang === "ko" ? "제품" : "Product",
+  },
+];
+
+const posts = articles.map((article) => ({
+  url: getLocalizedPath(`/blog/${article.id}/`, lang),
+  title: article.data.title,
+  description: article.data.description,
+  content: [
+    article.data.category,
+    article.body ?? "",
+  ].join(" "),
+  type: lang === "id" ? "Artikel" : lang === "ko" ? "블로그" : "Blog",
+}));
+
+const searchIndex = JSON.stringify([...products, ...posts])
+  .replace(/</g, "\\u003c");
+
+const pageTitle = lang === "id" ? "Pencarian | Fiber Duct" : lang === "ko" ? "검색 | Fiber Duct" : "Search | Fiber Duct";
+const pageDesc = lang === "id" ? "Cari informasi produk dan artikel teknis Fiber Duct." : lang === "ko" ? "Fiber Duct 제품 정보 및 기술 문서를 검색하세요." : "Search Fiber Duct product pages and blog articles.";
+---
+
+<MainLayout title={pageTitle} description={pageDesc} lang={lang}>
+  <section class="search-page">
+    <header class="search-header">
+      <p class="search-eyebrow">FIBER DUCT</p>
+      <h1>{lang === "id" ? "Pencarian" : lang === "ko" ? "검색" : "Search"}</h1>
+      <p>{lang === "id" ? "Temukan spesifikasi produk dan artikel teknis." : lang === "ko" ? "제품 사양 및 기술 문서를 검색해 보세요." : "Find product information and technical articles."}</p>
+    </header>
+
+    <form id="search-form" action={getLocalizedPath("/search/", lang)} method="get">
+      <label for="search-query">{lang === "id" ? "Cari produk dan artikel" : lang === "ko" ? "제품 및 문서 검색" : "Search products and articles"}</label>
+      <div class="search-form-row">
+        <input
+          id="search-query"
+          name="q"
+          type="search"
+          placeholder={lang === "id" ? "Coba PPO, PC-ABS, fiber..." : lang === "ko" ? "PPO, PC-ABS, 광케이블 검색..." : "Try PPO, PC-ABS, fiber..."}
+          autocomplete="off"
+        />
+        <button type="submit">{lang === "id" ? "Cari" : lang === "ko" ? "검색" : "Search"}</button>
+      </div>
+    </form>
+
+    <div class="search-status" id="search-status" aria-live="polite"></div>
+
+    <div class="search-results" id="search-results"></div>
+  </section>
+
+  <script is:inline define:vars={{ searchIndex, lang }}>
+    const data = JSON.parse(searchIndex);
+    const form = document.querySelector("#search-form");
+    const input = document.querySelector("#search-query");
+    const status = document.querySelector("#search-status");
+    const results = document.querySelector("#search-results");
+
+    const getQuery = () => {
+      const params = new URLSearchParams(window.location.search);
+      return (params.get("q") ?? "").trim();
+    };
+
+    const runSearch = (query) => {
+      if (!query) {
+        status.textContent = lang === "id" ? "Masukkan kata kunci untuk mencari." : lang === "ko" ? "검색어를 입력해 주세요." : "Enter a search term to begin.";
+        results.innerHTML = "";
+        return;
+      }
+
+      const q = query.toLowerCase();
+      const hits = data.filter((item) =>
+        item.title.toLowerCase().includes(q) ||
+        item.description.toLowerCase().includes(q) ||
+        item.content.toLowerCase().includes(q)
+      );
+
+      const count = hits.length;
+      status.textContent = count === 0
+        ? (lang === "id" ? `Tidak ada hasil untuk "${query}"` : lang === "ko" ? `"${query}"에 대한 검색 결과가 없습니다.` : `No results for "${query}"`)
+        : (lang === "id" ? `Ditemukan ${count} hasil untuk "${query}"` : lang === "ko" ? `"${query}"에 대한 검색 결과 ${count}건` : `Found ${count} result${count === 1 ? "" : "s"} for "${query}"`);
+
+      results.innerHTML = hits.map((item) => `
+        <article class="search-result-item">
+          <p class="search-result-type">${item.type}</p>
+          <h2><a href="${item.url}">${item.title}</a></h2>
+          <p>${item.description}</p>
+        </article>
+      `).join("");
+    };
+
+    const initial = getQuery();
+    if (initial) {
+      input.value = initial;
+      runSearch(initial);
+    } else {
+      runSearch("");
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      const next = new URL(window.location.href);
+      if (q) {
+        next.searchParams.set("q", q);
+      } else {
+        next.searchParams.delete("q");
+      }
+      window.history.replaceState({}, "", next.toString());
+      runSearch(q);
+    });
+  </script>
+</MainLayout>

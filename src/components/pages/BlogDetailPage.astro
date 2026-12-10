@@ -1,0 +1,45 @@
+---
+import "../../styles/blog-detail.css";
+import MainLayout from "../../layouts/MainLayout.astro";
+import { render } from "astro:content";
+import { getLocalizedPath, normalizeLang } from "../../utils/i18n";
+
+interface Props {
+  article: any;
+  lang?: string;
+}
+
+const { article, lang: rawLang = "en" } = Astro.props;
+const lang = normalizeLang(rawLang);
+const { Content } = await render(article);
+const { title, description, date, category } = article.data;
+
+const formattedDate = date.toLocaleDateString(lang === "id" ? "id-ID" : lang === "ko" ? "ko-KR" : "en-US", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+});
+
+const backLabel = lang === "id" ? "← Kembali ke Blog" : lang === "ko" ? "← 블로그로 돌아가기" : "← Back to Blog";
+---
+
+<MainLayout title={`${title} | Fiber Duct`} description={description} lang={lang}>
+  <article class="blog-article">
+    <header class="blog-article-header">
+      <p class="eyebrow">{category}</p>
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <p class="article-meta">{formattedDate}</p>
+    </header>
+
+    {article.data.cover && (
+      <img class="blog-article-cover" src={article.data.cover} alt={title} />
+    )}
+
+    <div class="blog-article-body">
+      <Content />
+    </div>
+
+    <a class="text-link" href={getLocalizedPath("/blog/", lang)}>{backLabel}</a>
+  </article>
+</MainLayout>

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "title": "Blog Fiber Raceway: Panduan Desain, Instalasi & Material",
+    "description": "Wawasan mendalam mengenai sistem fiber raceway dan manajemen kabel fiber optik untuk proyek data center dan telekomunikasi — membantu kontraktor merancang rute kabel yang efisien."
+  },
+  "hero": {
+    "eyebrow": "PUSAT PANDUAN & KNOWLEDGE BASE",
+    "title": "Blog Fiber Raceway: Panduan Desain, Instalasi & Material",
+    "description": "Wawasan mendalam mengenai sistem fiber raceway dan manajemen kabel fiber optik untuk proyek data center dan telekomunikasi — membantu kontraktor merancang rute kabel yang efisien.",
+    "tagline": "Dirancang untuk engineer, kontraktor, dan profesional infrastruktur data center.",
+    "image": "/images/Banner-17.webp",
+    "button_quote": "Dapatkan Solusi Fiber Raceway"
+  },
+  "hubs": {
+    "eyebrow": "PANDUAN TERSTRUKTUR",
+    "title": "Jelajahi Pusat Pengetahuan Fiber Raceway",
+    "description": "Temukan panduan terstruktur kami yang mencakup sistem fiber raceway dari dasar, perancangan, pemilihan material, hingga metode instalasi lapangan.",
+    "items": [
+      {
+        "icon": "🧠",
+        "title": "Dasar-Dasar Fiber",
+        "desc": "Pahami prinsip dasar sistem raceway fiber optik dan manajemen jalur kabel terstruktur.",
+        "topics": "Topik: fiber raceway, fiber pathway, manajemen kabel",
+        "count": "20+ Artikel",
+        "category": "Fiber Basics"
+      },
+      {
+        "icon": "🏗",
+        "title": "Desain & Rekayasa",
+        "desc": "Pelajari cara merancang jalur fiber optik yang efisien untuk data center dan jaringan telekomunikasi.",
+        "topics": "Topik: desain raceway, perutean, perencanaan kapasitas",
+        "count": "40+ Artikel",
+        "category": "Design & Engineering"
+      },
+      {
+        "icon": "⚙️",
+        "title": "Pemilihan Material",
+        "desc": "Bandingkan karakteristik material PVC, PC+ABS, dan PPO untuk berbagai lingkungan operasional.",
+        "topics": "Topik: material raceway, PVC, PPO, PC+ABS",
+        "count": "30+ Artikel",
+        "category": "Material Selection"
+      },
+      {
+        "icon": "🔧",
+        "title": "Panduan Instalasi",
+        "desc": "Metode pemasangan langkah demi langkah dan praktik terbaik instalasi sistem fiber raceway.",
+        "topics": "Topik: instalasi, braket gantung, perakitan fitting",
+        "count": "40+ Artikel",
+        "category": "Installation Guide"
+      },
+      {
+        "icon": "🧯",
+        "title": "Pemecahan Masalah",
+        "desc": "Identifikasi dan atasi masalah umum perutean dan manajemen kabel fiber pada proyek nyata.",
+        "topics": "Topik: kerusakan fiber, bend radius, manajemen slack",
+        "count": "30+ Artikel",
+        "category": "Troubleshooting"
+      },
+      {
+        "icon": "💼",
+        "title": "Panduan Pengadaan",
+        "desc": "Pelajari cara memilih pemasok, spesifikasi material, dan penyusunan Bill of Materials (BOM) proyek.",
+        "topics": "Topik: pemilihan supplier, estimasi biaya, perencanaan",
+        "count": "20+ Artikel",
+        "category": "Buying Guide"
+      }
+    ]
+  },
+  "featured_guides": {
+    "eyebrow": "ARTIKEL UTAMA PILIHAN",
+    "title": "Panduan Utama Fiber Raceway",
+    "items": [
+      {
+        "title": "Fiber Raceway vs Cable Tray: Mana yang Tepat untuk Proyek Anda?",
+        "desc": "Perbandingan teknis komprehensif antara fiber raceway dan cable tray untuk data center dan ruang server.",
+        "note_label": "Mengapa penting:",
+        "note": "Membantu engineer menentukan sistem jalur terbaik sesuai kebutuhan proteksi serat optik.",
+        "link": "/id/blog/ppo-vs-pc-abs-comparison/"
+      },
+      {
+        "title": "PVC vs PC+ABS vs PPO Fiber Raceway: Panduan Perbandingan Material",
+        "desc": "Analisis kekuatan mekanis, ketahanan api UL94 V-0, dan standar bebas halogen antar jenis polimer.",
+        "note_label": "Mengapa penting:",
+        "note": "Memastikan kepatuhan keselamatan api dan keandalan operasional jangka panjang.",
+        "link": "/id/blog/ppo-vs-pc-abs-comparison/"
+      },
+      {
+        "title": "Panduan Instalasi Fiber Raceway: Langkah demi Langkah untuk Data Center",
+        "desc": "Panduan praktis perakitan fitting snap-fit, penyesuaian drop outlet, dan teknik suspensi gantungan.",
+        "note_label": "Mengapa penting:",
+        "note": "Mengurangi durasi instalasi proyek serta mencegah risiko kesalahan radius tekukan kabel.",
+        "link": "/id/blog/ppo-vs-pc-abs-comparison/"
+      }
+    ]
+  },
+  "latest_articles": {
+    "eyebrow": "ARTIKEL TERBARU",
+    "title": "Artikel & Wawasan Terbaru",
+    "all_label": "Semua Kategori",
+    "read_more": "Baca Artikel →",
+    "empty_message": "Tidak ada artikel yang ditemukan pada kategori ini."
+  },
+  "common_problems": {
+    "eyebrow": "PEMECAHAN MASALAH LAPANGAN",
+    "title": "Masalah Umum Manajemen Kabel Fiber & Solusinya",
+    "items": [
+      {
+        "title": "Mengapa perutean kabel fiber sering menjadi berantakan?",
+        "desc": "Kurangnya perencanaan kapasitas jalur awal menyebabkan penumpukan kabel kusut dan menyulitkan pemeliharaan berkala."
+      },
+      {
+        "title": "Mengapa bend radius kabel fiber sering terabaikan?",
+        "desc": "Belokan tajam tanpa fitting radius protektif (R30/R50) dapat memicu redaman sinyal (microbending) dan retak serat kaca."
+      },
+      {
+        "title": "Apa dampak mengisi jalur tray kabel secara berlebihan?",
+        "desc": "Melebihi kapasitas batas saluran meningkatkan tekanan fisik antar kabel dan menurunkan efisiensi manajemen termal."
+      },
+      {
+        "title": "Bagaimana cara mengelola sisa panjang kabel (slack) dengan benar?",
+        "desc": "Slack loop yang tidak tertata rapi dapat menghambat sirkulasi udara dingin dan menyulitkan perluasan jaringan di masa depan."
+      }
+    ]
+  },
+  "applications": {
+    "eyebrow": "STUDI IMPLEMENTASI INDUSTRI",
+    "title": "Penerapan di Berbagai Sektor Industri",
+    "items": [
+      {
+        "title": "Manajemen Fiber Data Center",
+        "desc": "Sistem fiber raceway digunakan secara luas pada pusat data hyperscale untuk mengorganisasi ribuan patch cord berdensitas tinggi.",
+        "image": "/images/Madrid-Data-Center-Expansion-Phase-3.webp",
+        "location": "Madrid, Spanyol",
+        "category": "Data Center"
+      },
+      {
+        "title": "Infrastruktur Jaringan Telekomunikasi",
+        "desc": "Fasilitas switching dan central office membutuhkan jalur rute fiber kokoh untuk mendukung lalu lintas backbone telekomunikasi.",
+        "image": "/images/Frankfurt-Telekom-Central-Office-Upgrade.webp",
+        "location": "Frankfurt, Jerman",
+        "category": "Fasilitas Telekomunikasi"
+      },
+      {
+        "title": "Fasilitas Cloud & Hyperscale",
+        "desc": "Penyedia cloud global menerapkan sistem tray fiber modular untuk kemudahan skalabilitas penambahan rack server baru.",
+        "image": "/images/Jurong-East-Data-Center-Park-Tier-III-Facility.webp",
+        "location": "Jurong East, Singapura",
+        "category": "Cloud Hyperscale"
+      },
+      {
+        "title": "Infrastruktur Jaringan Perusahaan Enterprise",
+        "desc": "Ruang server kantor pusat dan fasilitas perbankan mendapatkan keuntungan keandalan jaringan dan kemudahan audit kabel.",
+        "image": "/images/Istanbul-Financial-Center-ICT-Infrastructure.webp",
+        "location": "Istanbul, Turki",
+        "category": "ICT Enterprise"
+      }
+    ]
+  },
+  "decision_steps": {
+    "eyebrow": "PANDUAN PERENCANAAN",
+    "title": "Panduan 3 Langkah Memilih Sistem Fiber Raceway",
+    "steps": [
+      {
+        "step": "Langkah 1",
+        "title": "Tentukan Lingkungan Instalasi",
+        "desc": "Identifikasi lokasi penempatan spesifik seperti ruang data center tier-III, central office, atau gedung perkantoran komersial."
+      },
+      {
+        "step": "Langkah 2",
+        "title": "Pilih Material Polimer yang Tepat",
+        "desc": "Tentukan antara material PVC ekonomis, PC+ABS tahan benturan, atau PPO standar tertinggi bebas halogen (LSZH)."
+      },
+      {
+        "step": "Langkah 3",
+        "title": "Rencanakan Kapasitas & Jalur Perutean",
+        "desc": "Hitung volume kabel serta proyeksi ekspansi kapasitas 3-5 tahun ke depan guna menghindari jalur saluran yang penuh sesak."
+      }
+    ],
+    "note": "Butuh bantuan teknis memilih spesifikasi untuk proyek Anda? Tim engineer kami siap membantu.",
+    "action_text": "Konsultasi dengan Engineer →"
+  },
+  "cta": {
+    "eyebrow": "HUBUNGI KAMI",
+    "title": "Butuh Solusi Fiber Raceway yang Andal untuk Proyek Anda?",
+    "description": "Kami mendukung data center, proyek telekomunikasi, dan kontraktor EPC dengan sistem manajemen kabel fiber optik berkualitas tinggi langsung dari pabrik.",
+    "button_text": "Dapatkan Penawaran Harga Gratis"
+  }
+}

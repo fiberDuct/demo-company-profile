@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "title": "PVC & PC-ABS Fiber Raceway System | Cost-Effective Screw-Fixed",
+    "description": "Cost-effective screw-fixed fiber optic raceway manufactured from high-quality PVC and PC-ABS polymers. Robust mechanical fastening, 50-600mm width options, and certified flame retardance."
+  },
+  "hero": {
+    "eyebrow": "PVC & PC-ABS FIBER RACEWAY SYSTEM",
+    "title": "PVC & PC-ABS Fiber Raceway System",
+    "description": "Cost-Effective Screw-Fixed Cable Management for Telecom & Data Center Projects. Engineered with robust mechanical fastening and standardized modular components.",
+    "image": "/images/Banner-16.webp",
+    "image_alt": "PVC and PC-ABS fiber raceway system banner",
+    "highlights": [
+      "GB/T2408-2008 FV-0 Flame Rating",
+      "Multiple Size Options (50–600mm)",
+      "Robust Screw-Fixed Fastening",
+      "Factory Direct Supply & Customize"
+    ],
+    "catalog_pdf": "/documents/PVC-PCABS-Fiber-Raceway-Catalog.pdf",
+    "button_quote_text": "Get a Quote",
+    "button_catalog_text": "Download Catalog"
+  },
+  "overview": {
+    "eyebrow": "A direct manufacturer with over 20 years of production experience",
+    "title": "Product Overview",
+    "badge_text": "Multiple Size Options ｜ Screw-Fixed Fastening ｜ High Fire Safety",
+    "images": [
+      {
+        "src": "/images/pc-abs-fiber-raceway-scaled.webp",
+        "alt": "PC-ABS fiber raceway straight channel section"
+      },
+      {
+        "src": "/images/pvc-fiber-raceway-scaled.webp",
+        "alt": "PVC fiber raceway finished channel section"
+      },
+      {
+        "src": "/images/fiber-raceway-tee-scaled.webp",
+        "alt": "PVC and PC-ABS fiber raceway horizontal tee fitting"
+      },
+      {
+        "src": "/images/fiber-raceway-reducer-scaled.webp",
+        "alt": "Fiber raceway transition reducer fitting"
+      }
+    ],
+    "paragraphs": [
+      "Our PVC and PC-ABS fiber raceway system is designed for organized and secure fiber optic cable routing in telecom and data center environments.",
+      "With a screw-fixed installation structure, the system provides stable mechanical support and long-term structural reliability, making it suitable for permanent infrastructure projects.",
+      "Available in multiple width options from 50mm to 600mm, this solution supports various routing capacities, from small distribution lines to large backbone trunk systems.",
+      "Manufactured under strict quality control standards, our raceway system complies with GB/T2408-2008 FV-0 flame retardant requirements and is widely used in cost-sensitive telecom deployments and large-scale network infrastructure."
+    ]
+  },
+  "material_table": {
+    "eyebrow": "Fiber Runner Material Options",
+    "title": "Fiber Runner Material Options",
+    "description": "Note: PVC is not LSZH. PVC+ABS may achieve low smoke, but is not halogen-free. While PC+ABS and PPO meets LSZH request. Price: PVC < PVC+ABS < PC+ABS",
+    "headers": [
+      "Property",
+      "PVC",
+      "PVC+ABS",
+      "PC+ABS"
+    ],
+    "rows": [
+      [
+        "Material Type",
+        "Polyvinyl Chloride",
+        "PVC + ABS Blend",
+        "Polycarbonate + ABS Blend"
+      ],
+      [
+        "Flame Rating",
+        "UL94 V-0 / V-1 (Optional)",
+        "UL94 V-0 (Optional)",
+        "UL94 V-0 (Optional)"
+      ],
+      [
+        "Operating Temperature",
+        "-10°C ~ +60°C",
+        "-15°C ~ +75°C",
+        "-20°C ~ +90°C"
+      ],
+      [
+        "Impact Resistance",
+        "Medium",
+        "Medium-High",
+        "High"
+      ],
+      [
+        "Mechanical Strength",
+        "Standard",
+        "Standard-Plus",
+        "High"
+      ],
+      [
+        "Low Smoke",
+        "Optional",
+        "Possible",
+        "Yes"
+      ],
+      [
+        "Halogen Free",
+        "No",
+        "No",
+        "Yes"
+      ],
+      [
+        "Application",
+        "Standard Indoor Cabling",
+        "Commercial / Indoor Cabling",
+        "Data Center / Telecom"
+      ]
+    ],
+    "note_html": "<strong>Note:</strong> PVC is <strong>not</strong> LSZH. PVC+ABS <strong>may</strong> achieve low smoke, but is <strong>not</strong> halogen-free. While PC+ABS and PPO meets LSZH request. <span class=\"material-note-price\">Price: <span class=\"tag-pvc\">PVC</span> &lt; <span class=\"tag-pvc-abs\">PVC+ABS</span> &lt; <span class=\"tag-pc-abs\">PC+ABS</span></span>"
+  },
+  "capacity_table": {
+    "eyebrow": "Cable Capacity Reference",
+    "title": "Cable Capacity Reference",
+    "description": "Maximum cable capacity may vary depending on cable structure and installation conditions.",
+    "headers": [
+      "Tray Size",
+      "1.6mm",
+      "2.0mm",
+      "3.0mm",
+      "5.2mm",
+      "6.1mm"
+    ],
+    "tables": [
+      {
+        "rate": "50% Fill Rate",
+        "rows": [
+          [
+            "50×50",
+            "650",
+            "450",
+            "200",
+            "60",
+            "40"
+          ],
+          [
+            "120×100",
+            "2300",
+            "1450",
+            "650",
+            "200",
+            "135"
+          ],
+          [
+            "150×100",
+            "2900",
+            "1850",
+            "800",
+            "250",
+            "175"
+          ],
+          [
+            "240×100",
+            "4750",
+            "2900",
+            "1300",
+            "425",
+            "300"
+          ],
+          [
+            "300×100",
+            "5850",
+            "3750",
+            "1650",
+            "550",
+            "380"
+          ],
+          [
+            "360×100",
+            "7000",
+            "4350",
+            "1950",
+            "650",
+            "460"
+          ],
+          [
+            "600×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ]
+        ]
+      },
+      {
+        "rate": "75% Fill Rate",
+        "rows": [
+          [
+            "50×50",
+            "975",
+            "675",
+            "300",
+            "90",
+            "60"
+          ],
+          [
+            "120×100",
+            "3450",
+            "2175",
+            "975",
+            "300",
+            "200"
+          ],
+          [
+            "150×100",
+            "4350",
+            "2775",
+            "1200",
+            "375",
+            "260"
+          ],
+          [
+            "240×100",
+            "6975",
+            "4350",
+            "1950",
+            "630",
+            "450"
+          ],
+          [
+            "300×100",
+            "8775",
+            "5625",
+            "2475",
+            "825",
+            "570"
+          ],
+          [
+            "360×100",
+            "10500",
+            "6525",
+            "2925",
+            "975",
+            "690"
+          ],
+          [
+            "600×100",
+            "17550",
+            "11250",
+            "4950",
+            "1650",
+            "1140"
+          ]
+        ]
+      },
+      {
+        "rate": "100% Fill Rate",
+        "rows": [
+          [
+            "50×50",
+            "1300",
+            "900",
+            "400",
+            "120",
+            "80"
+          ],
+          [
+            "120×100",
+            "4600",
+            "2900",
+            "1300",
+            "400",
+            "270"
+          ],
+          [
+            "150×100",
+            "5800",
+            "3700",
+            "1600",
+            "500",
+            "350"
+          ],
+          [
+            "240×100",
+            "9300",
+            "5800",
+            "2600",
+            "850",
+            "600"
+          ],
+          [
+            "300×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ],
+          [
+            "360×100",
+            "14000",
+            "8700",
+            "3900",
+            "1300",
+            "920"
+          ],
+          [
+            "600×100",
+            "23400",
+            "15000",
+            "6600",
+            "2200",
+            "1520"
+          ]
+        ]
+      }
+    ]
+  },
+  "load_table": {
+    "eyebrow": "Load-Bearing Performance",
+    "title": "Load-Bearing Performance",
+    "description": "Tested under standard installation conditions. After load removal, tray returns to original shape. Deflection requirement: ≤ L/200 and ≤ 7mm.",
+    "headers": [
+      "Item",
+      "60×60",
+      "120×100",
+      "150×100",
+      "240×100",
+      "300×100",
+      "360×100",
+      "600×100"
+    ],
+    "groups": [
+      {
+        "span": "Span 1000mm",
+        "tag": "span-1000",
+        "rows": [
+          [
+            "Load (kg)",
+            "25 kg",
+            "45 kg",
+            "55 kg",
+            "90 kg",
+            "110 kg",
+            "130 kg",
+            "200 kg"
+          ],
+          [
+            "Deflection (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "Span 1500mm",
+        "tag": "span-1500",
+        "rows": [
+          [
+            "Load (kg)",
+            "15 kg",
+            "30 kg",
+            "38 kg",
+            "60 kg",
+            "75 kg",
+            "90 kg",
+            "140 kg"
+          ],
+          [
+            "Deflection (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "Span 2000mm",
+        "tag": "span-2000",
+        "rows": [
+          [
+            "Load (kg)",
+            "8 kg",
+            "18 kg",
+            "25 kg",
+            "40 kg",
+            "50 kg",
+            "60 kg",
+            "95 kg"
+          ],
+          [
+            "Deflection (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "eyebrow": "SYSTEM ACCESSORIES",
+    "title": "System Accessories",
+    "description": "Explore the components below. Complete fittings to support every routing scenario in modern optical pathways.",
+    "items": [
+      {
+        "title": "Fiber Raceway with Cover",
+        "spec": "120/240/300/360/600mm",
+        "image": "/images/Fiber-Raceway-with-Cover.webp",
+        "category": "Main Channel",
+        "video": "/videos/Fiber_Raceway_System_Installation.mp4"
+      },
+      {
+        "title": "Horizontal Elbow 90 Deg",
+        "spec": "Smooth R30 Direction Change",
+        "image": "/images/Horizontal-Elbow-90-deg.webp",
+        "category": "Turn Fitting",
+        "video": "/videos/PPO_90_Snap_Assembly_Trial.mp4"
+      },
+      {
+        "title": "Horizontal Tee",
+        "spec": "3-Way Distribution Junction",
+        "image": "/images/Horizontal-Tee.webp",
+        "category": "Branch Fitting",
+        "video": "/videos/PPO_220_Tee_Assembly.mp4"
+      },
+      {
+        "title": "Horizontal Cross",
+        "spec": "4-Way Optical Interconnect",
+        "image": "/images/Horizontal-Cross.webp",
+        "category": "Cross Fitting",
+        "video": "/videos/PPO_220_Cross_Assembly.mp4"
+      },
+      {
+        "title": "Reducer",
+        "spec": "Channel Transition Adapter",
+        "image": "/images/Reducer.webp",
+        "category": "Adapter",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Upward)",
+        "spec": "Vertical Elevation Rise",
+        "image": "/images/Vertical-Elbow-Upward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Downward)",
+        "spec": "Vertical Drop Route",
+        "image": "/images/Vertical-Elbow-Downward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Down_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Adjustable Fiber Drop Outlet",
+        "spec": "Direct Server Rack Exit",
+        "image": "/images/Adjustable-Fiber-Drop-Outlet.webp",
+        "category": "Drop Fitting",
+        "video": "/videos/PPO_Removable_Outlet_Assembly_v3.mp4"
+      },
+      {
+        "title": "End Cap",
+        "spec": "Channel Closure & Dust Protection",
+        "image": "/images/End-Cap.webp",
+        "category": "Termination"
+      },
+      {
+        "title": "End Cap Outlet",
+        "spec": "End Terminal Exit Drop",
+        "image": "/images/Drop-out-Outlet.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Flared Outlet",
+        "spec": "Gentle Radius Cable Discharge",
+        "image": "/images/Flared-Outlet.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Flexible Conduit",
+        "spec": "50mm Corrugated Protective Tubing",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Conduit Tube"
+      },
+      {
+        "title": "Support System",
+        "spec": "Suspension & Bracket Bracing",
+        "image": "/images/Support-System.webp",
+        "category": "Mounting Bracket"
+      },
+      {
+        "title": "Bolts & Nuts",
+        "spec": "Corrosion-Resistant Fasteners",
+        "image": "/images/Bolts-Nuts.webp",
+        "category": "Hardware"
+      },
+      {
+        "title": "Cover Fixing Clip",
+        "spec": "Secure Snap Clamp Closure",
+        "image": "/images/Cover-Fixing-Clip.webp",
+        "category": "Fastener"
+      },
+      {
+        "title": "Cable Clip",
+        "spec": "Fiber Patch Organizing Clip",
+        "image": "/images/Cable-Clip.webp",
+        "category": "Cable Retainer"
+      }
+    ]
+  },
+  "installation_system": {
+    "eyebrow": "MECHANICAL FASTENING STRUCTURE",
+    "title": "Installation System",
+    "description": "Precision engineering with standardized bolt-and-nut fastening, ensuring high load stability across complex data center overhead networks.",
+    "video": "/videos/Fiber_Raceway_System_Installation.mp4",
+    "cards": [
+      {
+        "title": "Mechanical Fastening Structure",
+        "description": "All PVC & PC+ABS raceway sections and accessories are assembled using bolts and nuts to ensure stable structural performance."
+      },
+      {
+        "title": "High Load Stability",
+        "description": "Bolted connections enhance load-bearing capability and maintain stability in long-span installations."
+      },
+      {
+        "title": "Precise Modular Assembly",
+        "description": "Standardized tray sections and accessories are accurately matched for reliable system integration."
+      },
+      {
+        "title": "Secure Cover Fixing",
+        "description": "The cover is firmly secured to prevent displacement and ensure long-term cable protection."
+      }
+    ]
+  },
+  "structural_strength": {
+    "eyebrow": "RUGGED RELIABILITY",
+    "title": "Structural Strength Verification",
+    "description": "Rigorous mechanical stress and impact testing guarantees zero deflection and total fiber cable protection.",
+    "youtube_embed": "https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2",
+    "cards": [
+      {
+        "title": "Structural Reliability",
+        "description": "PVC & PC+ABS fiber raceway systems are engineered to maintain structural integrity under high mechanical stress."
+      },
+      {
+        "title": "Compression Resistance",
+        "description": "The raceway maintains shape and stability under heavy external pressure without cracking or deformation."
+      },
+      {
+        "title": "Impact Strength",
+        "description": "High-performance materials provide strong impact resistance during transportation and installation."
+      },
+      {
+        "title": "Long-Term Durability",
+        "description": "Stable material properties ensure reliable performance throughout long-term operation."
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "TAILORED MANUFACTURING",
+    "title": "OEM customization for fiber raceway solutions",
+    "description": "At ZhongLiang, we offer comprehensive OEM customization services for our fiber raceway systems. While our molds are standardized for efficient production, we provide the option to customize the branding of your fiber raceway systems by printing your logo or other identifying marks directly on the product. Our team ensures that all customization is done to the highest quality standards, helping your projects stay on brand and on schedule.",
+    "items": [
+      {
+        "title": "Custom Colors",
+        "description": "Choose from a wide range of colors to align with your branding or project specifications.",
+        "image": "/images/Custom-Colors-1024x768.webp"
+      },
+      {
+        "title": "Custom Perforations",
+        "description": "We can also customize perforation patterns to optimize airflow or cable management as needed.",
+        "image": "/images/Custom-Perforations-1024x768.webp"
+      },
+      {
+        "title": "Custom printing",
+        "description": "Can print your company logo or project identification directly on the fiber raceway system.",
+        "image": "/images/Custom-Logos-1024x768.webp"
+      }
+    ]
+  },
+  "certificates_section": {
+    "eyebrow": "CERTIFICATION & COMPLIANCE",
+    "title": "Certificates and testing reports",
+    "description": "Verified by international accredited laboratories for flammability, environmental impact, and mechanical safety.",
+    "features": [
+      {
+        "title": "ISO 9001 Certified Manufacturing",
+        "text": "Production and quality control processes are managed under ISO 9001 quality management system standards."
+      },
+      {
+        "title": "Low Smoke Halogen-Free Verification",
+        "text": "Material performance tested to ensure low smoke emission and safety characteristics."
+      },
+      {
+        "title": "Load Bearing Performance Test",
+        "text": "Structural strength validated under specified load conditions to ensure mechanical stability."
+      },
+      {
+        "title": "Impact Resistance Test",
+        "text": "Impact performance tested to confirm durability during transportation and installation."
+      },
+      {
+        "title": "Combustion & Flame Retardant Test",
+        "text": "Fire performance evaluated to meet flame-retardant FV-0 and safety requirements."
+      },
+      {
+        "title": "Electrical Performance Verification",
+        "text": "Electrical insulation and performance tested according to relevant technical standards."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What is the difference between PVC and PC+ABS raceways?",
+      "answer": "PVC offers the most cost-effective routing solution for standard indoor installations. PC+ABS provides superior impact strength, wider operating temperature (-20°C to +90°C), and halogen-free properties for mission-critical facilities."
+    },
+    {
+      "question": "How are the raceway sections and fittings connected?",
+      "answer": "The PVC & PC-ABS system uses a robust mechanical fastening method with bolts and nuts, ensuring permanent structural stability across overhead spans."
+    },
+    {
+      "question": "What flame retardant ratings do these raceways meet?",
+      "answer": "Both materials comply with GB/T2408-2008 FV-0 flame retardant standards and optional UL94 V-0 ratings, ensuring self-extinguishing safety in telecom environments."
+    },
+    {
+      "question": "What is the maximum load bearing capacity?",
+      "answer": "The raceway system is verified to support up to 200kg per 1-meter span with deflection strictly under 7mm (≤ L/200), returning to original shape after load release."
+    },
+    {
+      "question": "What sizes are available in this screw-fixed system?",
+      "answer": "Full range from 50mm, 120mm, 150mm, 240mm, 300mm, 360mm, up to 600mm widths are available to accommodate diverse cable routing capacities."
+    },
+    {
+      "question": "Does ZhongLiang offer OEM customization for PC-ABS systems?",
+      "answer": "Yes. We offer custom color formulations, precision CNC perforations, and direct corporate branding/logo pad printing."
+    }
+  ],
+  "main_duct_table": {
+    "title": "Main Duct Specifications",
+    "description": "You may combine different sizes within one project according to routing capacity requirements. Standard length is 1000mm or 2000mm depending on the series. Custom configurations are available upon request.",
+    "headers": [
+      "Series",
+      "Product",
+      "Internal Size (W×H×L mm)",
+      "External Size (mm)"
+    ],
+    "rows": [
+      [
+        "50",
+        "50 Duct",
+        "50 × 50 × 2000",
+        "58 × 58 × 2000"
+      ],
+      [
+        "50",
+        "50 Cover",
+        "50 × 7.5 × 2000",
+        "55 × 7.5 × 2000"
+      ],
+      [
+        "120",
+        "120 Duct",
+        "120 × 100 × 2000",
+        "158 × 118 × 2000"
+      ],
+      [
+        "120",
+        "120 Cover",
+        "120 × 12 × 2000",
+        "155 × 12 × 2000"
+      ],
+      [
+        "240",
+        "240 Duct",
+        "240 × 100 × 2000",
+        "278 × 118 × 2000"
+      ],
+      [
+        "240",
+        "240 Cover",
+        "240 × 12 × 2000",
+        "274 × 12 × 2000"
+      ],
+      [
+        "300",
+        "300 Duct",
+        "300 × 100 × 2000",
+        "329 × 113 × 2000"
+      ],
+      [
+        "360",
+        "360 Duct",
+        "360 × 100 × 2000",
+        "396 × 118 × 2000"
+      ],
+      [
+        "360",
+        "360 Cover",
+        "360 × 12 × 2000",
+        "389 × 12 × 2000"
+      ],
+      [
+        "600",
+        "600 Duct",
+        "600 × 100 × 2000",
+        "629 × 118 × 2000"
+      ],
+      [
+        "600",
+        "600 Cover",
+        "600 × 12 × 2000",
+        "620 × 12 × 2000"
+      ]
+    ]
+  }
+}

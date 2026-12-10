@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Insights & Technical Resources | FIBER DUCT",
+    "description": "Read the latest engineering articles, material comparisons, and best practices for fiber optic raceway design in mission-critical facilities."
+  },
+  "hero": {
+    "eyebrow": "INDUSTRY INSIGHTS & GUIDES",
+    "title": "Optical Infrastructure & Material Engineering",
+    "description": "Technical whitepapers, industry standards, and practical guides on routing, protecting, and scaling high-density fiber networks."
+  },
+  "featured": {
+    "eyebrow": "FEATURED ARTICLE",
+    "button_text": "Read Article"
+  },
+  "listing": {
+    "eyebrow": "OUR LATEST STORIES",
+    "title": "Latest Articles",
+    "all_label": "All Articles",
+    "empty_message": "No articles found in this category."
+  },
+  "categories": [
+    "Company News",
+    "Materials",
+    "Industry Insights"
+  ],
+  "cta": {
+    "eyebrow": "STAY CONNECTED",
+    "title": "Let's Talk About Your Project Requirements",
+    "description": "Contact our engineering team to review layout schematics, BIM/CAD libraries, or material compatibility specifications.",
+    "button_text": "Contact Us",
+    "email": "hello@fiberduct.com"
+  }
+}

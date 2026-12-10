@@ -1,0 +1,13 @@
+---
+import ContactPage from "../../components/pages/ContactPage.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "id" } },
+    { params: { lang: "ko" } },
+  ];
+}
+
+const { lang } = Astro.params;
+---
+<ContactPage lang={lang} />

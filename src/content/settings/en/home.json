@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "title": "Fiber Raceway Manufacturer for AI Data Centers & Telecom | FIBER DUCT",
+    "description": "Manufacturer of precision fiber raceway systems, low-smoke zero-halogen PPO ducts, and PC+ABS runners for AI data centers and telecom networks."
+  },
+  "banner": {
+    "image": "/images/banner-fiber-duct.webp",
+    "alt": "Fiber Duct Systems Banner",
+    "imageIpad": "/images/banner-fiber-duct-ipad.webp",
+    "imageMobile": "/images/banner-fiber-duct-mobile.webp"
+  },
+  "hero": {
+    "secondaryButtonLink": "/contact/",
+    "primaryButtonText": "Explore Products",
+    "eyebrow": "PRECISION FIBER RACEWAY SYSTEMS | BACKED BY 20+ YEARS MANUFACTURING",
+    "primaryButtonLink": "#ppo-products",
+    "secondaryButtonText": "REQUEST QUOTE →",
+    "title": "Built for AI. Designed to connect.",
+    "image": "/images/banner-T2-scaled.webp",
+    "description": "Precision fiber raceway systems for efficient cable management in AI data centers and telecom facilities."
+  },
+  "ppoProducts": {
+    "eyebrow": "UL94 V-0 HALOGEN-FREE OPTICAL PATHWAY",
+    "title": "PPO Snap-Fit Fiber Raceway (LSZH)",
+    "viewAllText": "View All Products",
+    "viewAllLink": "/ppo/",
+    "items": [
+      {
+        "title": "PPO Fiber Raceway with Cover",
+        "description": "Straight fiber raceway section with snap-fit cover providing a fully enclosed, dust-proof pathway for fiber optic cable routing.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "tag": "Straight Channel",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal 90° Elbow",
+        "description": "Engineered to change cable direction smoothly while maintaining a strict 30mm bend radius to prevent optical signal loss.",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "tag": "90° Turn",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Cross 4-Way",
+        "description": "Enables multi-directional 4-way cable routing at central intersections with smooth curved guides for safe high-density distribution.",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "tag": "4-Way Junction",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Tee",
+        "description": "Creates branch connections within cable routing systems, allowing efficient cable distribution while maintaining proper bend radius.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "tag": "Tee Branch",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Up Bend",
+        "description": "Smooth vertical upward elevation transition for routing fiber optic cables between different tray heights.",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "tag": "Vertical Up",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Down Bend",
+        "description": "Guides cables vertically downward from overhead raceways toward equipment racks with continuous bend protection.",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "tag": "Vertical Down",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Over-The-Top Drop Outlets",
+        "description": "Retrofit drop outlet guiding cables down to server cabinets from anywhere along the raceway without cutting side walls.",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "tag": "Drop Outlet",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Reducers with Cover",
+        "description": "Connects raceways of different sizes with a protective cover, ensuring smooth cable volume transitions and full radius protection.",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "tag": "Size Transition",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Trumpet Flare Outlets",
+        "description": "Provides a smooth, flared exit for cables, maintaining strict bend radius and eliminating sharp edges at equipment transitions.",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "tag": "Bend Protection",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted Section Joiners",
+        "description": "Engineered to connect raceway sections with adjustable alignment, allowing fine positioning during installation and secure jointing.",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "tag": "Adjustable Coupler",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted End Cap",
+        "description": "Terminates raceway runs while providing slotted breakout access for localized optical patch cords and dust protection.",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "tag": "Terminal Cap",
+        "link": "/ppo/"
+      },
+      {
+        "title": "Unistrut & Ladder Rack Mounting Kits",
+        "description": "Heavy-duty structural brackets for suspending fiber raceway systems from Unistrut channels and overhead ladder racks.",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "tag": "Mounting Bracket",
+        "link": "/ppo/"
+      }
+    ]
+  },
+  "pcAbsProducts": {
+    "eyebrow": "HIGH-IMPACT MODULAR RUNNER SYSTEMS",
+    "title": "PC+ABS Fiber Runner (LSZH)",
+    "viewAllText": "View All Products",
+    "viewAllLink": "/pc-abs/",
+    "items": [
+      {
+        "title": "PC+ABS Fiber Runner Straight",
+        "description": "Straight flame-retardant PC/ABS fiber runner channel delivering high structural rigidity and impact strength for overhead routing.",
+        "image": "/images/PC-ABS-Fiber-Runner-Straight.webp",
+        "tag": "Straight Channel",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Horizontal Bend",
+        "description": "Equipped with built-in curved guiding ribs to route optical fiber cables smoothly around 90° corners while preventing signal loss.",
+        "image": "/images/PC-ABS-Fiber-Runner-Horizontal-Bend.webp",
+        "tag": "90° Turn",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Bend Cover",
+        "description": "Triangular ribbed reinforcement structure providing superior mechanical protection against dust, debris, and external impact.",
+        "image": "/images/PC-ABS-Fiber-Runner-Bend-Cover.webp",
+        "tag": "Fitting Cover",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Tee with Cover",
+        "description": "Versatile T-branch fitting with secure snap-on locking cover allowing cables to route efficiently in three directions.",
+        "image": "/images/PC-ABS-Fiber-Runner-Tee-with-Cover.webp",
+        "tag": "Tee Branch",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Horizontal Cross 4-Way",
+        "description": "Distributes fiber cables across 4 directions in structured routing systems, maintaining continuous bend radius at high capacity.",
+        "image": "/images/Horizontal-Cross.webp",
+        "tag": "4-Way Junction",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Connector",
+        "description": "Quick snap-on locking joint coupler that securely splices channel sections together without tools, ensuring structural alignment.",
+        "image": "/images/PC-ABS-Fiber-Runner-Connector.webp",
+        "tag": "Snap Coupler",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner End Cap",
+        "description": "Secure terminal fitting with side locking tabs that shields the open ends of the raceway against dust and physical damage.",
+        "image": "/images/PC-ABS-Fiber-Runner-End-Cap.webp",
+        "tag": "Terminal End",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Outlet",
+        "description": "Smooth circular exit fitting providing a friction-free transition for dropping fiber cables directly into equipment racks.",
+        "image": "/images/PC-ABS-Fiber-Runner-Outlet.webp",
+        "tag": "Drop Outlet",
+        "link": "/pc-abs/"
+      }
+    ]
+  },
+  "cad": {
+    "eyebrow": "ENGINEERING & CAD SPECS",
+    "title": "Precision 2D & 3D Technical Drawings",
+    "description": "Ensure perfect fit and interface verification with our comprehensive library of engineering CAD drawings and dimensional schematics.",
+    "items": [
+      {
+        "title": "300mm Fiber Raceway Straight Duct",
+        "image": "/images/300mm-fiber-raceway-duct-1024x709.webp",
+        "spec": "300 × 100mm | Straight Section"
+      },
+      {
+        "title": "300mm 90° Horizontal Elbow Bend",
+        "image": "/images/300mm-90-degree-fiber-raceway-bend-1024x709.webp",
+        "spec": "90° Turn | R30mm Radius"
+      },
+      {
+        "title": "300mm 45° Vertical Upward Bend",
+        "image": "/images/300mm-45-degree-fiber-raceway-upper-bend-1024x709.webp",
+        "spec": "45° Elevation | Upward Transition"
+      },
+      {
+        "title": "300mm 45° Vertical Downward Bend",
+        "image": "/images/300mm-45-degree-fiber-raceway-down-bend-1024x709.webp",
+        "spec": "45° Drop | Downward Transition"
+      },
+      {
+        "title": "300mm Horizontal Tee Junction",
+        "image": "/images/300mm-fiber-raceway-tee-1024x709.webp",
+        "spec": "3-Way Split | R30mm Radius"
+      },
+      {
+        "title": "Express Drop Exit & Fiber Output Port",
+        "image": "/images/Fiber-output-port-1024x709.webp",
+        "spec": "Drop Port | Tool-less Exit"
+      },
+      {
+        "title": "100mm Bellows Interface Adapter Plate",
+        "image": "/images/100-bellows-interface-plate-1024x709.webp",
+        "spec": "Conduit Adapter | Flexible Link"
+      },
+      {
+        "title": "300mm Raceway Terminating End Cap",
+        "image": "/images/300mm-end-cap-1024x709.webp",
+        "spec": "End Closure | Dust Protection"
+      }
+    ]
+  },
+  "solutions": {
+    "eyebrow": "APPLICATIONS & SECTORS",
+    "title": "Architected for High-Density Cable Management",
+    "description": "Whether deploying high-speed interconnects in hyperscale AI server clusters, telecom central offices, or enterprise colocation facilities, our raceway systems ensure optimal cable preservation and rapid future expansions.",
+    "image": "/images/Frankfurt-Telekom-Central-Office-Upgrade-1024x683.webp",
+    "buttonText": "Discuss Your Project",
+    "buttonLink": "/contact/"
+  },
+  "factory": {
+    "eyebrow": "PRECISION MANUFACTURING POWER",
+    "title": "Who We Are: Backed by 20+ Years of Manufacturing Excellence",
+    "description": "FIBER DUCT provides and distributes high-quality fiber optic cable management systems designed to meet the needs of network infrastructure, telecommunications, and data center projects while adhering to international quality standards.",
+    "image": "/uploads/under-contruction.png",
+    "stats": [
+      {
+        "value": "20+",
+        "label": "Years Manufacturing"
+      },
+      {
+        "value": "10+",
+        "label": "Extrusion Lines"
+      },
+      {
+        "value": "20+",
+        "label": "Injection Machines"
+      },
+      {
+        "value": "700,000+",
+        "label": "Meters / Year Output"
+      },
+      {
+        "value": "12",
+        "label": "R&D Engineers"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Raw Resin Material Storage",
+        "image": "/images/Resin-raw-material-warehouse-1024x683.webp",
+        "desc": "Strict grade control of virgin PPO and PC+ABS engineering polymers with complete lot traceability."
+      },
+      {
+        "title": "Vertical Raw Material Mixer",
+        "image": "/images/Vertical-drum-mixer-1024x683.webp",
+        "desc": "High-capacity vertical drum blenders ensuring homogeneous dispersion of polymer compounds and flame-retardant additives."
+      },
+      {
+        "title": "Fitting Moulds Storage Warehouse",
+        "image": "/images/Fitting-moulds-warehouse-1024x683.webp",
+        "desc": "Extensive in-house mould library for elbows, tees, crosses, reducers, and drop outlets with dedicated tool numbering."
+      },
+      {
+        "title": "Fittings Injection Molding Workshop",
+        "image": "/images/Fitting-injection-molding-workshop-1024x683.webp",
+        "desc": "Multiple automated injection molding bays dedicated to producing high-impact optical pathway accessories."
+      },
+      {
+        "title": "Heavy-Duty Injection Bay (Powerjet DP1200)",
+        "image": "/images/Fiber-raceway-Injection-Molding-Workshop-1024x683.webp",
+        "desc": "High-tonnage Powerjet DP1200 injection molding machines ensuring high clamping force and seamless structural integrity."
+      },
+      {
+        "title": "Automated Precision Injection Equipment",
+        "image": "/images/Fitting-injection-molding-machine-1024x683.webp",
+        "desc": "Microprocessor-controlled injection units maintaining tight tolerances for snap-fit covers and couplers."
+      },
+      {
+        "title": "Continuous Profile Extrusion Workshop",
+        "image": "/images/Fiber-raceway-extrusion-Workshop-1024x683.webp",
+        "desc": "Specialized multi-cavity extrusion lines forming straight raceway duct bodies with uniform wall thickness."
+      },
+      {
+        "title": "In-Line Forming & Cooling Calibration",
+        "image": "/images/Raceway-extrusion-on-production-1024x683.webp",
+        "desc": "Continuous vacuum calibration and cooling tanks ensuring perfectly straight sections without thermal warping."
+      },
+      {
+        "title": "PPO Finished Channels Staging & QC",
+        "image": "/images/PPO-fiber-raceway-finished-product-1024x683.webp",
+        "desc": "Post-extrusion inspection for snap-fit engagement, surface smoothness, and optical cable safety compliance."
+      },
+      {
+        "title": "In-House Mould Maintenance Workshop",
+        "image": "/images/Fiber-raceway-mould-repair-1024x683.webp",
+        "desc": "Dedicated toolmaker bay equipped for precision CNC refinishing, cavity polishing, and preventive maintenance."
+      },
+      {
+        "title": "Finished Products Storage Warehouse",
+        "image": "/images/Fiber-raceway-finished-products-warehouse-1024x683.webp",
+        "desc": "Systematic multi-tier pallet racking maintaining abundant inventory for immediate customer dispatch."
+      },
+      {
+        "title": "Palletized Export Packaging & Dispatch",
+        "image": "/images/Fiber-raceway-packed-unde-shipping-1024x683.webp",
+        "desc": "Reinforced export cartons strapped on fumigated wooden pallets with moisture protection for safe global delivery."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "WHY CHOOSE OUR FIBER DUCT",
+    "title": "Why Choose Fiber Duct as Your Fiber Raceway Supplier?",
+    "items": [
+      {
+        "title": "A Complete Parts Schedule",
+        "description": "Check ducts, covers, elbows, tees, reducers, outlets, joiners, end caps, and mounting components against the route drawing."
+      },
+      {
+        "title": "Fiber Routing Geometry",
+        "description": "Review usable internal space, bend radius at turns and drops, cable-contact surfaces, and access for future changes."
+      },
+      {
+        "title": "Material and Report Scope",
+        "description": "Match the proposed material, model, thick, color to the relevant available reports. Confirm separately any required flame, smoke, halogen, mechanical, or environmental criteria."
+      },
+      {
+        "title": "Assembly and Supports",
+        "description": "Confirm the actual connection design and mounting hardware for the selected series. Check support positions around branches and fittings."
+      },
+      {
+        "title": "Drawings and Samples",
+        "description": "Use product drawings and an assembled sample to approve dimensions, interface fit, covers, outlets, and any requested custom details."
+      },
+      {
+        "title": "Controlled Production Changes",
+        "description": "Record the approved parts, material construction, and critical dimensions. Agree how any later changes will be reviewed before delivery."
+      }
+    ]
+  },
+  "cases": {
+    "eyebrow": "PROVEN GLOBAL DEPLOYMENTS",
+    "title": "Trusted in Hyperscale Data Centers & Telecom Hubs",
+    "items": [
+      {
+        "title": "Jurong East Data Center Park – Tier III Facility",
+        "location": "Singapore",
+        "category": "Hyperscale Facility",
+        "image": "/images/Jurong-East-Data-Center-Park-Tier-III-Facility-1024x683.webp",
+        "description": "High-density PPO snap-fit fiber raceway deployed across 4 server halls to route multi-fiber trunk cables with zero downtime."
+      },
+      {
+        "title": "Frankfurt Telekom Central Office Upgrade",
+        "location": "Germany",
+        "category": "Carrier Central Office",
+        "image": "/images/Frankfurt-Telekom-Central-Office-Upgrade-1024x683.webp",
+        "description": "Overhead PC+ABS fiber runner installation providing structured routing and express trumpet drop exits into dense optical frames."
+      },
+      {
+        "title": "Dallas Telecom Hub – Core Network Upgrade",
+        "location": "USA",
+        "category": "Interconnect Hub",
+        "image": "/images/Dallas-Telecom-Hub-Core-Network-Upgrade.webp",
+        "description": "Complete 240mm and 300mm raceway backbone routing critical fiber cross-connects with continuous 30mm bend radius protection."
+      },
+      {
+        "title": "Madrid Data Center Expansion – Phase 3",
+        "location": "Spain",
+        "category": "Colocation Center",
+        "image": "/images/Madrid-Data-Center-Expansion-Phase-3-1024x683.webp",
+        "description": "Modular snap-fit assembly reduced project installation time by 35% across high-density white space containment aisles."
+      },
+      {
+        "title": "Buenos Aires Metro Line H – Communication Systems",
+        "location": "Argentina",
+        "category": "Transit Infrastructure",
+        "image": "/images/Buenos-Aires-Metro-Line-H-Communication-Systems-1024x683.webp",
+        "description": "Halogen-free, flame-retardant optical pathway protecting signaling and telecommunication links in passenger transit hubs."
+      },
+      {
+        "title": "Istanbul Financial Center – ICT Infrastructure",
+        "location": "Turkey",
+        "category": "Enterprise Campus",
+        "image": "/images/Istanbul-Financial-Center-ICT-Infrastructure-1024x683.webp",
+        "description": "Large-scale fiber duct network routing optical fiber between primary data vaults and corporate trading floors."
+      }
+    ],
+    "description": "Our systems are used in data centers, telecom equipment rooms, and building communications infrastructure. They provide dedicated routes for fiber cables between distribution points and equipment. Planning should cover the whole route: straight runs, changes of direction, branches, rack drops, and maintenance access. Select fittings and supports that suit the cable requirements and available installation space."
+  },
+  "testimonials": {
+    "eyebrow": "WHAT CLIENTS SAY",
+    "title": "Trusted by Contractors & Distributors Worldwide",
+    "items": [
+      {
+        "quote": "We've installed this fiber raceway system in three major data center projects. The tool-free snap-fit assembly saved our crews hours on site, and the dimensional consistency across batches is exceptional.",
+        "name": "Carlos Martínez",
+        "role": "Data Center Contractor, Spain"
+      },
+      {
+        "quote": "The flexibility of choosing between snap-fit and heavy-duty screw assembly helps us adapt to diverse site constraints. FIBER DUCT deliver exactly what they promise every time.",
+        "name": "Mehmet Yılmaz",
+        "role": "Telecom Infrastructure Contractor, Turkey"
+      },
+      {
+        "quote": "Our customers require custom private labelling. Great ODM engineering support, fast sample turnaround, and reliable palletized shipping to South America.",
+        "name": "Sofia Rodríguez",
+        "role": "Distributor, Argentina"
+      },
+      {
+        "quote": "Third-party test reports for low-smoke halogen-free compliance gave our enterprise clients complete confidence. We now specify these raceways for all structured cabling tenders.",
+        "name": "David Tan",
+        "role": "Data Center Contractor, Singapore"
+      },
+      {
+        "quote": "We sourced thousands of meters for national telecom upgrades. The fit and finish are consistent, and the pricing is highly competitive compared to local alternatives.",
+        "name": "Nadia Hassan",
+        "role": "Telecom Project Manager, Egypt"
+      },
+      {
+        "quote": "Reliable partner with fast response. Our data center clients appreciate the PPO material option – perfect for flame-retardant indoor use in demanding environments.",
+        "name": "Klaus Weber",
+        "role": "Distributor, Germany"
+      }
+    ]
+  },
+  "resources": {
+    "eyebrow": "QUALITY ASSURANCE & TESTING",
+    "title": "Quality Assurance and Industry Certifications",
+    "subtitle": "Certifications That Build Trust & Win Bids",
+    "description": "Ask for the quality documents relevant to your selected material and model. Check the product identification, test method, sample details, and reported results against your project specification. A report for one material or sample should not be treated as evidence for every product in the range. Confirm which documents apply before sample approval or ordering.",
+    "items": [
+      {
+        "title": "ISO 9001:2015 Certification",
+        "description": "Ensures our manufacturing processes meet international quality management standards.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "PC-ABS Fiber Raceway Performance Test Report",
+        "description": "Includes tests for appearance & dimensions, deflection, impact resistance, load-bearing capacity, electrical performance, etc.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "Polymer Fire Performance & Physical Test Report",
+        "description": "Covers sizes, deflection, impact resistance, load-bearing capacity, electrical performance, and includes combustion flammability tests for safety.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+    "title": "Fiber Optic Raceway Technical FAQs",
+    "items": [
+      {
+        "question": "What materials do you offer for fiber raceway systems?",
+        "answer": "We offer PPO (Polyphenylene Oxide) and PC+ABS systems. Both provide low-smoke zero-halogen (LSZH) and UL94 V-0 flame-retardant performance engineered specifically for indoor hyperscale data centers, telco exchanges, and optical network environments."
+      },
+      {
+        "question": "What fiber channel widths are available?",
+        "answer": "Standard widths include 50mm, 100mm, 120mm, 240mm, 300mm, 360mm, and 600mm. Custom sizes and profile extrusions are also available upon request."
+      },
+      {
+        "question": "Can color or product branding (OEM/ODM) be customized?",
+        "answer": "Yes. Share your RAL reference color, artwork, and components to be customized. We support custom colors, custom tooling, hole perforation patterns, and customer branding."
+      },
+      {
+        "question": "How are the raceway systems installed?",
+        "answer": "Our modular systems feature tool-free snap-fit joiners for rapid assembly without drilling. For high-load environments, heavy-duty slotted joiners with stainless fasteners and unistrut brackets are also available."
+      },
+      {
+        "question": "Can you provide samples and CAD drawings?",
+        "answer": "Yes. We provide 2D CAD drawings, 3D STEP files, and physical evaluation sample kits to help your engineering team verify route geometry and cabinet interface fit before ordering."
+      },
+      {
+        "question": "What is the standard production lead time?",
+        "answer": "Standard lead time is 10–15 working days. Custom molds or bespoke colors require an additional 7–10 working days. Confirmed dispatch schedules are provided in your formal quotation."
+      },
+      {
+        "question": "How are the products packaged for export?",
+        "answer": "Our export standard is reinforced multi-wall corrugated cartons stacked on fumigated wooden pallets, wrapped with stretch film and reinforced strapping for secure international sea or air freight."
+      },
+      {
+        "question": "What test reports are available?",
+        "answer": "Available reports include ISO 9001:2015 certification, UL94 V-0 flammability reports, Low Smoke and Halogen-Free testing reports, and RoHS/REACH compliance documentation."
+      },
+      {
+        "question": "What are the payment terms?",
+        "answer": "Standard commercial terms are 40% deposit upon order confirmation and 60% balance before shipment, with agreed terms reflected on the proforma invoice."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "PARTNER WITH US",
+    "title": "Ready to Optimize Your Optical Network Infrastructure?",
+    "description": "Speak directly with our technical engineering team for product sizing, CAD layouts, custom cut lengths, or commercial wholesale pricing.",
+    "buttonText": "Request Engineering Consultation",
+    "email": "sales@fiber-duct.com"
+  },
+  "products": {
+    "eyebrow": "UL94 V-0 HALOGEN-FREE OPTICAL PATHWAY",
+    "title": "PPO Snap-Fit Fiber Raceway (LSZH)",
+    "viewAllText": "View All Products",
+    "viewAllLink": "/ppo/",
+    "items": [
+      {
+        "title": "PPO Fiber Raceway with Cover",
+        "description": "Straight fiber raceway section with snap-fit cover providing a fully enclosed, dust-proof pathway for fiber optic cable routing.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "tag": "Straight Channel",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal 90° Elbow",
+        "description": "Engineered to change cable direction smoothly while maintaining a strict 30mm bend radius to prevent optical signal loss.",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "tag": "90° Turn",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Cross 4-Way",
+        "description": "Enables multi-directional 4-way cable routing at central intersections with smooth curved guides for safe high-density distribution.",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "tag": "4-Way Junction",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Tee",
+        "description": "Creates branch connections within cable routing systems, allowing efficient cable distribution while maintaining proper bend radius.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "tag": "Tee Branch",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Up Bend",
+        "description": "Smooth vertical upward elevation transition for routing fiber optic cables between different tray heights.",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "tag": "Vertical Up",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Down Bend",
+        "description": "Guides cables vertically downward from overhead raceways toward equipment racks with continuous bend protection.",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "tag": "Vertical Down",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Over-The-Top Drop Outlets",
+        "description": "Retrofit drop outlet guiding cables down to server cabinets from anywhere along the raceway without cutting side walls.",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "tag": "Drop Outlet",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Reducers with Cover",
+        "description": "Connects raceways of different sizes with a protective cover, ensuring smooth cable volume transitions and full radius protection.",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "tag": "Size Transition",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Trumpet Flare Outlets",
+        "description": "Provides a smooth, flared exit for cables, maintaining strict bend radius and eliminating sharp edges at equipment transitions.",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "tag": "Bend Protection",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted Section Joiners",
+        "description": "Engineered to connect raceway sections with adjustable alignment, allowing fine positioning during installation and secure jointing.",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "tag": "Adjustable Coupler",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted End Cap",
+        "description": "Terminates raceway runs while providing slotted breakout access for localized optical patch cords and dust protection.",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "tag": "Terminal Cap",
+        "link": "/ppo/"
+      },
+      {
+        "title": "Unistrut & Ladder Rack Mounting Kits",
+        "description": "Heavy-duty structural brackets for suspending fiber raceway systems from Unistrut channels and overhead ladder racks.",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "tag": "Mounting Bracket",
+        "link": "/ppo/"
+      }
+    ]
+  }
+}

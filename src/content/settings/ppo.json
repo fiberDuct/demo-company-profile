@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "title": "PPO Snap-Fit Tool-Free Fiber Raceway System | FIBER DUCT",
+    "description": "Halogen-free optical raceway manufactured from high-performance PPO polymer. Engineered for AI data centers with zero toxic gas emissions, UL94 V-0 flame rating, and tool-free snap-fit installation."
+  },
+  "hero": {
+    "eyebrow": "PPO SNAP-FIT FIBER RACEWAY (LSZH)",
+    "title": "PPO Snap-Fit Tool-Free Fiber Raceway System",
+    "description": "Engineered from advanced Polyphenylene Oxide (PPO) polymer, providing extreme thermal resistance, zero halogen emissions, and rapid snap-fit toolless assembly for hyperscale data centers.",
+    "button_text": "Explore System Specs",
+    "button_link": "#specifications",
+    "image": "/images/PPO-fiber-raceway-with-cover.webp",
+    "image_alt": "PPO snap-fit tool-free fiber raceway system with cover"
+  },
+  "overview": {
+    "eyebrow": "ENGINEERING BENCHMARK",
+    "title": "Designed for Mission-Critical Optical Infrastructure",
+    "description": "Hyperscale AI clusters and high-density server halls require strict pathway protection that prevents micro-bending losses and eliminates toxic corrosive emissions during thermal incidents.",
+    "features": [
+      {
+        "title": "100% Halogen-Free (LSZH)",
+        "description": "Emits zero corrosive acid gas or halogen compounds when exposed to fire, safeguarding sensitive optical transceivers and active server hardware.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report-768x1024.webp",
+        "image_alt": "Halogen-free test compliance"
+      },
+      {
+        "title": "Tool-Free Snap-Fit Assembly",
+        "description": "Patented snap-on channel connectors and covers drastically accelerate on-site installation without requiring screws, rivets, or special tools.",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "image_alt": "Snap-fit tool-free slotted joiner"
+      },
+      {
+        "title": "Certified UL94 V-0 Flammability",
+        "description": "Self-extinguishing in under 10 seconds without dripping flaming particles, fully compliant with international mission-critical data center safety standards.",
+        "image": "/images/fiber-raceway-testing-report-768x1024.webp",
+        "image_alt": "UL94 V-0 fire test certificate"
+      },
+      {
+        "title": "Guaranteed ≥30mm Bend Radius",
+        "description": "Precision-contoured elbows, tees, and drop trumpets prevent fiber macro-bending and maintain flawless high-speed optical transmission.",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "image_alt": "Bend radius controlled trumpet drop outlet"
+      }
+    ]
+  },
+  "material_table": {
+    "eyebrow": "MATERIAL ADVANTAGES",
+    "title": "PPO Polymer vs Standard Polymers",
+    "description": "Comparative technical performance data demonstrating the superior safety and durability of PPO in high-density data halls.",
+    "headers": [
+      "Technical Property",
+      "PPO (LSZH) Benchmark",
+      "Standard Plastics"
+    ],
+    "rows": [
+      [
+        "Flammability Rating (UL94)",
+        "UL94 V-0 (Self-extinguishing <10s)",
+        "HB / V-2 (Flammable or dripping)"
+      ],
+      [
+        "Halogen Content (IEC 60754)",
+        "Zero Halogen (<0.1%)",
+        "High Halogen (>15%)"
+      ],
+      [
+        "Smoke Density (ASTM E662)",
+        "Ds max < 150 (Low Smoke)",
+        "Ds max > 450 (Heavy Dense Smoke)"
+      ],
+      [
+        "Toxicity Index (NES 713)",
+        "Ultra Low (<2.0)",
+        "High Corrosive Acid Fumes"
+      ],
+      [
+        "Heat Deflection Temp (HDT)",
+        "> 105 °C (1.8 MPa)",
+        "65 °C - 75 °C"
+      ],
+      [
+        "Operating Temperature Range",
+        "-40 °C to +85 °C",
+        "-10 °C to +60 °C"
+      ],
+      [
+        "Environmental Compliance",
+        "RoHS, REACH, Halogen-Free",
+        "Requires Plasticizers"
+      ]
+    ]
+  },
+  "capacity_table": {
+    "eyebrow": "SYSTEM DIMENSIONS",
+    "title": "Main Duct Specifications & Cable Capacity",
+    "description": "Certified fiber cable capacities calculated based on standard 50% fill ratio for optimal airflow and expansion.",
+    "headers": [
+      "Channel Size (W × H)",
+      "Internal Cross-Section",
+      "2.0mm Patch Cords (50% Fill)",
+      "3.0mm Patch Cords (50% Fill)"
+    ],
+    "rows": [
+      [
+        "120 × 100 mm",
+        "12,000 mm²",
+        "~800 cables",
+        "~400 cables"
+      ],
+      [
+        "240 × 100 mm",
+        "24,000 mm²",
+        "~1,600 cables",
+        "~800 cables"
+      ],
+      [
+        "300 × 100 mm",
+        "30,000 mm²",
+        "~2,400 cables",
+        "~1,200 cables"
+      ],
+      [
+        "360 × 100 mm",
+        "36,000 mm²",
+        "~3,000 cables",
+        "~1,500 cables"
+      ]
+    ]
+  },
+  "accessories": {
+    "eyebrow": "MODULAR SYSTEM COMPONENTS",
+    "title": "Complete PPO Snap-Fit System Accessories",
+    "description": "Comprehensive range of injection-molded fittings designed for seamless snap-fit tool-free routing.",
+    "items": [
+      {
+        "title": "PPO Straight Channel with Cover",
+        "spec": "120/240/300/360mm",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "category": "Main Channel"
+      },
+      {
+        "title": "90° Horizontal Elbow",
+        "spec": "Smooth R30 Bend",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Horizontal Tee Junction",
+        "spec": "3-Way Distribution",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "category": "Branch Fitting"
+      },
+      {
+        "title": "4-Way Horizontal Cross",
+        "spec": "4-Way Interconnect",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "category": "Cross Fitting"
+      },
+      {
+        "title": "Straight Reducer with Cover",
+        "spec": "Dimension Transition",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "category": "Adapter"
+      },
+      {
+        "title": "Trumpet Drop Exit Outlet",
+        "spec": "Gentle Cable Fall",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Over-the-Top Drop Outlet",
+        "spec": "Direct Rack Feed",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Tool-Free Slotted Joiner",
+        "spec": "Rapid Snap Coupling",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "category": "Connector"
+      },
+      {
+        "title": "Slotted Raceway End Cap",
+        "spec": "Dust & Cable Closure",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "category": "Termination"
+      },
+      {
+        "title": "45° Upward Elevation Bend",
+        "spec": "Vertical Rise",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "category": "Elevation"
+      },
+      {
+        "title": "45° Downward Elevation Bend",
+        "spec": "Vertical Drop",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "category": "Elevation"
+      },
+      {
+        "title": "Unistrut & Ceiling Mounting Kit",
+        "spec": "Heavy-Duty Steel",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "category": "Mounting Bracket"
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "FACTORY OEM & ODM",
+    "title": "Custom Engineering & OEM Services",
+    "description": "Tailored manufacturing capabilities to meet specific branding, routing geometry, and facility requirements.",
+    "items": [
+      {
+        "title": "Custom Colors & Finishes",
+        "description": "Standard optical yellow, traffic orange, enterprise grey, or custom RAL/Pantone color matching for dedicated networks.",
+        "image": "/images/placeholder.svg"
+      },
+      {
+        "title": "Custom Slotted Perforations",
+        "description": "High-density break-away fingers and precision wall cutouts for customized high-density optical jumper breakouts.",
+        "image": "/images/placeholder.svg"
+      },
+      {
+        "title": "Custom Branding & Embossed Logos",
+        "description": "Permanent mold engraving or pad printing of your brand, project identification, or warning labels on duct covers.",
+        "image": "/images/placeholder.svg"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Why is PPO preferred over standard plastics in hyperscale data centers?",
+      "answer": "PPO is 100% halogen-free (LSZH) and self-extinguishing (UL94 V-0). In a thermal event, standard plastics release highly acidic and toxic gases that rapidly corrode optical transceivers and circuit boards. PPO emits virtually zero toxic fumes or corrosive smoke."
+    },
+    {
+      "question": "What is the tool-free snap-fit assembly method?",
+      "answer": "Our PPO system uses integrated spring-tension slotted joiners and snap-on covers. Installers can snap sections and fittings together securely in seconds without drilling, riveting, or using screws."
+    },
+    {
+      "question": "What sizes are available for the PPO snap-fit system?",
+      "answer": "We manufacture 4 standard channel sizes: 120×100mm, 240×100mm, 300×100mm, and 360×100mm, with matching tool-free elbows, tees, crosses, and drop kits for each size."
+    },
+    {
+      "question": "Are physical sample kits and test certificates available for project evaluation?",
+      "answer": "Yes. We provide comprehensive project sample boxes containing duct profiles, snap joiners, and drop fittings, along with complete third-party ISO, UL94 V-0, and LSZH lab test reports."
+    }
+  ]
+}

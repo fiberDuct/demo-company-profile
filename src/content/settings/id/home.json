@@ -1,0 +1,611 @@
+{
+  "contact": {
+    "eyebrow": "BERMITRA DENGAN KAMI",
+    "title": "Siap Mengoptimalkan Infrastruktur Jaringan Optik Anda?",
+    "description": "Hubungi tim teknis kami langsung untuk perhitungan dimensi produk, layout CAD, panjang potong kustom, atau penawaran harga komersial.",
+    "buttonText": "Ajukan Konsultasi Teknis",
+    "email": "sales@fiber-duct.com"
+  },
+  "pcAbsProducts": {
+    "eyebrow": "SISTEM RUNNER MODULAR KETAHANAN TINGGI",
+    "title": "PC+ABS Fiber Runner (LSZH)",
+    "viewAllText": "Lihat Semua Produk ↗",
+    "viewAllLink": "/pc-abs/",
+    "items": [
+      {
+        "title": "PC+ABS Fiber Runner Lurus",
+        "description": "Kanal runner lurus berbahan PC/ABS tahan api dengan kekakuan struktural tinggi dan ketahanan benturan superior.",
+        "image": "/images/PC-ABS-Fiber-Runner-Straight.webp",
+        "tag": "Kanal Lurus",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Horizontal Bend",
+        "description": "Dilengkapi rusuk pemandu lengkung untuk membelokkan kabel 90° secara mulus dan mencegah redaman sinyal.",
+        "image": "/images/PC-ABS-Fiber-Runner-Horizontal-Bend.webp",
+        "tag": "Belokan 90°",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Penutup Bend",
+        "description": "Struktur penguat rusuk segitiga yang memberikan perlindungan mekanis superior dari debu dan benturan eksternal.",
+        "image": "/images/PC-ABS-Fiber-Runner-Bend-Cover.webp",
+        "tag": "Penutup Fitting",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Tee dengan Penutup",
+        "description": "Fitting percabangan T serbaguna dengan penutup snap-on yang mengunci rapat untuk distribusi kabel ke tiga arah.",
+        "image": "/images/PC-ABS-Fiber-Runner-Tee-with-Cover.webp",
+        "tag": "Percabangan T",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Horizontal Cross 4 Arah",
+        "description": "Mendistribusikan kabel fiber ke 4 arah pada sistem terstruktur dengan radius tekukan terjaga pada kapasitas tinggi.",
+        "image": "/images/Horizontal-Cross.webp",
+        "tag": "Persimpangan 4-Arah",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Konektor",
+        "description": "Kopler sambungan kunci snap-on cepat untuk menyambung kanal secara kokoh tanpa alat khusus dan menjaga kelurusan.",
+        "image": "/images/PC-ABS-Fiber-Runner-Connector.webp",
+        "tag": "Kopler Snap-On",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner End Cap",
+        "description": "Fitting ujung tertutup dengan tab pengunci samping untuk melindungi bagian akhir raceway dari debu dan kerusakan.",
+        "image": "/images/PC-ABS-Fiber-Runner-End-Cap.webp",
+        "tag": "Ujung Terminasi",
+        "link": "/pc-abs/"
+      },
+      {
+        "title": "PC+ABS Fiber Runner Outlet",
+        "description": "Fitting drop bundar halus yang memberikan jalur bebas gesekan untuk penurunan kabel langsung ke dalam rak server.",
+        "image": "/images/PC-ABS-Fiber-Runner-Outlet.webp",
+        "tag": "Outlet Drop",
+        "link": "/pc-abs/"
+      }
+    ]
+  },
+  "cases": {
+    "eyebrow": "PORTOFOLIO PROYEK GLOBAL",
+    "title": "Dipercaya di Pusat Data Hyperscale & Sentral Telekomunikasi",
+    "items": [
+      {
+        "title": "Jurong East Data Center Park – Fasilitas Tier III",
+        "location": "Singapura",
+        "category": "Fasilitas Hyperscale",
+        "image": "/images/Jurong-East-Data-Center-Park-Tier-III-Facility-1024x683.webp",
+        "description": "Fiber raceway snap-fit PPO berdensitas tinggi dipasang di 4 ruang server untuk perutean kabel trunk multi-fiber tanpa downtime."
+      },
+      {
+        "title": "Pembaruan Kantor Sentral Telekomunikasi Frankfurt",
+        "location": "Jerman",
+        "category": "Sentral Telekomunikasi",
+        "image": "/images/Frankfurt-Telekom-Central-Office-Upgrade-1024x683.webp",
+        "description": "Pemasangan fiber runner PC+ABS overhead menyediakan perutean terstruktur dan drop trumpet ke frame distribusi optik padat."
+      },
+      {
+        "title": "Dallas Telecom Hub – Upgrade Jaringan Inti",
+        "location": "Amerika Serikat",
+        "category": "Pusat Interkoneksi",
+        "image": "/images/Dallas-Telecom-Hub-Core-Network-Upgrade.webp",
+        "description": "Jalur backbone raceway 240mm dan 300mm lengkap untuk koneksi lintas serat kritis dengan perlindungan radius lengkung 30mm."
+      },
+      {
+        "title": "Ekspansi Data Center Madrid – Fase 3",
+        "location": "Spanyol",
+        "category": "Fasilitas Kolokasi",
+        "image": "/images/Madrid-Data-Center-Expansion-Phase-3-1024x683.webp",
+        "description": "Perakitan modular snap-fit memangkas waktu instalasi proyek sebesar 35% di sepanjang lorong containment server berdensitas tinggi."
+      },
+      {
+        "title": "Metro Buenos Aires Jalur H – Sistem Komunikasi",
+        "location": "Argentina",
+        "category": "Infrastruktur Transit",
+        "image": "/images/Buenos-Aires-Metro-Line-H-Communication-Systems-1024x683.webp",
+        "description": "Jalur optik bebas halogen dan tahan api yang melindungi jaringan persinyalan dan telekomunikasi pada pusat transportasi penumpang."
+      },
+      {
+        "title": "Pusat Keuangan Istanbul – Infrastruktur TIK",
+        "location": "Turki",
+        "category": "Kampus Enterprise",
+        "image": "/images/Istanbul-Financial-Center-ICT-Infrastructure-1024x683.webp",
+        "description": "Jaringan saluran kabel fiber skala besar yang menghubungkan brankas data primer dengan lantai perdagangan korporat."
+      }
+    ],
+    "description": "Sistem kami telah terpasang di berbagai pusat data internasional, ruang peralatan telekomunikasi, dan infrastruktur komunikasi gedung bertingkat. Perencanaan rute kabel harus mencakup keseluruhan jalur: bentang lurus, perubahan arah horizontal/vertikal, percabangan cabang, titik drop ke rak, serta akses pemeliharaan berkala. Pilihlah fitting dan braket gantungan yang sesuai dengan kapasitas beban kabel dan ruang instalasi yang tersedia."
+  },
+  "products": {
+    "eyebrow": "SISTEM JALUR OPTIK BEBAS HALOGEN UL94 V-0",
+    "title": "PPO Snap-Fit Fiber Raceway (LSZH)",
+    "viewAllText": "Lihat Semua Produk",
+    "viewAllLink": "/ppo/",
+    "items": [
+      {
+        "title": "PPO Fiber Raceway dengan Penutup",
+        "description": "Bagian raceway lurus dengan penutup snap-fit memberikan jalur tertutup dan bebas debu untuk perutean kabel fiber optik.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "tag": "Kanal Lurus",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal 90° Elbow",
+        "description": "Dirancang untuk mengubah arah kabel secara mulus dengan mempertahankan radius tekukan 30mm agar sinyal optik tidak terganggu.",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "tag": "Belokan 90°",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Cross 4 Arah",
+        "description": "Memungkinkan distribusi kabel 4 arah di persimpangan utama dengan pemandu lengkung halus untuk kepadatan kabel tinggi.",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "tag": "Persimpangan 4-Arah",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Tee",
+        "description": "Membuat percabangan T dalam sistem perutean kabel, mendukung distribusi efisien dengan perlindungan radius tekuk.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "tag": "Percabangan T",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Up Bend",
+        "description": "Transisi elevasi vertikal ke atas untuk mengarahkan kabel fiber optik antar ketinggian tray yang berbeda.",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "tag": "Vertikal Atas",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Down Bend",
+        "description": "Mengarahkan kabel secara vertikal ke bawah dari raceway atas menuju rak server dengan perlindungan tekukan konstan.",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "tag": "Vertikal Bawah",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Over-The-Top Drop Outlet",
+        "description": "Outlet drop retrofit untuk mengarahkan kabel ke kabinet server dari posisi mana saja tanpa perlu memotong dinding raceway.",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "tag": "Outlet Drop",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Reducer dengan Penutup",
+        "description": "Menghubungkan raceway dengan ukuran berbeda lengkap dengan penutup pelindung, menjaga transisi kabel tetap mulus.",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "tag": "Transisi Ukuran",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Outlet Terompet (Trumpet Flare)",
+        "description": "Menyediakan jalur keluar melengkung halus untuk kabel, mempertahankan radius tekukan aman dan menghilangkan sudut tajam.",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "tag": "Proteksi Tekukan",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted Joiner Sambungan",
+        "description": "Dirancang untuk menyambung bagian raceway dengan kelurusan yang dapat disesuaikan, memastikan perakitan presisi dan kuat.",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "tag": "Kopler Fleksibel",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO End Cap Berlubang (Slotted)",
+        "description": "Menutup ujung jalur raceway sekaligus menyediakan akses celah keluar untuk kabel patch cord optik serta proteksi debu.",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "tag": "Penutup Ujung",
+        "link": "/ppo/"
+      },
+      {
+        "title": "Kit Pemasangan Unistrut & Ladder Rack",
+        "description": "Bracket struktural tugas berat untuk menggantung sistem raceway fiber pada profil Unistrut dan overhead ladder rack.",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "tag": "Bracket Penyangga",
+        "link": "/ppo/"
+      }
+    ]
+  },
+  "meta": {
+    "title": "Produsen Fiber Raceway untuk Data Center AI & Telekomunikasi | FIBER DUCT",
+    "description": "Produsen sistem raceway fiber optik presisi, saluran PPO bebas halogen (LSZH), dan runner PC+ABS untuk pusat data AI dan jaringan telekomunikasi."
+  },
+  "resources": {
+    "eyebrow": "JAMINAN MUTU & PENGUJIAN",
+    "title": "Jaminan Mutu dan Sertifikasi Industri",
+    "subtitle": "Sertifikasi yang Membangun Kepercayaan & Memenangkan Tender Proyek",
+    "description": "Mintalah dokumen mutu yang relevan dengan jenis material dan model yang Anda pilih. Periksa identifikasi produk, metode pengujian standar, rincian sampel uji, dan laporan hasil resmi terhadap spesifikasi proyek Anda. Laporan pengujian untuk satu jenis sampel tidak boleh dianggap mewakili seluruh lini produk. Pastikan kelengkapan dokumen yang berlaku sebelum persetujuan sampel atau pemesanan skala besar.",
+    "items": [
+      {
+        "title": "Sertifikasi ISO 9001:2015",
+        "description": "Memastikan seluruh proses manufaktur dan rantai mutu kami memenuhi standar manajemen kualitas internasional.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "Laporan Uji Performa Fiber Raceway PC-ABS",
+        "description": "Mencakup pengujian dimensi visual, defleksi lengkung, ketahanan benturan, kapasitas beban struktural, serta insulasi elektrikal.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "Laporan Uji Ketahanan Api & Fisik Polimer",
+        "description": "Mencakup verifikasi dimensi, defleksi beban gantung, ketahanan mekanis, dan pengujian karakteristik mudah terbakar untuk keselamatan operasional.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  },
+  "cad": {
+    "eyebrow": "SPESIFIKASI CAD & TEKNIK",
+    "title": "Gambar Teknis Presisi 2D & 3D",
+    "description": "Pastikan kecocokan dimensi dan verifikasi rute dengan perpustakaan lengkap gambar teknik CAD dan skema dimensional kami.",
+    "items": [
+      {
+        "title": "Duct Lurus Fiber Raceway 300mm",
+        "image": "/images/300mm-fiber-raceway-duct-1024x709.webp",
+        "spec": "300 × 100mm | Bagian Lurus"
+      },
+      {
+        "title": "Belokan Siku Horizontal 90° 300mm",
+        "image": "/images/300mm-90-degree-fiber-raceway-bend-1024x709.webp",
+        "spec": "Belokan 90° | Radius R30mm"
+      },
+      {
+        "title": "Belokan Vertikal Atas 45° 300mm",
+        "image": "/images/300mm-45-degree-fiber-raceway-upper-bend-1024x709.webp",
+        "spec": "Elevasi 45° | Transisi Naik"
+      },
+      {
+        "title": "Belokan Vertikal Bawah 45° 300mm",
+        "image": "/images/300mm-45-degree-fiber-raceway-down-bend-1024x709.webp",
+        "spec": "Drop 45° | Transisi Turun"
+      },
+      {
+        "title": "Percabangan Tee Horizontal 300mm",
+        "image": "/images/300mm-fiber-raceway-tee-1024x709.webp",
+        "spec": "Cabang 3-Arah | Radius R30mm"
+      },
+      {
+        "title": "Outlet Drop Port Fiber Output",
+        "image": "/images/Fiber-output-port-1024x709.webp",
+        "spec": "Port Drop | Pemasangan Cepat"
+      },
+      {
+        "title": "Plat Antarmuka Adapter Bellows 100mm",
+        "image": "/images/100-bellows-interface-plate-1024x709.webp",
+        "spec": "Adapter Konduit | Tautan Fleksibel"
+      },
+      {
+        "title": "Tutup Ujung End Cap Raceway 300mm",
+        "image": "/images/300mm-end-cap-1024x709.webp",
+        "spec": "Terminasi Ujung | Proteksi Debu"
+      }
+    ]
+  },
+  "factory": {
+    "eyebrow": "KEKUATAN MANUFAKTUR PRESISI",
+    "title": "Tentang Kami: Didukung 20+ Tahun Keunggulan Manufaktur",
+    "description": "FIBER DUCT menyediakan dan mendistribusikan sistem manajemen kabel serat optik berkualitas tinggi yang dirancang untuk memenuhi kebutuhan infrastruktur jaringan, telekomunikasi, dan proyek pusat data (data center), dengan tetap mengacu pada standar kualitas internasional.",
+    "image": "/uploads/under-contruction.png",
+    "stats": [
+      {
+        "value": "20+",
+        "label": "Tahun Manufaktur"
+      },
+      {
+        "value": "10+",
+        "label": "Lini Ekstrusi"
+      },
+      {
+        "value": "20+",
+        "label": "Mesin Injeksi"
+      },
+      {
+        "value": "700.000+",
+        "label": "Meter / Tahun Output"
+      },
+      {
+        "value": "12",
+        "label": "Insinyur R&D"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Gudang Bahan Baku Resin",
+        "image": "/images/Resin-raw-material-warehouse-1024x683.webp",
+        "desc": "Kontrol ketat biji resin murni PPO dan PC+ABS kelas teknik dengan pelacakan nomor lot menyeluruh."
+      },
+      {
+        "title": "Mixer Bahan Baku Vertikal",
+        "image": "/images/Vertical-drum-mixer-1024x683.webp",
+        "desc": "Mesin pencampur drum vertikal kapasitas tinggi memastikan dispersi homogen senyawa polimer dan aditif tahan api."
+      },
+      {
+        "title": "Gudang Cetakan Fitting Presisi",
+        "image": "/images/Fitting-moulds-warehouse-1024x683.webp",
+        "desc": "Inventaris cetakan injeksi internal untuk elbow, tee, cross, reducer, dan outlet dengan penomoran terdata rapi."
+      },
+      {
+        "title": "Bengkel Cetak Injeksi Fitting",
+        "image": "/images/Fitting-injection-molding-workshop-1024x683.webp",
+        "desc": "Lini pencetakan injeksi otomatis untuk memproduksi seluruh aksesori dan fitting jalur kabel optik berkualitas tinggi."
+      },
+      {
+        "title": "Mesin Injeksi Heavy-Duty (Powerjet DP1200)",
+        "image": "/images/Fiber-raceway-Injection-Molding-Workshop-1024x683.webp",
+        "desc": "Mesin injeksi tonase tinggi Powerjet DP1200 menjamin kekuatan penguncian dan integritas struktural sempurna."
+      },
+      {
+        "title": "Peralatan Injeksi Otomatis Presisi",
+        "image": "/images/Fitting-injection-molding-machine-1024x683.webp",
+        "desc": "Unit injeksi terkontrol mikroprosesor untuk memastikan toleransi presisi pada penutup snap-fit dan kopler."
+      },
+      {
+        "title": "Bengkel Ekstrusi Kanal Kontinu",
+        "image": "/images/Fiber-raceway-extrusion-Workshop-1024x683.webp",
+        "desc": "Lini ekstrusi multi-kavitas khusus membentuk bodi kanal raceway lurus dengan ketebalan dinding yang presisi."
+      },
+      {
+        "title": "Kalibrasi Pendinginan & Pembentukan In-Line",
+        "image": "/images/Raceway-extrusion-on-production-1024x683.webp",
+        "desc": "Tangki pendingin dan kalibrasi vakum kontinu menjamin kelurusan kanal tanpa distorsi termal."
+      },
+      {
+        "title": "Produk Jadi PPO & Pemeriksaan Kualitas",
+        "image": "/images/PPO-fiber-raceway-finished-product-1024x683.webp",
+        "desc": "Pemeriksaan pasca-ekstrusi untuk penguncian snap-fit, kehalusan permukaan, dan kepatuhan keamanan optik."
+      },
+      {
+        "title": "Pemeliharaan & Reparasi Cetakan Internal",
+        "image": "/images/Fiber-raceway-mould-repair-1024x683.webp",
+        "desc": "Bengkel pembuat alat khusus dilengkapi CNC presisi untuk pemolesan kavitas dan pemeliharaan preventif."
+      },
+      {
+        "title": "Gudang Penyimpanan Produk Jadi",
+        "image": "/images/Fiber-raceway-finished-products-warehouse-1024x683.webp",
+        "desc": "Rak palet bertingkat sistematis yang menyimpan stok melimpah untuk pengiriman cepat ke lokasi proyek."
+      },
+      {
+        "title": "Pengemasan Ekspor Palet & Pengiriman",
+        "image": "/images/Fiber-raceway-packed-unde-shipping-1024x683.webp",
+        "desc": "Karton ekspor diperkuat dengan tali pengikat pada palet kayu fumigasi dan pelindung kelembapan untuk pengiriman global."
+      }
+    ]
+  },
+  "banner": {
+    "image": "/images/banner-fiber-duct.webp",
+    "alt": "Banner Sistem Fiber Duct",
+    "imageIpad": "/images/banner-fiber-duct-ipad.webp",
+    "imageMobile": "/images/banner-fiber-duct-mobile.webp"
+  },
+  "ppoProducts": {
+    "eyebrow": "SISTEM JALUR OPTIK BEBAS HALOGEN UL94 V-0",
+    "title": "PPO Snap-Fit Fiber Raceway (LSZH)",
+    "viewAllText": "Lihat Semua Produk ↗",
+    "viewAllLink": "/ppo/",
+    "items": [
+      {
+        "title": "PPO Fiber Raceway dengan Penutup",
+        "description": "Bagian raceway lurus dengan penutup snap-fit memberikan jalur tertutup dan bebas debu untuk perutean kabel fiber optik.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "tag": "Kanal Lurus",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal 90° Elbow",
+        "description": "Dirancang untuk mengubah arah kabel secara mulus dengan mempertahankan radius tekukan 30mm agar sinyal optik tidak terganggu.",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "tag": "Belokan 90°",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Cross 4 Arah",
+        "description": "Memungkinkan distribusi kabel 4 arah di persimpangan utama dengan pemandu lengkung halus untuk kepadatan kabel tinggi.",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "tag": "Persimpangan 4-Arah",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Horizontal Tee",
+        "description": "Membuat percabangan T dalam sistem perutean kabel, mendukung distribusi efisien dengan perlindungan radius tekuk.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "tag": "Percabangan T",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Up Bend",
+        "description": "Transisi elevasi vertikal ke atas untuk mengarahkan kabel fiber optik antar ketinggian tray yang berbeda.",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "tag": "Vertikal Atas",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Vertical Down Bend",
+        "description": "Mengarahkan kabel secara vertikal ke bawah dari raceway atas menuju rak server dengan perlindungan tekukan konstan.",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "tag": "Vertikal Bawah",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Over-The-Top Drop Outlet",
+        "description": "Outlet drop retrofit untuk mengarahkan kabel ke kabinet server dari posisi mana saja tanpa perlu memotong dinding raceway.",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "tag": "Outlet Drop",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Reducer dengan Penutup",
+        "description": "Menghubungkan raceway dengan ukuran berbeda lengkap dengan penutup pelindung, menjaga transisi kabel tetap mulus.",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "tag": "Transisi Ukuran",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Outlet Terompet (Trumpet Flare)",
+        "description": "Menyediakan jalur keluar melengkung halus untuk kabel, mempertahankan radius tekukan aman dan menghilangkan sudut tajam.",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "tag": "Proteksi Tekukan",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO Slotted Joiner Sambungan",
+        "description": "Dirancang untuk menyambung bagian raceway dengan kelurusan yang dapat disesuaikan, memastikan perakitan presisi dan kuat.",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "tag": "Kopler Fleksibel",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PPO End Cap Berlubang (Slotted)",
+        "description": "Menutup ujung jalur raceway sekaligus menyediakan akses celah keluar untuk kabel patch cord optik serta proteksi debu.",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "tag": "Penutup Ujung",
+        "link": "/ppo/"
+      },
+      {
+        "title": "Kit Pemasangan Unistrut & Ladder Rack",
+        "description": "Bracket struktural tugas berat untuk menggantung sistem raceway fiber pada profil Unistrut dan overhead ladder rack.",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "tag": "Bracket Penyangga",
+        "link": "/ppo/"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "TESTIMONI KLIEN",
+    "title": "Dipercaya oleh Kontraktor & Distributor Dunia",
+    "items": [
+      {
+        "quote": "Kami telah memasang sistem fiber raceway ini di tiga proyek data center besar. Perakitan snap-fit tanpa alat menghemat banyak waktu di lapangan, dan konsistensi dimensi antar batch produksi sangat luar biasa.",
+        "name": "Carlos Martínez",
+        "role": "Kontraktor Data Center, Spanyol"
+      },
+      {
+        "quote": "Fleksibilitas memilih antara sistem snap-fit dan pemasangan sekrup baut membantu kami beradaptasi dengan kondisi lokasi. Zhongliang dan FIBER DUCT selalu menepati komitmen kualitas mereka.",
+        "name": "Mehmet Yılmaz",
+        "role": "Kontraktor Infrastruktur Telekomunikasi, Turki"
+      },
+      {
+        "quote": "Pelanggan kami memerlukan penandaan merek khusus. Dukungan teknik ODM yang sangat baik, sampel cepat, dan pengiriman dengan palet rapi ke Amerika Selatan.",
+        "name": "Sofia Rodríguez",
+        "role": "Distributor Infrastruktur, Argentina"
+      },
+      {
+        "quote": "Laporan pengujian pihak ketiga untuk kepatuhan bebas halogen asap rendah memberikan keyakinan penuh bagi klien enterprise kami. Kami kini selalu menspesifikasikan raceway ini.",
+        "name": "David Tan",
+        "role": "Spesialis Data Center, Singapura"
+      },
+      {
+        "quote": "Kami membeli ribuan meter untuk proyek peningkatan telekomunikasi nasional. Kualitas dimensi konsisten dan harganya sangat kompetitif dibanding produk lokal.",
+        "name": "Nadia Hassan",
+        "role": "Manajer Proyek Telekomunikasi, Mesir"
+      },
+      {
+        "quote": "Mitra yang dapat diandalkan dengan respons cepat. Klien data center kami sangat menghargai opsi material PPO – sempurna untuk penggunaan dalam ruangan yang membutuhkan ketahanan api tinggi.",
+        "name": "Klaus Weber",
+        "role": "Distributor, Jerman"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "PERTANYAAN UMUM",
+    "title": "Tanya Jawab Teknis Fiber Optic Raceway",
+    "items": [
+      {
+        "question": "Material apa saja yang tersedia untuk sistem fiber raceway?",
+        "answer": "Kami menyediakan sistem berbahan PPO (Polyphenylene Oxide) dan PC+ABS. Keduanya memberikan performa Low-Smoke Zero-Halogen (LSZH) dan tahan api UL94 V-0 yang dirancang khusus untuk pusat data hyperscale indoor, sentral telekomunikasi, dan lingkungan jaringan optik."
+      },
+      {
+        "question": "Berapa ukuran lebar saluran fiber yang tersedia?",
+        "answer": "Lebar standar meliputi 50mm, 100mm, 120mm, 240mm, 300mm, 360mm, dan 600mm. Ukuran kustom dan profil ekstrusi khusus juga dapat diproduksi berdasarkan permintaan."
+      },
+      {
+        "question": "Apakah warna atau penandaan merek (OEM/ODM) dapat disesuaikan?",
+        "answer": "Ya. Kirimkan referensi warna RAL, logo, dan komponen yang ingin dikustomisasi. Kami mendukung penyesuaian warna, pembuatan cetakan khusus, pola perforasi lubang, dan branding nama perusahaan Anda."
+      },
+      {
+        "question": "Bagaimana cara pemasangan sistem raceway ini?",
+        "answer": "Sistem modular kami dilengkapi konektor joiner snap-fit tanpa alat untuk perakitan cepat tanpa bor. Untuk beban gantung berat atau area getaran tinggi, tersedia juga joiner bersekrup stainless dan braket unistrut."
+      },
+      {
+        "question": "Bisakah Anda menyediakan sampel fisik dan gambar CAD?",
+        "answer": "Ya. Kami menyediakan gambar CAD 2D format DWG, model 3D STEP/BIM, serta kit sampel fisik untuk memudahkan tim teknik Anda memverifikasi geometri rute dan antarmuka rak sebelum tender atau pemesanan."
+      },
+      {
+        "question": "Berapa lama waktu tunggu (lead time) produksi?",
+        "answer": "Waktu tunggu standar adalah 10–15 hari kerja. Untuk cetakan kustom atau warna khusus membutuhkan tambahan 7–10 hari kerja. Jadwal pengiriman pasti akan dicantumkan dalam penawaran resmi."
+      },
+      {
+        "question": "Bagaimana produk dikemas untuk pengiriman ekspor internasional?",
+        "answer": "Standar ekspor kami menggunakan karton bergelombang multi-lapis yang disusun rapi di atas palet kayu berfumigasi ISPM-15, dibungkus stretch film dan diikat tali pengaman untuk pengiriman kargo laut atau udara."
+      },
+      {
+        "question": "Laporan pengujian dan sertifikasi apa saja yang tersedia?",
+        "answer": "Kami menyediakan sertifikat mutu ISO 9001:2015, laporan ketahanan api UL94 V-0, sertifikasi uji Low-Smoke Zero-Halogen (LSZH), serta dokumen kepatuhan RoHS/REACH."
+      },
+      {
+        "question": "Bagaimana ketentuan pembayarannya?",
+        "answer": "Ketentuan pembayaran standar adalah deposit 40% saat konfirmasi pesanan dan pelunasan 60% sebelum barang dikirimkan, sesuai yang tertera pada faktur proforma."
+      }
+    ]
+  },
+  "capabilities": {
+    "eyebrow": "MENGAPA MEMILIH FIBER RACEWAY KAMI",
+    "title": "Mengapa Memilih Fiber Duct Sebagai Pemasok Fiber Raceway Anda?",
+    "items": [
+      {
+        "title": "Jadwal & Spesifikasi Komponen Lengkap",
+        "description": "Pemeriksaan saluran duct, penutup, elbow, tee, reducer, outlet, joiner sambungan, end cap, dan bracket pemasangan sesuai gambar rute jalur optik."
+      },
+      {
+        "title": "Geometri Perutean Fiber Optik",
+        "description": "Evaluasi ruang internal efektif, radius tekukan pada belokan dan drop, permukaan kontak kabel yang mulus, serta kemudahan akses ekspansi jalur."
+      },
+      {
+        "title": "Cakupan Material & Laporan Uji",
+        "description": "Pencocokan material, model, ketebalan, dan warna dengan laporan pengujian resmi. Verifikasi ketat kriteria tahan api, densitas asap, bebas halogen, dan uji mekanis."
+      },
+      {
+        "title": "Perakitan & Sistem Penyangga",
+        "description": "Konfirmasi desain sambungan aktual dan perangkat keras pemasangan untuk seri terpilih. Penempatan bracket penyangga yang tepat di sekitar percabangan dan fitting."
+      },
+      {
+        "title": "Gambar Teknis CAD & Sampel Fisik",
+        "description": "Pemanfaatan gambar teknis dan sampel rakitan nyata untuk persetujuan dimensi, presisi sambungan, penutup, outlet, serta spesifikasi kustom proyek."
+      },
+      {
+        "title": "Kontrol Perubahan Produksi Terpantau",
+        "description": "Dokumentasi ketat setiap komponen, formulasi material, dan dimensi kritis yang telah disetujui, serta prosedur tinjauan sebelum proses pengiriman."
+      }
+    ]
+  },
+  "solutions": {
+    "eyebrow": "APLIKASI & SEKTOR",
+    "title": "Dirancang Khusus untuk Manajemen Kabel Kerapatan Tinggi",
+    "description": "Baik untuk interkoneksi berkecepatan tinggi pada kluster server AI hyperscale, sentral telepon telekomunikasi, maupun fasilitas kolokasi enterprise, sistem raceway kami memastikan integritas kabel terjaga optimal dan ekspansi masa depan berjalan lancar.",
+    "image": "/images/Frankfurt-Telekom-Central-Office-Upgrade-1024x683.webp",
+    "buttonText": "Konsultasikan Proyek Anda",
+    "buttonLink": "/id/contact/"
+  },
+  "hero": {
+    "secondaryButtonLink": "/id/contact/",
+    "primaryButtonText": "Lihat Produk",
+    "eyebrow": "SISTEM FIBER RACEWAY PRESISI | DIDUKUNG 20+ TAHUN PENGALAMAN MANUFAKTUR",
+    "primaryButtonLink": "#ppo-products",
+    "secondaryButtonText": "MINTA PENAWARAN →",
+    "title": "Dirancang untuk AI. Dibuat untuk konektivitas.",
+    "image": "/images/banner-T2-scaled.webp",
+    "description": "Sistem fiber raceway presisi untuk pengelolaan kabel yang efisien di pusat data AI dan fasilitas telekomunikasi."
+  }
+}

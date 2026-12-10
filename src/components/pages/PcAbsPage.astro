@@ -1,0 +1,835 @@
+---
+import "../../styles/pc-abs.css";
+import MainLayout from "../../layouts/MainLayout.astro";
+import QuoteSection from "../QuoteSection.astro";
+import CertificatesGrid from "../CertificatesGrid.astro";
+import { getPcAbsSettings, getHomeSettings, getLocalizedPath, normalizeLang } from "../../utils/i18n";
+
+interface Props {
+  lang?: string;
+}
+
+const { lang: rawLang = "en" } = Astro.props;
+const lang = normalizeLang(rawLang);
+const pcAbs = getPcAbsSettings(lang);
+const home = getHomeSettings(lang);
+
+const {
+  meta,
+  hero,
+  overview,
+  main_duct_table,
+  material_table,
+  capacity_table,
+  load_table,
+  accessories,
+  installation_system,
+  structural_strength,
+  customization,
+  certificates_section,
+  faqs,
+} = pcAbs as any;
+
+const recentCases = home.cases?.items || [];
+---
+
+<MainLayout title={meta.title} description={meta.description} lang={lang}>
+  <!-- Hero Section with Clean Background Style (Matching PPO) -->
+  <section class="pcabs-hero">
+    <div class="pcabs-hero-bg">
+      <img
+        src={hero.image || "/images/Banner-16.webp"}
+        alt={hero.image_alt || hero.title}
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+
+    <div class="pcabs-hero-inner">
+      <div class="pcabs-hero-content">
+        <p class="eyebrow">{hero.eyebrow}</p>
+        <h1>{hero.title}</h1>
+        <p class="pcabs-hero-desc">{hero.description}</p>
+
+        {hero.highlights && hero.highlights.length > 0 && (
+          <ul class="pcabs-hero-highlights">
+            {hero.highlights.map((item: string) => (
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <div class="pcabs-hero-actions">
+          <a class="button button-primary" href={getLocalizedPath('/contact/', lang)}>
+            {hero.button_quote_text || (lang === 'id' ? 'Minta Penawaran' : lang === 'ko' ? '견적 문의하기' : 'Get a Quote')}
+          </a>
+          <a class="button button-outline-dark" href={hero.catalog_pdf || '/documents/PVC-PCABS-Fiber-Raceway-Catalog.pdf'} target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>{hero.button_catalog_text || (lang === 'id' ? 'Unduh Katalog' : lang === 'ko' ? '카탈로그 다운로드' : 'Download Catalog')}</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="pcabs-hero-badge js-lightbox-trigger"
+      data-full-img={hero.image || "/images/Banner-16.webp"}
+      data-title={hero.title}
+      data-spec={hero.eyebrow}
+      role="button"
+      tabindex="0"
+      aria-label={`View full image: ${hero.title}`}
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Product Overview (2-Column: Carousel Slider + Content) -->
+  {overview && (
+    <section class="section pcabs-overview" id="overview">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{overview.eyebrow}</p>
+        <h2>{overview.title}</h2>
+      </div>
+
+      <div class="pcabs-overview-container">
+        <!-- Left: Image Slider -->
+        <div class="pcabs-overview-slider-wrap">
+          <div class="pcabs-overview-slider" id="pcabs-overview-slider">
+            {overview.images && overview.images.map((img: any, i: number) => (
+              <div class={`pcabs-overview-slide js-lightbox-trigger ${i === 0 ? 'is-active' : ''}`} data-index={i} data-full-img={img.src} data-title={overview.title} data-spec={img.alt} role="button" tabindex="0" aria-label={`View full image: ${img.alt}`}>
+                <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
+              </div>
+            ))}
+            {overview.images && overview.images.length > 1 && (
+              <>
+                <button type="button" class="pcabs-slider-arrow pcabs-slider-prev" id="pcabs-slider-prev" aria-label="Previous slide">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                <button type="button" class="pcabs-slider-arrow pcabs-slider-next" id="pcabs-slider-next" aria-label="Next slide">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+                <div class="pcabs-slider-dots" id="pcabs-slider-dots">
+                  {overview.images.map((_: any, i: number) => (
+                    <button type="button" class={`pcabs-slider-dot ${i === 0 ? 'is-active' : ''}`} data-slide-to={i} aria-label={`Go to slide ${i + 1}`}></button>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="pcabs-overview-content">
+          <div class="pcabs-overview-paragraphs">
+            {overview.paragraphs ? (
+              overview.paragraphs.map((para: string) => (
+                <p>{para}</p>
+              ))
+            ) : (
+              <p>{overview.description}</p>
+            )}
+          </div>
+          {overview.badge_text && (
+            <div class="pcabs-overview-badge-wrap">
+              <span class="pcabs-overview-pill-badge">{overview.badge_text}</span>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Main Duct Specifications Table -->
+  {main_duct_table && (
+    <section class="section pcabs-spec-section" id="main-duct-specifications">
+      <div class="section-heading section-heading-center">
+        <h2>{main_duct_table.title}</h2>
+        {main_duct_table.description && (
+          <p class="ppo-section-subtitle">{main_duct_table.description}</p>
+        )}
+      </div>
+
+      <div class="table-container">
+        <table class="spec-table main-duct-table">
+          <thead>
+            <tr>
+              {main_duct_table.headers.map((h: string) => (
+                <th>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {main_duct_table.rows.map((row: string[]) => (
+              <tr>
+                {row.map((cell: string, idx: number) => (
+                  <td class={idx === 0 ? "td-series" : idx === 1 ? "td-product" : ""}>
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <!-- Material Options Comparison Table -->
+  {material_table && (
+    <section class="section pcabs-spec-section" id="specifications">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{material_table.eyebrow}</p>
+        <h2>{material_table.title}</h2>
+      </div>
+
+      {material_table.note_html ? (
+        <div class="material-note-box" set:html={material_table.note_html} />
+      ) : material_table.description && (
+        <div class="material-note-box">
+          <p>{material_table.description}</p>
+        </div>
+      )}
+
+      <div class="table-container">
+        <table class="spec-table material-comparison-table">
+          <thead>
+            <tr>
+              {material_table.headers.map((h: string, i: number) => (
+                <th class={i === 3 ? "th-highlight" : ""}>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {material_table.rows.map((row: string[]) => (
+              <tr>
+                <td class="prop-name"><strong>{row[0]}</strong></td>
+                <td>{row[1]}</td>
+                <td>{row[2]}</td>
+                <td class="prop-highlight">{row[3]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <!-- System Accessories (Full-width Wrap, Lightbox Trigger on Card) -->
+  {accessories && (
+    <div class="pcabs-accessories-wrap" id="accessories">
+      <section class="section pcabs-accessories-section">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">{accessories.eyebrow}</p>
+          <h2>{accessories.title}</h2>
+          {accessories.description && (
+            <p class="ppo-section-subtitle">{accessories.description}</p>
+          )}
+        </div>
+
+        <div class="accessory-grid">
+          {accessories.items.map((item: any) => (
+            <article
+              class="accessory-card js-lightbox-trigger"
+              data-full-img={item.image}
+              data-title={item.title}
+              data-spec={`${item.category} • ${item.spec}`}
+              role="button"
+              tabindex="0"
+              aria-label={`View accessory: ${item.title}`}
+            >
+              <div class="accessory-card-media">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="accessory-card-info">
+                <span class="accessory-category">{item.category}</span>
+                <h4>{item.title}</h4>
+                <span class="accessory-spec-badge">{item.spec}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+  )}
+
+  <!-- OEM Customization -->
+  {customization && (
+    <section class="section pcabs-customization-section" id="customization">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{customization.eyebrow}</p>
+        <h2>{customization.title}</h2>
+        {customization.description && (
+          <p class="ppo-section-subtitle">{customization.description}</p>
+        )}
+      </div>
+
+      <div class="customization-grid">
+        {customization.items.map((item: any) => (
+          <article
+            class="customization-card js-lightbox-trigger"
+            data-full-img={item.image}
+            data-title={item.title}
+            data-spec={item.description}
+            role="button"
+            tabindex="0"
+            aria-label={`View customization: ${item.title}`}
+          >
+            <div class="customization-media">
+              <img
+                src={item.image}
+                alt={item.title}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="customization-info">
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- Certificates and testing reports (6-Box Feature Grid + Centralized 4 Certificates) -->
+  {certificates_section && (
+    <div class="pcabs-cert-wrap" id="certificates">
+      <section class="section pcabs-cert-section">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow">{certificates_section.eyebrow}</p>
+          <h2>{certificates_section.title}</h2>
+          {certificates_section.description && (
+            <p class="ppo-section-subtitle">{certificates_section.description}</p>
+          )}
+        </div>
+
+        <div class="pcabs-cert-cards-grid">
+          {certificates_section.features && certificates_section.features.map((feat: any) => (
+            <div class="pcabs-cert-box">
+              <div class="pcabs-cert-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <h4 class="cert-title">{feat.title}</h4>
+              <p class="cert-text">{feat.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <!-- Attached 4 Official Certificate Documents (Centralized Component) -->
+        <CertificatesGrid lang={lang} className="pcabs-cert-documents-grid" />
+      </section>
+    </div>
+  )}
+
+  <!-- Installation System (2-Column Side-by-Side with Video Embed) -->
+  {installation_system && (
+    <section class="section pcabs-installation-section" id="installation-system">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{installation_system.eyebrow}</p>
+        <h2>{installation_system.title}</h2>
+        {installation_system.description && (
+          <p class="ppo-section-subtitle">{installation_system.description}</p>
+        )}
+      </div>
+
+      <div class="pcabs-media-cards-layout">
+        <div class="pcabs-media-wrap">
+          <div class="pcabs-video-responsive">
+            <iframe
+              width="560"
+              height="315"
+              src={installation_system.youtube_embed || "https://www.youtube.com/embed/POlMVbMCLZo?si=HjHcRvJkq53Fq-Ri"}
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="pcabs-side-cards">
+          {installation_system.cards && installation_system.cards.map((card: any) => (
+            <div class="strength-card">
+              <h3 class="strength-title">{card.title}</h3>
+              <p class="strength-text">{card.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Structural Strength Verification (2-Column Side-by-Side with YouTube Embed) -->
+  {structural_strength && (
+    <section class="section pcabs-strength-section" id="structural-strength">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{structural_strength.eyebrow}</p>
+        <h2>{structural_strength.title}</h2>
+        {structural_strength.description && (
+          <p class="ppo-section-subtitle">{structural_strength.description}</p>
+        )}
+      </div>
+
+      <div class="pcabs-media-cards-layout">
+        <div class="pcabs-media-wrap">
+          <div class="pcabs-video-responsive">
+            <iframe
+              width="560"
+              height="315"
+              src={structural_strength.youtube_embed || "https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2"}
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="pcabs-side-cards">
+          {structural_strength.cards && structural_strength.cards.map((card: any) => (
+            <div class="strength-card">
+              <h3 class="strength-title">{card.title}</h3>
+              <p class="strength-text">{card.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Cable Capacity Matrix Table (50%, 75%, 100% Fill Rates) -->
+  {capacity_table && (
+    <section class="section pcabs-capacity-section" id="capacity">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{capacity_table.eyebrow}</p>
+        <h2>{capacity_table.title}</h2>
+      </div>
+
+      <div class="capacity-tables-wrapper">
+        {capacity_table.tables ? (
+          capacity_table.tables.map((tbl: any) => (
+            <div class="capacity-rate-block">
+              <h3 class="capacity-rate-title">{tbl.rate}</h3>
+              <div class="table-container">
+                <table class="spec-table capacity-matrix-table">
+                  <thead>
+                    <tr>
+                      {capacity_table.headers.map((h: string) => (
+                        <th>{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tbl.rows.map((row: string[]) => (
+                      <tr>
+                        <td class="prop-name">{row[0]}</td>
+                        <td class="prop-val">{row[1]}</td>
+                        <td class="prop-val">{row[2]}</td>
+                        <td class="prop-val">{row[3]}</td>
+                        <td class="prop-val">{row[4]}</td>
+                        <td class="prop-val">{row[5]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))
+        ) : (
+          <div class="table-container">
+            <table class="spec-table capacity-matrix-table">
+              <thead>
+                <tr>
+                  {capacity_table.headers.map((h: string) => (
+                    <th>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {capacity_table.rows && capacity_table.rows.map((row: string[]) => (
+                  <tr>
+                    <td class="prop-name">{row[0]}</td>
+                    <td class="prop-val">{row[1]}</td>
+                    <td class="prop-val">{row[2]}</td>
+                    <td class="prop-val">{row[3]}</td>
+                    <td class="prop-val">{row[4]}</td>
+                    <td class="prop-val">{row[5]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+
+      {capacity_table.description && (
+        <div class="capacity-note-box">
+          <p>{capacity_table.description}</p>
+        </div>
+      )}
+    </section>
+  )}
+
+  <!-- Load-Bearing Performance Table -->
+  {load_table && (
+    <section class="section pcabs-load-section" id="load-bearing">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{load_table.eyebrow}</p>
+        <h2>{load_table.title}</h2>
+        {load_table.description && (
+          <p class="ppo-section-subtitle">{load_table.description}</p>
+        )}
+      </div>
+
+      <div class="table-container">
+        <table class="spec-table load-matrix-table">
+          <thead>
+            <tr>
+              {load_table.headers.map((h: string) => (
+                <th>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {load_table.groups ? (
+              load_table.groups.map((grp: any) => (
+                <>
+                  <tr class={`load-span-row ${grp.tag}`}>
+                    <td colspan={load_table.headers.length} class="load-span-cell">
+                      <span class={`load-span-badge ${grp.tag}`}>{grp.span}</span>
+                    </td>
+                  </tr>
+                  {grp.rows.map((row: string[]) => (
+                    <tr class={`load-data-row ${grp.tag}`}>
+                      <td class="prop-name"><strong>{row[0]}</strong></td>
+                      {row.slice(1).map((cell: string) => (
+                        <td class="prop-val">{cell}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </>
+              ))
+            ) : (
+              load_table.rows && load_table.rows.map((row: string[]) => (
+                <tr>
+                  <td class="prop-name"><strong>{row[0]}</strong></td>
+                  {row.slice(1).map((cell: string) => (
+                    <td class="prop-val">{cell}</td>
+                  ))}
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <!-- Recent Cases (2x3 Grid Layout) -->
+  {recentCases && recentCases.length > 0 && (
+    <section class="section pcabs-cases-section" id="cases">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{lang === 'id' ? 'PROYEK & IMPLEMENTASI TERBARU' : lang === 'ko' ? '최근 주요 구축 사례' : 'RECENT PROJECTS & DEPLOYMENTS'}</p>
+        <h2>{lang === 'id' ? 'Studi Kasus Proyek Zhongliang Fiber Raceway' : lang === 'ko' ? 'Zhongliang 광 레이스웨이 글로벌 프로젝트 사례' : 'Zhongliang Fiber Raceway Recent Cases'}</h2>
+      </div>
+
+      <div class="pcabs-cases-grid">
+        {recentCases.slice(0, 6).map((item: any) => (
+          <article
+            class="case-card js-lightbox-trigger"
+            data-full-img={item.image}
+            data-title={item.title}
+            data-spec={`${item.location} • ${item.category}`}
+            role="button"
+            tabindex="0"
+            aria-label={`View project: ${item.title}`}
+          >
+            <div class="case-card-media">
+              <img
+                src={item.image}
+                alt={item.title}
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="case-location-badge">{item.location}</span>
+            </div>
+            <div class="case-card-body">
+              <p class="case-category">{item.category}</p>
+              <h3>{item.title}</h3>
+              <p class="case-desc">{item.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- FAQs Accordion -->
+  {faqs && faqs.length > 0 && (
+    <div class="faq-section-wrap" id="faqs">
+      <section class="faq-section">
+        <div class="faq-inner">
+          <div class="faq-header">
+            <p class="eyebrow">FAQS</p>
+            <h2>{lang === 'id' ? 'Pertanyaan yang Sering Diajukan' : lang === 'ko' ? '자주 묻는 질문 (FAQ)' : 'Screw-fixed Fiber Optic Raceway FAQs'}</h2>
+            <p class="faq-subtitle">
+              {lang === 'id' 
+                ? 'Jawaban cepat seputar sistem raceway fiber PVC & PC-ABS, instalasi baut, kapasitas beban, dan sertifikasi.' 
+                : lang === 'ko' 
+                ? 'PVC 및 PC-ABS 광 레이스웨이, 볼트 조립 방식, 허용 하중 및 인증 관련 주요 질문입니다.' 
+                : 'Key questions and answers regarding PVC & PC-ABS raceways, bolted fastening, load capacity, and certifications.'}
+            </p>
+            <div class="faq-header-cta">
+              <p class="faq-contact-note">{lang === 'id' ? 'Masih ada pertanyaan?' : lang === 'ko' ? '추가 문의사항이 있으신가요?' : 'Still have questions?'}</p>
+              <a href="#quote" class="btn btn-outline-sm">{lang === 'id' ? 'Hubungi Tim Kami' : lang === 'ko' ? '문의하기' : 'Contact our team'}</a>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            {faqs.map((faq: any, idx: number) => (
+              <details class="faq-item" open={idx === 0}>
+                <summary class="faq-question">
+                  <span class="faq-q-num">{String(idx + 1).padStart(2, '0')}</span>
+                  <span class="faq-q-text">{faq.question}</span>
+                  <span class="faq-chevron" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path class="faq-icon-v" d="M9 4V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                      <path class="faq-icon-h" d="M4 9H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                </summary>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">
+                    <p>{faq.answer}</p>
+                  </div>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  )}
+
+  <div id="quote">
+    <QuoteSection lang={lang} />
+  </div>
+
+  <script>
+    // FAQ accordion: fluid, seamless animation + one-open-at-a-time matching PPO/HomePage
+    const initFaqAccordion = () => {
+      const items = Array.from(
+        document.querySelectorAll<HTMLDetailsElement>('.faq-section-wrap details.faq-item')
+      );
+
+      if (items.length === 0) {
+        return;
+      }
+
+      const DURATION = 320;
+      const EASING = 'cubic-bezier(0.2, 0.8, 0.2, 1)';
+      const animMap = new WeakMap<HTMLDetailsElement, Animation>();
+
+      const closeItem = (detail: HTMLDetailsElement) => {
+        const answer = detail.querySelector<HTMLElement>('.faq-answer');
+        const inner = detail.querySelector<HTMLElement>('.faq-answer-inner');
+        if (!answer || !inner || !detail.open) {
+          return;
+        }
+
+        const existingAnim = animMap.get(detail);
+        if (existingAnim) {
+          existingAnim.cancel();
+        }
+
+        const startHeight = answer.getBoundingClientRect().height;
+
+        const anim = answer.animate(
+          [
+            { height: `${startHeight}px` },
+            { height: '0px' },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        inner.animate(
+          [
+            { opacity: 1, transform: 'translateY(0)' },
+            { opacity: 0, transform: 'translateY(-4px)' },
+          ],
+          { duration: 224, easing: 'ease-in' }
+        );
+
+        animMap.set(detail, anim);
+
+        anim.onfinish = () => {
+          detail.open = false;
+          answer.style.height = '';
+          animMap.delete(detail);
+        };
+      };
+
+      const openItem = (detail: HTMLDetailsElement) => {
+        const answer = detail.querySelector<HTMLElement>('.faq-answer');
+        const inner = detail.querySelector<HTMLElement>('.faq-answer-inner');
+        if (!answer || !inner) {
+          return;
+        }
+
+        const existingAnim = animMap.get(detail);
+        if (existingAnim) {
+          existingAnim.cancel();
+        }
+
+        const startHeight = detail.open ? answer.getBoundingClientRect().height : 0;
+
+        if (!detail.open) {
+          answer.style.height = '0px';
+          detail.open = true;
+        }
+
+        const targetHeight = inner.getBoundingClientRect().height;
+
+        const anim = answer.animate(
+          [
+            { height: `${startHeight}px` },
+            { height: `${targetHeight}px` },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        inner.animate(
+          [
+            { opacity: 0, transform: 'translateY(-4px)' },
+            { opacity: 1, transform: 'translateY(0)' },
+          ],
+          { duration: DURATION, easing: EASING }
+        );
+
+        animMap.set(detail, anim);
+
+        anim.onfinish = () => {
+          answer.style.height = '';
+          animMap.delete(detail);
+        };
+      };
+
+      items.forEach((detail) => {
+        const summary = detail.querySelector('summary');
+        if (!summary) {
+          return;
+        }
+
+        summary.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (detail.open) {
+            closeItem(detail);
+          } else {
+            items.forEach((other) => {
+              if (other !== detail && other.open) {
+                closeItem(other);
+              }
+            });
+            openItem(detail);
+          }
+        });
+      });
+    };
+
+    initFaqAccordion();
+
+    // PC-ABS Overview Slider
+    const initOverviewSlider = () => {
+      const slider = document.getElementById('pcabs-overview-slider');
+      if (!slider) return;
+
+      const slides = Array.from(slider.querySelectorAll<HTMLElement>('.pcabs-overview-slide'));
+      const dots = Array.from(slider.querySelectorAll<HTMLElement>('.pcabs-slider-dot'));
+      const prevBtn = document.getElementById('pcabs-slider-prev');
+      const nextBtn = document.getElementById('pcabs-slider-next');
+
+      if (slides.length <= 1) return;
+
+      let currentIndex = 0;
+      let timer: number | undefined;
+
+      const showSlide = (index: number) => {
+        currentIndex = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          slide.classList.toggle('is-active', i === currentIndex);
+        });
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('is-active', i === currentIndex);
+        });
+      };
+
+      const nextSlide = () => showSlide(currentIndex + 1);
+      const prevSlide = () => showSlide(currentIndex - 1);
+
+      const startAutoPlay = () => {
+        stopAutoPlay();
+        timer = window.setInterval(nextSlide, 5000);
+      };
+
+      const stopAutoPlay = () => {
+        if (timer) {
+          clearInterval(timer);
+          timer = undefined;
+        }
+      };
+
+      nextBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        nextSlide();
+        startAutoPlay();
+      });
+
+      prevBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        prevSlide();
+        startAutoPlay();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showSlide(i);
+          startAutoPlay();
+        });
+      });
+
+      slider.addEventListener('mouseenter', stopAutoPlay);
+      slider.addEventListener('mouseleave', startAutoPlay);
+
+      startAutoPlay();
+    };
+
+    initOverviewSlider();
+  </script>
+</MainLayout>

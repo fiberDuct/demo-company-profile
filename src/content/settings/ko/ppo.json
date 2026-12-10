@@ -1,0 +1,505 @@
+{
+  "meta": {
+    "title": "PPO 무할로겐 스냅핏 광케이블 덕트 시스템 | FIBER DUCT",
+    "description": "고성능 PPO 폴리머로 제작된 무독성 난연 광케이블 닥트 시스템. 무독성 가스 배출, UL94 V-0 난연 등급 및 무공구 스냅핏 조립 방식으로 AI 데이터센터에 최적화되었습니다."
+  },
+  "hero": {
+    "eyebrow": "PPO 스냅핏 광케이블 레이스웨이 시스템",
+    "title": "PPO 스냅핏 무볼트 광케이블 레이스웨이 시스템",
+    "description": "고성능 데이터센터 배선을 위해 설계된 PPO 광케이블 레이스웨이 시스템은 나사 없는 스냅핏 연결 구조를 통해 빠른 설치와 우수한 구조적 강도, 뛰어난 난연성을 제공합니다.",
+    "button_text": "견적 문의하기",
+    "button_link": "#quote",
+    "image": "/images/Banner-T7.webp",
+    "image_alt": "PPO 스냅핏 광케이블 레이스웨이 배너",
+    "highlights": [
+      "무할로겐 PPO 소재 (LSZH)",
+      "UL94 V-0 난연 인증",
+      "공구 불필요 원터치 스냅핏 설치",
+      "고강도 경량화 구조 설계"
+    ],
+    "catalog_pdf": "/documents/PPO-Fiber-Raceway-Catalog.pdf",
+    "button_quote_text": "견적 문의하기",
+    "button_catalog_text": "카탈로그 다운로드"
+  },
+  "overview": {
+    "eyebrow": "20년 이상의 제조 경험을 보유한 직접 생산 전문 공장",
+    "title": "제품 개요 (Product Overview)",
+    "badge_text": "다양한 규격 옵션 ｜ 스냅핏 무공구 설치 ｜ 우수한 화재 안전성",
+    "images": [
+      {
+        "src": "/images/PPO-fiber-raceway-stock.webp",
+        "alt": "공장 내 빠른 출고를 위한 PPO 광 레이스웨이 완제품 재고"
+      },
+      {
+        "src": "/images/PPO-fiber-raceway-finished.webp",
+        "alt": "광케이블 배선을 위한 PPO 레이스웨이 직선형 완제품"
+      },
+      {
+        "src": "/images/PPO-fiber-raceway-on-production.webp",
+        "alt": "공장 생산 라인에서 제조 중인 PPO 광 레이스웨이"
+      }
+    ],
+    "paragraphs": [
+      "PPO 광케이블 레이스웨이 시스템은 현대 데이터센터와 통신망을 위한 고성능 케이블 관리 솔루션입니다.",
+      "100% 무할로겐 PPO 소재로 제작되어 UL94 V-0 난연성, 저연 특성 및 뛰어난 열안정성을 제공하여 핵심 인프라 환경에 최적화되어 있습니다.",
+      "혁신적인 스냅핏 연결 설계를 적용하여 나사나 볼트 없이 신속한 조립이 가능하며, 안전한 광케이블 경로를 유지하면서 설치 공기를 대폭 단축합니다.",
+      "가벼운 중량, 탁월한 기계적 강도, 친환경성을 바탕으로 PPO 레이스웨이는 엄격한 글로벌 표준을 충족하는 광케이블 관리를 실현합니다."
+    ]
+  },
+  "material_table": {
+    "eyebrow": "귀사의 프로젝트에 적합한 광 레이스웨이 소재를 선택하세요",
+    "title": "PPO 소재의 핵심 장점",
+    "description": "레이스웨이 주요 소재별 물리적 성능 및 안전성 비교 분석 데이터입니다.",
+    "headers": [
+      "소재 구분",
+      "PVC 레이스웨이",
+      "PC+ABS 레이스웨이",
+      "PPO 레이스웨이"
+    ],
+    "rows": [
+      [
+        "무할로겐 (Halogen-Free)",
+        "불가 (No)",
+        "저할로겐",
+        "100% 완전 무할로겐"
+      ],
+      [
+        "난연 등급 (Fire Rating)",
+        "UL94 V0 (선택사항)",
+        "UL94 V0",
+        "UL94 V0"
+      ],
+      [
+        "연기 방출량 (Smoke)",
+        "보통 (Medium)",
+        "저연 (Low Smoke)",
+        "초저연 (Ultra Low Smoke)"
+      ],
+      [
+        "조립 방식 (Installation)",
+        "볼트 + 너트 체결",
+        "볼트 + 너트 체결",
+        "스냅핏 무볼트 체결"
+      ],
+      [
+        "중량 (Weight)",
+        "보통",
+        "보통",
+        "가장 가벼움 (Lightest)"
+      ],
+      [
+        "내열 안정성",
+        "표준",
+        "우수",
+        "최고 (Best)"
+      ],
+      [
+        "기계적 강도",
+        "양호",
+        "매우 우수",
+        "탁월 (Excellent)"
+      ],
+      [
+        "비용 수준",
+        "가장 경제적",
+        "중간",
+        "프리미엄"
+      ]
+    ]
+  },
+  "capacity_table": {
+    "eyebrow": "ENGINEERING REFERENCE TABLE",
+    "title": "Main Duct Specifications & Cable Capacity",
+    "description": "Recommended fiber cable capacity for different duct sizes and cable diameters across common routing configurations. Values are provided as engineering reference for data center fiber management.",
+    "headers": [
+      "Duct Size (mm)",
+      "Cable Diameter (mm)",
+      "Straight Duct",
+      "Over-the-Top Outlet",
+      "Duct with Ramp-Off",
+      "Vertical Tee Straight",
+      "Vertical Tee Drop"
+    ],
+    "rows": [
+      [
+        "50 × 50",
+        "3",
+        "120",
+        "100",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "155",
+        "120",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "265",
+        "200",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "100 × 100",
+        "3",
+        "500",
+        "300",
+        "300",
+        "500",
+        "500"
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "700",
+        "400",
+        "400",
+        "700",
+        "700"
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "1200",
+        "700",
+        "700",
+        "1200",
+        "1200"
+      ],
+      [
+        "220 × 100",
+        "3",
+        "1100",
+        "-",
+        "720",
+        "300",
+        "500"
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "1500",
+        "-",
+        "1000",
+        "400",
+        "700"
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "2500",
+        "-",
+        "1700",
+        "700",
+        "1200"
+      ],
+      [
+        "300 × 100",
+        "3",
+        "1500",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "2100",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "3600",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "600 × 100",
+        "3",
+        "3000",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "2 ~ 2.4",
+        "4200",
+        "-",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "",
+        "1.6 ~ 2",
+        "7200",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  "accessories": {
+    "eyebrow": "SYSTEM ACCESSORIES",
+    "title": "System Accessories",
+    "description": "Explore the components below. Complete fittings to support every routing scenario in modern optical pathways.",
+    "items": [
+      {
+        "title": "Fiber Raceway with Cover",
+        "spec": "120/240/300/360mm",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "category": "Main Channel",
+        "video": "/videos/Fiber_Raceway_System_Installation.mp4"
+      },
+      {
+        "title": "Horizontal Elbow 90°",
+        "spec": "Smooth R30 Bend",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbow-90-deg.webp",
+        "category": "Turn Fitting",
+        "video": "/videos/PPO_90_Snap_Assembly_Trial.mp4"
+      },
+      {
+        "title": "Horizontal Tee",
+        "spec": "3-Way Distribution",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "category": "Branch Fitting",
+        "video": "/videos/PPO_220_Tee_Assembly.mp4"
+      },
+      {
+        "title": "Horizontal Cross",
+        "spec": "4-Way Interconnect",
+        "image": "/images/PPO-fiber-raceway-cross.webp",
+        "category": "Cross Fitting",
+        "video": "/videos/PPO_220_Cross_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Upward)",
+        "spec": "Vertical Rise",
+        "image": "/images/PPO-up-bend-fiber-runner.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Downward)",
+        "spec": "Vertical Drop",
+        "image": "/images/PPO-down-bend-fiber-runner.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Down_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Adjustable Fiber Drop Outlet",
+        "spec": "Direct Rack Feed",
+        "image": "/images/PPO-fiber-raceway-over-the-top-outlets-down.webp",
+        "category": "Drop Fitting",
+        "video": "/videos/PPO_Removable_Outlet_Assembly_v3.mp4"
+      },
+      {
+        "title": "Slotted End Cap",
+        "spec": "Dust & Cable Closure",
+        "image": "/images/PPO-slotted-end-cap.webp",
+        "category": "Termination",
+        "video": "/videos/PPO_End_Cap_Assembly.mp4"
+      },
+      {
+        "title": "Reducer",
+        "spec": "Dimension Transition",
+        "image": "/images/PPO-fiber-raceway-reducers-with-cover.webp",
+        "category": "Adapter"
+      },
+      {
+        "title": "Horizontal Elbow 45°",
+        "spec": "45° Direction Change",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbows-45-deg.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Horizontal Elbow 30°",
+        "spec": "30° Direction Change",
+        "image": "/images/PPO-fiber-raceway-horizontal-elbows-30-deg.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Trumpet Outlets",
+        "spec": "Gentle Cable Exit",
+        "image": "/images/PPO-fiber-raceway-trumpet-outlets.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Duct Outlets",
+        "spec": "Channel Side Outlets",
+        "image": "/images/Drop-out-Outlet.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Slotted Joiners",
+        "spec": "Snap-Fit Coupling",
+        "image": "/images/PPO-fiber-raceway-slotted-joiners.webp",
+        "category": "Connector"
+      },
+      {
+        "title": "Mounting Kits",
+        "spec": "Unistrut & Bracket Support",
+        "image": "/images/Ladder-rack-and-Unistrut-mounting-kits.webp",
+        "category": "Mounting Bracket"
+      },
+      {
+        "title": "Tubing",
+        "spec": "50mm Flexible Corrugated Conduit",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Conduit Tube"
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "TAILORED MANUFACTURING",
+    "title": "OEM customization for fiber raceway solutions",
+    "description": "At ZhongLiang, we offer comprehensive OEM customization services for our fiber raceway systems. While our molds are standardized for efficient production, we provide the option to customize the branding of your fiber raceway systems by printing your logo or other identifying marks directly on the product. Our team ensures that all customization is done to the highest quality standards, helping your projects stay on brand and on schedule.",
+    "items": [
+      {
+        "title": "Custom Colors",
+        "description": "Available in standard optical yellow, enterprise orange, grey, or tailored RAL color formulas.",
+        "image": "/images/Resin-raw-material-warehouse-1024x683.webp"
+      },
+      {
+        "title": "Custom Perforations",
+        "description": "Precision CNC cutouts and side exit patterns matching high-density jumper breakout demands.",
+        "image": "/images/Fiber-raceway-extrusion-Workshop-1024x683.webp"
+      },
+      {
+        "title": "Custom printing",
+        "description": "Direct pad printing or mold embossing of your corporate brand identity and warning labels.",
+        "image": "/images/Fiber-raceway-Injection-Molding-Workshop-1024x683.webp"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What material is the PPO fiber raceway made of?",
+      "answer": "The raceway system is manufactured from high-performance PPO material, which is completely halogen-free and designed for demanding fiber management environments such as data centers and telecom facilities."
+    },
+    {
+      "question": "What are the advantages of PPO compared with PVC or PC+ABS raceways?",
+      "answer": "PPO raceways provide superior mechanical strength, higher temperature resistance, and a fully halogen-free composition. They also offer better impact resistance and long-term structural stability compared with PVC or PC+ABS systems."
+    },
+    {
+      "question": "Does the PPO fiber raceway require screws for installation?",
+      "answer": "No. The PPO raceway system uses a snap-fit connection design that allows quick assembly without screws or additional hardware, significantly reducing installation time."
+    },
+    {
+      "question": "Is PPO fiber raceway suitable for data center environments?",
+      "answer": "Yes. The low smoke, halogen-free material and UL94 V-0 flame-retardant rating make PPO raceways particularly suitable for modern data centers and high-density fiber routing applications."
+    },
+    {
+      "question": "How does PPO perform in high temperature environments?",
+      "answer": "PPO material offers excellent thermal resistance and maintains structural stability in environments where temperature fluctuations occur, making it ideal for demanding telecom infrastructure."
+    },
+    {
+      "question": "Can the raceway support heavy cable loads?",
+      "answer": "Yes. The structural design and mechanical properties of PPO provide excellent load-bearing capacity while maintaining the shape and integrity of the raceway."
+    },
+    {
+      "question": "Is the PPO raceway environmentally friendly?",
+      "answer": "Yes. The material is completely halogen-free and produces very low smoke during combustion, which improves safety and environmental performance in enclosed facilities."
+    },
+    {
+      "question": "What accessories are available for the PPO raceway system?",
+      "answer": "A full range of accessories is available, including elbows, tees, vertical drops, reducers, covers, and mounting components to support flexible fiber routing layouts."
+    }
+  ],
+  "installation_system": {
+    "eyebrow": "SNAP-FIT MODULAR TECHNOLOGY",
+    "title": "Installation System",
+    "description": "Precision engineering eliminates the need for screws or nuts, streamlining optical backbone deployment.",
+    "items": [
+      {
+        "title": "Snap-Fit Connection",
+        "description": "The PPO fiber raceway adopts a precision snap-fit connection system that allows fast assembly without screws or additional hardware."
+      },
+      {
+        "title": "Tool-Free Installation",
+        "description": "Components can be connected directly by hand, significantly reducing installation time and simplifying deployment in large fiber networks."
+      },
+      {
+        "title": "Fast Project Deployment",
+        "description": "The lightweight structure and modular design allow quick routing and adjustments during installation, improving project efficiency."
+      },
+      {
+        "title": "Secure and Stable Structure",
+        "description": "The snap-fit locking design ensures a firm connection between components while maintaining the structural stability of the fiber routing system."
+      }
+    ]
+  },
+  "structural_strength": {
+    "eyebrow": "RUGGED RELIABILITY",
+    "title": "Structural Strength Verification",
+    "description": "Rigorous mechanical testing guarantees zero raceway sagging and complete fiber optic cable protection.",
+    "items": [
+      {
+        "title": "High Structural Strength",
+        "description": "The PPO fiber raceway structure is engineered to maintain shape stability under heavy external pressure without deformation."
+      },
+      {
+        "title": "Impact Resistance",
+        "description": "The material provides excellent impact resistance, protecting fiber cables from accidental external force during operation."
+      },
+      {
+        "title": "Load Bearing Performance",
+        "description": "The raceway system can withstand significant load while maintaining structural integrity and reliable cable protection."
+      },
+      {
+        "title": "Long-Term Durability",
+        "description": "High-performance PPO material ensures long-term mechanical stability without cracking, bending, or structural fatigue."
+      }
+    ]
+  },
+  "certificates_section": {
+    "eyebrow": "CERTIFICATION & COMPLIANCE",
+    "title": "Certificates and testing reports",
+    "description": "Verified by international accredited laboratories for flammability, environmental impact, and mechanical safety.",
+    "items": [
+      {
+        "title": "UL94 V-0 Flame Retardant Rating",
+        "description": "PPO fiber raceway material achieves UL94 V-0 self-extinguishing rating, providing superior fire safety performance for data center and telecom installations."
+      },
+      {
+        "title": "Low Smoke Halogen-Free Test",
+        "description": "The PPO material is completely halogen-free and produces extremely low smoke in fire conditions, ensuring safer cable management in enclosed environments."
+      },
+      {
+        "title": "Impact Resistance Test",
+        "description": "High impact resistance ensures the raceway maintains structural integrity during transportation, installation, and long-term operation."
+      },
+      {
+        "title": "Load Bearing Test",
+        "description": "The duct structure is tested to withstand heavy cable loads while maintaining shape stability and preventing deformation."
+      },
+      {
+        "title": "Temperature Resistance Test",
+        "description": "PPO material demonstrates excellent performance under both high and low temperature environments, ensuring stable operation in demanding facilities."
+      },
+      {
+        "title": "Material Mechanical Strength Test",
+        "description": "Verified tensile strength, creep resistance, and durability to ensure long-term reliability for critical fiber infrastructure."
+      }
+    ]
+  }
+}

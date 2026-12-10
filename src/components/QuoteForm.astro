@@ -1,0 +1,614 @@
+---
+import { getContactSettings, normalizeLang } from '../utils/i18n';
+
+interface Props {
+  lang?: string;
+  title?: string;
+  intro?: string;
+  showNextSteps?: boolean;
+  nextStepsTitle?: string;
+  nextStepsDesc?: string;
+  submitLabel?: string;
+  loadingLabel?: string;
+  errorLabel?: string;
+  endpointUrl?: string;
+  turnstileSiteKey?: string;
+  id?: string;
+  class?: string;
+}
+
+const {
+  lang: rawLang = 'en',
+  title: propTitle,
+  intro: propIntro,
+  showNextSteps = true,
+  nextStepsTitle: propNextStepsTitle,
+  nextStepsDesc: propNextStepsDesc,
+  submitLabel: propSubmitLabel,
+  loadingLabel: propLoadingLabel,
+  errorLabel: propErrorLabel,
+  endpointUrl: propEndpointUrl,
+  turnstileSiteKey: propTurnstileSiteKey,
+  id = 'fr-inquiry',
+  class: className = '',
+} = Astro.props;
+
+const lang = normalizeLang(rawLang);
+const contact = getContactSettings(lang);
+const formSettings = (contact.form as any) || {};
+
+const title =
+  propTitle ||
+  formSettings.title ||
+  (lang === 'id'
+    ? 'Permintaan Penawaran Harga'
+    : lang === 'ko'
+    ? '견적 요청하기'
+    : 'Request a Quote');
+
+const intro =
+  propIntro !== undefined
+    ? propIntro
+    : formSettings.intro ||
+      (lang === 'id'
+        ? 'Bagikan detail yang Anda ketahui. Anda dapat mengonfirmasi sisa spesifikasi selama diskusi.'
+        : lang === 'ko'
+        ? '파악하고 계신 세부 사항을 공유해 주세요. 나머지 사양은 상담 중에 확정하실 수 있습니다.'
+        : 'Share the details you know. You can confirm the remaining specifications during the discussion.');
+
+const nameLabel = lang === 'id' ? 'Nama Lengkap' : lang === 'ko' ? '성함' : 'Name';
+const emailLabel = lang === 'id' ? 'Email Bisnis' : lang === 'ko' ? '회사 이메일' : 'Email';
+const companyLabel = lang === 'id' ? 'Nama Perusahaan' : lang === 'ko' ? '회사명' : 'Company Name';
+const countryLabel = lang === 'id' ? 'Negara / Wilayah' : lang === 'ko' ? '국가 / 지역' : 'Country';
+const messageLabel = lang === 'id' ? 'Pesan' : lang === 'ko' ? '메시지' : 'Message';
+
+const namePlaceholder = formSettings.name_placeholder || nameLabel;
+const emailPlaceholder = formSettings.email_placeholder || emailLabel;
+const companyPlaceholder = formSettings.company_placeholder || companyLabel;
+const countryPlaceholder = formSettings.country_placeholder || countryLabel;
+const messagePlaceholder =
+  formSettings.message_placeholder ||
+  (lang === 'id'
+    ? 'Pesan proyek / rincian kebutuhan...'
+    : lang === 'ko'
+    ? '프로젝트 세부사항 및 메시지...'
+    : 'Message');
+
+const submitLabel =
+  propSubmitLabel ||
+  formSettings.submit_button ||
+  (lang === 'id'
+    ? 'Kirim Permintaan Penawaran'
+    : lang === 'ko'
+    ? '견적 요청서 제출'
+    : 'Submit Quote Request');
+
+const loadingLabel =
+  propLoadingLabel ||
+  (lang === 'id' ? 'Mengirim Permintaan...' : lang === 'ko' ? '전송 중...' : 'Sending Request...');
+
+const errorLabel =
+  propErrorLabel ||
+  (lang === 'id'
+    ? 'Gagal mengirim permintaan. Silakan hubungi kami langsung via WhatsApp atau Email.'
+    : lang === 'ko'
+    ? '문의 전송에 실패했습니다. 이메일 또는 WhatsApp으로 직접 문의해 주세요.'
+    : 'Failed to submit request. Please contact us directly via WhatsApp or Email.');
+
+const nextStepsTitle =
+  propNextStepsTitle ||
+  formSettings.next_steps_title ||
+  (lang === 'id'
+    ? 'Apa langkah selanjutnya?'
+    : lang === 'ko'
+    ? '그 다음은 어떻게 진행되나요?'
+    : 'What happens next?');
+
+const nextStepsDesc =
+  propNextStepsDesc ||
+  formSettings.next_steps_desc ||
+  (lang === 'id'
+    ? 'Tim teknik kami akan mengklarifikasi daftar produk, kebutuhan sampel, dan memberikan rincian penawaran harga pabrik.'
+    : lang === 'ko'
+    ? '견적을 확정하기 전에 제품 목록, 기술 세부사항 및 샘플 요구사항을 신속하게 검토하여 회신드립니다.'
+    : 'Our engineering and sales team will review your requirements, confirm sample needs, and provide factory quotation details.');
+
+const successMessage =
+  formSettings.success_message ||
+  (lang === 'id'
+    ? 'Pesan Anda berhasil dikirim. Tim kami akan menghubungi Anda segera.'
+    : lang === 'ko'
+    ? '문의가 성공적으로 접수되었습니다. 담당자가 곧 연락드리겠습니다.'
+    : 'Thank you for reaching out. We will review your project and get back to you shortly.');
+
+const isProduction = import.meta.env.PROD;
+const configuredEndpoint =
+  propEndpointUrl ||
+  import.meta.env.PUBLIC_INQUIRY_ENDPOINT ||
+  formSettings.endpoint_url;
+
+let endpointUrl = configuredEndpoint;
+
+if (isProduction) {
+  if (!endpointUrl || endpointUrl.trim() === '') {
+    throw new Error(
+      '[QuoteForm] Production build failed: PUBLIC_INQUIRY_ENDPOINT is missing or empty. Production builds cannot fall back to localhost. Please configure PUBLIC_INQUIRY_ENDPOINT=https://inquiry-worker.fiber-duct-acc.workers.dev/api/inquiries'
+    );
+  }
+  if (endpointUrl.includes('localhost') || endpointUrl.includes('127.0.0.1')) {
+    throw new Error(
+      `[QuoteForm] Production build failed: PUBLIC_INQUIRY_ENDPOINT is set to a local development address ("${endpointUrl}"). Production builds must use the production Worker endpoint.`
+    );
+  }
+} else {
+  // Local development fallback
+  endpointUrl = endpointUrl || 'http://127.0.0.1:8787/api/inquiries';
+}
+const turnstileSiteKey = propTurnstileSiteKey || formSettings.turnstile_site_key || '';
+---
+
+<div class={`fr-form-panel ${className}`} id={id} tabindex="-1">
+  <h2>{title}</h2>
+  {intro && <p class="fr-form-intro">{intro}</p>}
+
+  <div class="fr-form-embed">
+    <form
+      class="elementor-form js-quote-form"
+      method="post"
+      name="Inquiry Form"
+      aria-label="Inquiry Form"
+      data-endpoint={endpointUrl}
+      data-loading-text={loadingLabel}
+      data-error-text={errorLabel}
+      data-success-text={successMessage}
+      data-lang={lang}
+    >
+      <!-- Anti-Spam Honeypot Field (invisible to humans, traps automated bot crawlers) -->
+      <div
+        class="fr-honeypot"
+        aria-hidden="true"
+        style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; overflow: hidden;"
+      >
+        <label for={`${id}-bot-field`}>Do not fill this field</label>
+        <input
+          type="text"
+          name="_gotcha_honey"
+          id={`${id}-bot-field`}
+          tabindex="-1"
+          autocomplete="off"
+          value=""
+        />
+      </div>
+
+      <div class="form-row-2col">
+        <div class="elementor-field-group">
+          <label class="elementor-screen-only">{nameLabel}</label>
+          <input
+            type="text"
+            name="name"
+            class="elementor-field"
+            placeholder={namePlaceholder}
+            required
+          />
+        </div>
+
+        <div class="elementor-field-group">
+          <label class="elementor-screen-only">{emailLabel}</label>
+          <input
+            type="email"
+            name="email"
+            class="elementor-field"
+            placeholder={emailPlaceholder}
+            required
+          />
+        </div>
+      </div>
+
+      <div class="form-row-2col">
+        <div class="elementor-field-group">
+          <label class="elementor-screen-only">{companyLabel}</label>
+          <input
+            type="text"
+            name="company"
+            class="elementor-field"
+            placeholder={companyPlaceholder}
+            required
+          />
+        </div>
+
+        <div class="elementor-field-group">
+          <label class="elementor-screen-only">{countryLabel}</label>
+          <input
+            type="text"
+            name="country"
+            class="elementor-field"
+            placeholder={countryPlaceholder}
+            required
+          />
+        </div>
+      </div>
+
+      <div class="elementor-field-group">
+        <label class="elementor-screen-only">{messageLabel}</label>
+        <textarea
+          class="elementor-field"
+          name="message"
+          rows="4"
+          placeholder={messagePlaceholder}
+          required
+        ></textarea>
+      </div>
+
+      <!-- Cloudflare Turnstile Widget (renders automatically when Site Key is provided) -->
+      {turnstileSiteKey && (
+        <div class="turnstile-wrapper">
+          <div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="light"></div>
+        </div>
+      )}
+
+      <button class="elementor-button" type="submit">
+        <span>{submitLabel}</span>
+      </button>
+
+      <div class="form-status-msg js-quote-feedback" role="alert">
+        {successMessage}
+      </div>
+    </form>
+  </div>
+
+  {showNextSteps && (
+    <div class="fr-next">
+      <strong>{nextStepsTitle}</strong>
+      <p>{nextStepsDesc}</p>
+    </div>
+  )}
+</div>
+
+{turnstileSiteKey && (
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+)}
+
+<style>
+  .fr-form-panel {
+    min-width: 0;
+    padding: 36px;
+    border: 1px solid rgba(38, 115, 167, 0.22);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 16px 48px rgba(23, 43, 58, 0.08);
+    scroll-margin-top: 120px;
+    box-sizing: border-box;
+  }
+
+  .fr-form-panel:focus-visible {
+    outline: 2px solid #014BB4;
+    outline-offset: 5px;
+  }
+
+  .fr-form-panel h2 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+    color: #012669;
+    font-weight: 700;
+  }
+
+  .fr-form-intro {
+    margin: 10px 0 22px;
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.6;
+  }
+
+  .fr-form-embed {
+    width: 100%;
+  }
+
+  .form-row-2col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 600px) {
+    .form-row-2col {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+
+  .elementor-field-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .elementor-field {
+    width: 100%;
+    border: 1px solid #cbd6de;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #172b3a;
+    min-height: 48px;
+    font: 400 15px/1.5 inherit;
+    padding: 12px 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  .elementor-field:focus {
+    border-color: #014BB4;
+    box-shadow: 0 0 0 3px rgba(1, 75, 180, 0.15);
+  }
+
+  textarea.elementor-field {
+    min-height: 130px;
+    resize: vertical;
+  }
+
+  .turnstile-wrapper {
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .elementor-button {
+    width: 100%;
+    min-height: 50px;
+    background: #014BB4;
+    color: #ffffff;
+    border: 1px solid #014BB4;
+    border-radius: 6px;
+    padding: 14px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 160ms ease, border-color 160ms ease, opacity 160ms ease;
+  }
+
+  .elementor-button:hover:not(:disabled) {
+    background: #012669;
+    border-color: #012669;
+  }
+
+  .elementor-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+
+  .elementor-screen-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+
+  .form-status-msg {
+    display: none;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  :global(.form-status-msg.status-success) {
+    display: block !important;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+  }
+
+  :global(.form-status-msg.status-error) {
+    display: block !important;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+  }
+
+  .fr-next {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .fr-next strong {
+    display: block;
+    color: #012669;
+    font-size: 15px;
+    margin-bottom: 6px;
+    font-weight: 700;
+  }
+
+  .fr-next p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 991px) {
+    .fr-form-panel {
+      padding: 26px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .fr-form-panel {
+      padding: 22px 18px;
+    }
+  }
+</style>
+
+<script>
+  const initQuoteForms = () => {
+    const forms = document.querySelectorAll<HTMLFormElement>('.js-quote-form');
+
+    forms.forEach((form) => {
+      if ((form as any).__quoteFormInitialized) {
+        return;
+      }
+      (form as any).__quoteFormInitialized = true;
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // Prevent duplicate submissions while in flight
+        if ((form as any).__isSubmitting) {
+          return;
+        }
+        (form as any).__isSubmitting = true;
+
+        const submitBtn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+        const submitBtnSpan = submitBtn?.querySelector('span');
+        const originalBtnText = submitBtnSpan?.textContent || '';
+        const loadingText = form.getAttribute('data-loading-text') || 'Sending Request...';
+        const errorText = form.getAttribute('data-error-text') || 'Failed to submit request.';
+        const successText = form.getAttribute('data-success-text') || '';
+        const feedback = form.querySelector<HTMLElement>('.js-quote-feedback');
+        const endpoint = form.getAttribute('data-endpoint') || '';
+        const lang = form.getAttribute('data-lang') || 'en';
+
+        // Clear previous feedback and update button state
+        if (feedback) {
+          feedback.className = 'form-status-msg js-quote-feedback';
+          feedback.textContent = '';
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+        }
+        if (submitBtnSpan) {
+          submitBtnSpan.textContent = loadingText;
+        }
+
+        // 1. Anti-Spam Honeypot Trap
+        // If bot filled the hidden honeypot field, silently fake success without sending anything
+        const honeyInput = form.querySelector<HTMLInputElement>('input[name="_gotcha_honey"]');
+        if (honeyInput && honeyInput.value.trim() !== '') {
+          if (feedback) {
+            feedback.className = 'form-status-msg js-quote-feedback status-success';
+            feedback.textContent = successText;
+          }
+          form.reset();
+          (form as any).__isSubmitting = false;
+          if (submitBtn) {
+            submitBtn.disabled = false;
+          }
+          if (submitBtnSpan) {
+            submitBtnSpan.textContent = originalBtnText;
+          }
+          return;
+        }
+
+        // 2. Collect Structured Payload
+        const formData = new FormData(form);
+        const payload: Record<string, any> = {};
+        formData.forEach((value, key) => {
+          payload[key] = typeof value === 'string' ? value.trim() : value;
+        });
+
+        // Ensure cf-turnstile-response token is captured even if outside normal form fields
+        if (!payload['cf-turnstile-response']) {
+          const cfInput = form.querySelector<HTMLInputElement>('input[name="cf-turnstile-response"]');
+          if (cfInput && cfInput.value) {
+            payload['cf-turnstile-response'] = cfInput.value;
+          } else if (typeof (window as any).turnstile !== 'undefined') {
+            const token = (window as any).turnstile.getResponse?.();
+            if (token) {
+              payload['cf-turnstile-response'] = token;
+            }
+          }
+        }
+
+        payload.language = lang;
+        payload.source_page = window.location.pathname;
+        payload.source_url = window.location.href;
+        payload.timestamp = new Date().toISOString();
+
+        // 3. Live Endpoint Submission
+        if (endpoint) {
+          try {
+            const response = await fetch(endpoint, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                Accept: 'application/json',
+              },
+              body: JSON.stringify(payload),
+            });
+
+            let responseData: any = null;
+            try {
+              responseData = await response.json();
+            } catch (_) {
+              // Ignore parse error for non-JSON or empty response body
+            }
+
+            // Treat non-2xx status or payload { success: false } / { ok: false } as an error
+            if (!response.ok || (responseData && responseData.success === false) || (responseData && responseData.ok === false)) {
+              const serverMsg = responseData?.error || responseData?.message || `Server returned status ${response.status}`;
+              throw new Error(serverMsg);
+            }
+
+            if (feedback) {
+              feedback.className = 'form-status-msg js-quote-feedback status-success';
+              feedback.textContent = successText;
+            }
+            form.reset();
+            if (typeof (window as any).turnstile !== 'undefined') {
+              try {
+                (window as any).turnstile.reset();
+              } catch (_) {}
+            }
+          } catch (err) {
+            console.error('Quote submission error:', err);
+            if (feedback) {
+              feedback.className = 'form-status-msg js-quote-feedback status-error';
+              feedback.textContent = errorText;
+            }
+          } finally {
+            (form as any).__isSubmitting = false;
+            if (submitBtn) {
+              submitBtn.disabled = false;
+            }
+            if (submitBtnSpan) {
+              submitBtnSpan.textContent = originalBtnText;
+            }
+          }
+        } else {
+          // Simulation fallback if endpoint is completely empty
+          if (feedback) {
+            feedback.className = 'form-status-msg js-quote-feedback status-success';
+            feedback.textContent = successText;
+          }
+          form.reset();
+          (form as any).__isSubmitting = false;
+          if (submitBtn) {
+            submitBtn.disabled = false;
+          }
+          if (submitBtnSpan) {
+            submitBtnSpan.textContent = originalBtnText;
+          }
+        }
+      });
+    });
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initQuoteForms);
+  } else {
+    initQuoteForms();
+  }
+</script>

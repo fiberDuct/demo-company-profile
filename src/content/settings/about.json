@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "title": "About Zhongliang & FIBER DUCT | 20+ Years Optical Raceway Manufacturing",
+    "description": "Learn about Zhongliang and FIBER DUCT: 20+ years of precision polymer extrusion, 20,000+ m² manufacturing campus in Suzhou, China, producing over 700,000 meters annually under ISO 9001:2015 standards."
+  },
+  "hero": {
+    "eyebrow": "20+ YEARS PRECISION MANUFACTURING",
+    "title": "Fiber Raceway Manufacturer for Data Centers and Telecom Networks",
+    "description": "As the dedicated subsidiary and international distribution arm, FIBER DUCT directly connects global infrastructure projects with Zhongliang's 20,000+ m² precision manufacturing campus in Suzhou, China. Founded in 2002, our parent factory operates 10+ extrusion lines and 20+ injection molding machines under strict ISO 9001:2015 standards.",
+    "button_text": "Explore Our Facilities",
+    "button_link": "#facilities",
+    "image": "/images/Fiber-raceway-factory-oustide-1024x683.webp",
+    "image_alt": "Zhongliang precision manufacturing campus in Suzhou, China"
+  },
+  "stats": [
+    {
+      "value": "20+",
+      "label": "Years Manufacturing"
+    },
+    {
+      "value": "20,000+",
+      "label": "m² Factory Area"
+    },
+    {
+      "value": "10+",
+      "label": "Extrusion Lines"
+    },
+    {
+      "value": "20+",
+      "label": "Injection Machines"
+    },
+    {
+      "value": "700,000+",
+      "label": "Meters / Year Output"
+    },
+    {
+      "value": "50+",
+      "label": "Countries Served"
+    }
+  ],
+  "history": {
+    "eyebrow": "TWO DECADES OF EXCELLENCE",
+    "title": "Zhongliang History",
+    "items": [
+      {
+        "year": "March 2002",
+        "title": "Founded as Suzhou Xinchuang Plastic Co., Ltd.",
+        "key_stat": "Company established with a registered capital of ¥2 million.",
+        "description": "Started with a focus on plastic manufacturing for the local market. Quickly gained traction with several local customers."
+      },
+      {
+        "year": "May 2012",
+        "title": "Renamed to Suzhou ZhongLiang Electronic Technology Co., Ltd.",
+        "key_stat": "Expanded operations to a new 4,800 m² facility.",
+        "description": "Shifted focus to telecom infrastructure and electronics, becoming a key supplier in the local telecom market."
+      },
+      {
+        "year": "January 2015",
+        "title": "Rebranded to ZhongLiang Communication Technology (Suzhou) Co., Ltd.",
+        "key_stat": "Introduced 3 production lines for fiber raceway systems and fiber optic cable trays.",
+        "description": "Product line expansion helped secure contracts with major telecom companies including China Mobile, China Unicom, and China Telecom."
+      },
+      {
+        "year": "2016 – 2020",
+        "title": "Expanding R&D and Manufacturing Capabilities",
+        "key_stat": "Invested ¥5 million in R&D and new production lines, increasing production capacity by 30%.",
+        "description": "Developed new product lines, including custom fiber raceways, and gained international certification for product quality and safety."
+      },
+      {
+        "year": "2021 – 2026",
+        "title": "International Expansion & Industry Recognition",
+        "key_stat": "Expanded market reach to 10+ countries, including the USA, Germany, and Japan.",
+        "description": "Secured major international contracts and partnerships, with over 2 million meters of fiber raceway sold annually. Achieved ISO 9001:2015 certification and RoHS compliance for key products."
+      },
+      {
+        "year": "2026 – present",
+        "title": "Launch of FIBER DUCT & Global Direct Supply Chain",
+        "key_stat": "Established FIBER DUCT as dedicated international subsidiary and direct export arm.",
+        "description": "Expanded manufacturing campus to 20,000+ m² with 10+ extrusion lines and 20+ injection molding machines. Directly connecting global hyperscale data centers and national telecom networks with factory-direct pricing and engineering support."
+      }
+    ]
+  },
+  "manufacturing_support": {
+    "eyebrow": "PROJECT PROCUREMENT & REPEAT ORDERS",
+    "title": "Manufacturing Support for Project and Repeat Orders",
+    "description": "A fiber raceway order needs more than straight channels. Covers, bends, branches, outlets, and mounting accessories must be included in the supply list. We help customers review quantities by item and separate standard parts from custom requirements. For repeat orders, share the previous model, drawing, or approved sample so we can check the specification before quoting. Production timing and delivery arrangements are confirmed for each order.",
+    "image": "/images/Zhongliang-fiber-raceway-annual-sales-2048x1152.webp",
+    "image_alt": "Zhongliang fiber raceway annual sales growth and volume"
+  },
+  "materials": {
+    "eyebrow": "MATERIAL SPECIALIZATION",
+    "title": "Fiber Raceway Systems in PPO and PC+ABS",
+    "intro": "We manufacture fiber raceway systems for routing fiber optic cables between equipment areas, racks, and cabinets. The range includes straight sections and matching components for turns, branches, size changes, and cable exits. Choose a system by its dimensions, connection design, installation method, and documented performance—not by the material name alone.",
+    "image": "/images/Fiber-raceway-material-rjdslqirpmkd822m0z4bzn003ygie6engjhkfjmq2k.webp",
+    "image_alt": "Fiber raceway engineered polymer material comparison PPO and PC+ABS",
+    "items": [
+      {
+        "title": "PPO Snap-Fit Systems",
+        "description": "Channels, covers, and fittings with tool-free snap-fit connections. High heat deflection (>105°C) and Low-Smoke Zero-Halogen (LSZH) performance ideal for dense Tier IV data center halls and AI computing clusters.",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PC+ABS Systems",
+        "description": "Heavy-duty modular channels and accessories for dedicated fiber routing. High mechanical impact strength, UL94 V-0 flame-retardant performance, and long-span overhead tray deployments.",
+        "link": "/pc-abs/"
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "TECHNICAL LEADERSHIP & GLOBAL SUPPORT",
+    "title": "Zhongliang Professional Team",
+    "items": [
+      {
+        "role": "R&D & Engineering",
+        "title": "12 Senior Engineers",
+        "description": "Average 8+ years in fiber optic injection molding and material science. Holders of 3 utility patents in snap-fit raceway systems. Dedicated to custom product development and technical CAD support.",
+        "icon": "chip"
+      },
+      {
+        "role": "Sales & Customer Support",
+        "title": "Global Account Managers",
+        "description": "Multilingual team serving clients in 30+ countries. Experienced in telecom and data center procurement. Fast response, technical quotation, and after-sales coordination.",
+        "icon": "support"
+      },
+      {
+        "role": "Leadership",
+        "title": "Industry Veterans",
+        "description": "Former technical directors from tier-1 telecom infrastructure with 20+ years in telecom & precision polymer manufacturing. Driving strategic growth and international certification (ISO, RoHS, UL94).",
+        "icon": "leadership"
+      }
+    ]
+  },
+  "cases": {
+    "eyebrow": "GLOBAL PROJECT DEPLOYMENTS",
+    "title": "Trusted by Global Telecom Operators & Data Centers",
+    "description": "Our systems are used in data centers, telecom equipment rooms, and building communications infrastructure. They provide dedicated routes for fiber cables between distribution points and equipment. Planning should cover the whole route: straight runs, changes of direction, branches, rack drops, and maintenance access. Select fittings and supports that suit the cable requirements and available installation space."
+  },
+  "facilities": {
+    "eyebrow": "TOUR OUR SUZHOU MANUFACTURING CAMPUS",
+    "title": "Our Manufacturing Capabilities",
+    "description": "Fully integrated manufacturing operations across 20,000+ m² with 10+ precision extrusion lines, 20+ injection molding machines, and in-house mold maintenance tooling."
+  },
+  "engineering_support": {
+    "eyebrow": "COMPREHENSIVE ENGINEERING SUPPORT",
+    "title": "Comprehensive Engineering Support for Your Projects",
+    "description": "Send your route drawing or parts list to discuss channel sizes, fitting types, outlet positions, and mounting needs. For an extension to an existing system, include its model and connection dimensions.",
+    "image": "/images/Fiber-raceway-drawing-overview.webp",
+    "image_alt": "Fiber raceway engineering drawings with dimensions and technical specifications",
+    "docs": [
+      {
+        "title": "Catalog PDFs",
+        "desc": "Access our complete product catalogs for detailed dimensional specifications and fittings options."
+      },
+      {
+        "title": "2D/3D CAD Drawings",
+        "desc": "Download DWG/STEP models for exact interface planning, bracket spacing, and BIM models."
+      },
+      {
+        "title": "Material Datasheets",
+        "desc": "Get in-depth technical data for each polymer formulation, including flame retardance and compliance standards."
+      }
+    ],
+    "closing": "Our engineering team is always available to help with quick responses to custom requests and technical questions."
+  },
+  "certifications": {
+    "eyebrow": "QUALITY ASSURANCE & TESTING",
+    "title": "Quality Assurance and Industry Certifications",
+    "subtitle": "Certifications That Build Trust & Win Bids",
+    "description": "Ask for the quality documents relevant to your selected material and model. Check the product identification, test method, sample details, and reported results against your project specification. A report for one material or sample should not be treated as evidence for every product in the range. Confirm which documents apply before sample approval or ordering.",
+    "items": [
+      {
+        "title": "ISO 9001:2015 Certification",
+        "description": "Ensures our manufacturing processes meet international quality management standards.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "PC-ABS Fiber Raceway Performance Test Report",
+        "description": "Includes tests for appearance & dimensions, deflection, impact resistance, load-bearing capacity, electrical performance, etc.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "Polymer Fire Performance & Physical Test Report",
+        "description": "Covers sizes, deflection, impact resistance, load-bearing capacity, electrical performance, and includes combustion flammability tests for safety.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  }
+}

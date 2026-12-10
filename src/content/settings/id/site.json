@@ -1,0 +1,60 @@
+{
+  "topbar": {
+    "phone": "+62 821 3010 2358 (Robin)",
+    "email": "sales@fiber-duct.com",
+    "address": "Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503.",
+    "map_link": "https://www.google.com/maps/search/Graha+Surveyor+Indonesia,+Jl.+Gatot+Subroto+No.+Kav.+56,+Lantai+15+Suite+1503,+Desa%2FKelurahan+Kuningan+Timur,+Kec.+Setiabudi,+Kota+Adm.+Jakarta+Selatan,+Provinsi+DKI+Jakarta,+Kode+Pos:+12950/@-6.2392888,106.829815,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTEwOC4wIKXMDSoASAFQAw%3D%3D",
+    "search_label": "Cari"
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/fiber-duct",
+    "linkedin_enabled": false,
+    "youtube": "https://www.youtube.com/@fiberduct",
+    "youtube_enabled": false,
+    "instagram": "https://www.instagram.com/fiberduct",
+    "instagram_enabled": false
+  },
+  "header": {
+    "logo_image": "/images/logo-fiber-duct.webp",
+    "logo_text": "FIBER DUCT",
+    "contact_text": "MINTA PENAWARAN →",
+    "contact_text_mobile": "AJUKAN →",
+    "contact_link": "/id/contact/",
+    "navigation": [
+      {
+        "label": "BERANDA",
+        "url": "/id/"
+      },
+      {
+        "label": "TENTANG KAMI",
+        "url": "/id/about/"
+      },
+      {
+        "label": "PPO",
+        "url": "/id/ppo/"
+      },
+      {
+        "label": "PC-ABS",
+        "url": "/id/pc-abs/"
+      },
+      {
+        "label": "BLOG",
+        "url": "/id/blog/"
+      }
+    ]
+  },
+  "footer": {
+    "quick_links_title": "Solusi",
+    "opening_hours_title": "Jam Operasional",
+    "opening_hours_text": "Senin – Jumat:\n08:00 – 11:00 (WIB)\n13:00 – 17:00 (WIB)\n\nSabtu – Minggu:\n20:00 – 23:00 (WIB)",
+    "visit_title": "Kantor Pusat & Pabrik",
+    "copyright_text": "FIBER DUCT Systems Ltd. Hak cipta dilindungi undang-undang.",
+    "address": "Headquarters & plant\n\nHeadquarts : Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503, Desa/Kelurahan Kuningan Timur, Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta, Kode Pos: 12950\n\nPlant : Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China\n",
+    "terms_url": "/id/terms/",
+    "privacy_url": "/id/privacy/",
+    "contact_title": "Kontak Langsung",
+    "terms_label": "Syarat & Ketentuan",
+    "description": "Produsen terkemuka sistem saluran raceway optik terkayasa dan jalur kabel fiber bebas halogen yang dirancang untuk pusat data skala besar (hyperscale), sentral telekomunikasi, dan fasilitas jaringan misi-kritis.",
+    "privacy_label": "Kebijakan Privasi"
+  }
+}

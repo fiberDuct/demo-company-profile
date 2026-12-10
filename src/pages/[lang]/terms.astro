@@ -1,0 +1,13 @@
+---
+import TermsPage from "../../components/pages/TermsPage.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "id" } },
+    { params: { lang: "ko" } },
+  ];
+}
+
+const { lang } = Astro.params;
+---
+<TermsPage lang={lang} />

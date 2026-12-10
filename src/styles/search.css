@@ -1,0 +1,134 @@
+.search-page {
+  width: min(100% - 2rem, 900px);
+  margin: 0 auto;
+  padding: 4rem 0 6rem;
+}
+
+.search-header {
+  margin-bottom: 2rem;
+}
+
+.search-eyebrow,
+.search-result-type {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.search-header h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: normal;
+}
+
+#search-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.search-form-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.search-form-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.375rem;
+  font: inherit;
+}
+
+.search-form-row input:focus {
+  border-color: #2673a7;
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(38 115 167 / 15%);
+}
+
+.search-form-row button {
+  padding: 0.85rem 1.4rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: #014BB4;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease;
+}
+
+.search-form-row button:hover {
+  background: #012669;
+}
+
+.search-form-row button:active {
+  background: #02286A;
+}
+
+.search-status,
+#search-status {
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.search-results {
+  display: grid;
+  gap: 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.search-results li,
+.search-result-item {
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 3%);
+}
+
+.search-result-type {
+  margin: 0 0 0.5rem;
+  color: #2673a7;
+}
+
+.search-results h2,
+.search-result-item h2 {
+  margin: 0.25rem 0 0.5rem;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+
+.search-results a,
+.search-result-item h2 a {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #012669;
+  letter-spacing: normal;
+  text-decoration: none;
+}
+
+.search-results a:hover,
+.search-result-item h2 a:hover {
+  color: #014BB4;
+  text-decoration: underline;
+}
+
+.search-results li > p:last-child,
+.search-result-item p:last-child {
+  margin: 0.5rem 0 0;
+  line-height: 1.65;
+  letter-spacing: normal;
+  word-spacing: normal;
+  color: #475569;
+}
+
+@media (max-width: 600px) {
+  .search-form-row {
+    flex-direction: column;
+  }
+}

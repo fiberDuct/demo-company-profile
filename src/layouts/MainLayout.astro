@@ -1,0 +1,322 @@
+---
+import "../styles/lumen80.css";
+import { getSiteSettings, getLocalizedPath, normalizeLang } from "../utils/i18n";
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: string;
+}
+
+const {
+  title = "Fiber Duct | Enterprise Optical Raceway Solutions",
+  description = "Engineered optical raceway systems and halogen-free fiber pathway solutions.",
+  lang: rawLang = "en",
+} = Astro.props;
+
+const lang = normalizeLang(rawLang);
+const site = getSiteSettings(lang);
+const { topbar, socials, header, footer } = site;
+const phoneLink = `tel:${topbar.phone.replace(/[^\d+]/g, "")}`;
+const waPhone = topbar.phone.replace(/[^\d]/g, "");
+const waUrl = `https://wa.me/${waPhone}`;
+const waAriaLabel = lang === "id" ? "Hubungi kami via WhatsApp" : lang === "ko" ? "WhatsApp으로 문의하기" : "Chat with us on WhatsApp";
+const currentPath = Astro.url.pathname;
+const searchUrl = getLocalizedPath("/search/", lang);
+const homeUrl = getLocalizedPath("/", lang);
+const contactUrl = getLocalizedPath(header.contact_link || "/contact/", lang);
+const contactTextDesktop = header.contact_text || "QUOTE →";
+const contactTextMobile = (header as any).contact_text_mobile || header.contact_text || "QUOTE →";
+const addressText = (footer as any).address || (footer as any).address_text;
+const addressLines: string[] = addressText
+  ? addressText.split("\n")
+  : (Array.isArray(footer.address_lines) ? footer.address_lines : []);
+const openingHoursText: string | undefined = (footer as any).opening_hours_text || (footer as any).opening_hours;
+const openingHoursLines: string[] | undefined = openingHoursText
+  ? openingHoursText.split("\n")
+  : undefined;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#012669" />
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <div class="site-header-wrapper" id="site-header-wrapper">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href={homeUrl} class="brand" aria-label="Fiber Duct Home">
+      {header.logo_image ? (
+        <img
+          class="logo-image"
+          src={header.logo_image}
+          alt={header.logo_text || "FIBER DUCT"}
+          loading="eager"
+          decoding="async"
+        />
+      ) : (
+        header.logo_text || "FIBER DUCT"
+      )}
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul class="nav-list">
+        {header.navigation.map((item) => {
+          const itemPath = getLocalizedPath(item.url, lang);
+          const normCurrent = currentPath.endsWith("/")
+            ? currentPath
+            : `${currentPath}/`;
+          const normItem = itemPath.endsWith("/")
+            ? itemPath
+            : `${itemPath}/`;
+
+          const isHome =
+            normItem === "/" ||
+            normItem === "/id/" ||
+            normItem === "/ko/";
+
+          const isActive = isHome
+            ? normCurrent === normItem
+            : normCurrent === normItem ||
+              normCurrent.startsWith(normItem);
+
+          return (
+            <li class="nav-item">
+              <a
+                class:list={["nav-link", { "is-active": isActive }]}
+                href={itemPath}
+                aria-current={isActive ? "page" : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          );
+        })}
+
+        <li class="nav-item">
+          <a
+            class="nav-link header-search"
+            href={searchUrl}
+            aria-label={topbar.search_label || "Search"}
+          >
+            <span aria-hidden="true">&#8981;</span>
+            <span>{topbar.search_label || "Search"}</span>
+          </a>
+        </li>
+
+        <li class="nav-item has-drop">
+          <button
+            type="button"
+            class="nav-link lang-button"
+            aria-label="Change language"
+            aria-expanded="false"
+            aria-haspopup="true"
+            id="lang-menu-button"
+          >
+            <svg class="lang-globe-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span class="lang-current">{lang.toUpperCase()}</span>
+            <span class="caret" aria-hidden="true"></span>
+          </button>
+
+          <ul class="dropdown" role="menu" aria-labelledby="lang-menu-button">
+            <li>
+              <a
+                href={getLocalizedPath(currentPath, "en")}
+                class={lang === "en" ? "is-active" : undefined}
+                role="menuitem"
+                data-lang="en"
+              >
+                English
+              </a>
+            </li>
+            <li>
+              <a
+                href={getLocalizedPath(currentPath, "id")}
+                class={lang === "id" ? "is-active" : undefined}
+                role="menuitem"
+                data-lang="id"
+              >
+                Bahasa Indonesia
+              </a>
+            </li>
+            <li>
+              <a
+                href={getLocalizedPath(currentPath, "ko")}
+                class={lang === "ko" ? "is-active" : undefined}
+                role="menuitem"
+                data-lang="ko"
+              >
+                한국어
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <a class="nav-cta" href={contactUrl}>
+        {contactTextDesktop}
+      </a>
+    </nav>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Open menu"
+      aria-expanded="false"
+      aria-controls="mobileNav"
+    >
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <ul>
+    {header.navigation.map((item) => {
+      const itemPath = getLocalizedPath(item.url, lang);
+
+      return (
+        <li>
+          <a class="m-link" href={itemPath}>
+            {item.label}
+          </a>
+        </li>
+      );
+    })}
+
+    <li>
+      <a class="m-link" href={searchUrl}>
+        {topbar.search_label || "Search"}
+      </a>
+    </li>
+
+    <li>
+      <a class="m-link" href={contactUrl}>
+        {contactTextMobile}
+      </a>
+    </li>
+  </ul>
+</nav>
+</div>
+
+  <main>
+    <slot />
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href={homeUrl} aria-label="Fiber Duct Home" class="brand" data-route="home">{header.logo_image ? (
+            <img
+              class="footer-logo-image"
+              src={header.logo_image}
+              alt={header.logo_text || "FIBER DUCT"}
+              loading="lazy"
+              decoding="async"
+            />
+          ) : (
+            header.logo_text
+          )}</a>
+        <p>{footer.description}</p>
+      </div>
+      <div class="footer-col">
+        <h4>{footer.quick_links_title}</h4>
+        <ul aria-label="Footer navigation">
+          {header.navigation.map((item) => (
+            <li><a href={getLocalizedPath(item.url, lang)}>
+              {item.label.toUpperCase()}
+            </a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>{footer.opening_hours_title}</h4>
+        {openingHoursLines ? (
+          <p class="footer-detail">
+            {openingHoursLines.map((line, index) => (
+              <>
+                {index > 0 && <br />}
+                {line}
+              </>
+            ))}
+          </p>
+        ) : (
+          <>
+            <p class="footer-detail">
+              {footer.weekday_label}<br />
+              {footer.weekday_hours}
+            </p>
+            <p class="footer-detail">
+              {footer.weekend_label}<br />
+              {footer.weekend_hours}
+            </p>
+          </>
+        )}
+      </div>
+      <div class="footer-col">
+        <h4>{footer.visit_title}</h4>
+        <p class="footer-detail">
+          {addressLines.map((line, index) => (
+            <>
+              {index > 0 && <br />}
+              {line}
+            </>
+          ))}
+        </p>
+
+        <h4 class="footer-subheading">{footer.contact_title}</h4>
+        <a href={`mailto:${topbar.email}`}>{topbar.email}</a>
+        <a href={phoneLink}>{topbar.phone}</a>
+        </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; {new Date().getFullYear()}
+        {" "}{footer.copyright_text}</span>
+    </div>
+  </div>
+</footer>
+
+  <script src="../scripts/lumen80.ts"></script>
+  <style is:global>
+    /* Header logo: keep its natural proportions and align it with the Lumen nav. */
+    .site-header .brand {
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+      line-height: 1;
+    }
+
+    .site-header .logo-image {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 190px;
+      max-height: 130px;
+      object-fit: contain;
+    }
+
+    @media (max-width: 920px) {
+      .site-header .logo-image {
+        max-width: 200px;
+        max-height: 130px;
+      }
+    }
+  </style>
+</body>
+</html>

@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "title": "Contact Us & Plan Your Project | Fiber Duct",
+    "description": "Contact Fiber Duct to plan your fiber runner project. Channel sizes, custom parts, CAD drawings, sample requests, and factory quotations."
+  },
+  "hero": {
+    "eyebrow": "Contact Fiber Duct",
+    "title": "Let's plan your fiber runner project.",
+    "description": "A parts list, a route drawing, or an installation question. Start with what you have. Discuss your requirements before choosing the system or placing an order.",
+    "bullet_points": [
+      "Channel sizes, fittings, and mounting requirements.",
+      "Custom colors, slots, logos, and sample approval.",
+      "Quotations, production timing, and delivery scope."
+    ],
+    "direct_contacts": [
+      {
+        "label": "Email",
+        "type": "email"
+      },
+      {
+        "label": "WhatsApp / Phone",
+        "type": "phone"
+      },
+      {
+        "label": "Location",
+        "type": "location"
+      }
+    ],
+    "button_text": "Tell us about your project ↓"
+  },
+  "complete_route": {
+    "eyebrow": "Your route. Your requirements.",
+    "title": "From individual parts to a complete route.",
+    "description": "Discuss the channels and their connections together. Turns, branches, cabinet drops, and supports all need to be included in the supply scope.",
+    "visual_cards": [
+      {
+        "title": "Fiber Runner with Cover",
+        "desc": "Straight sections for the main fiber route.",
+        "image": "/images/PPO-fiber-raceway-with-cover.webp",
+        "spec": "PPO & PC-ABS Straight Duct"
+      },
+      {
+        "title": "Horizontal Tee",
+        "desc": "Three-way fitting for branch connections.",
+        "image": "/images/PPO-fiber-raceway-horizontal-tee.webp",
+        "spec": "Snap-Fit & Screw-Fixed Junction"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "Already have a parts list?",
+        "desc": "Send item quantities, channel dimensions, material requirements, and destination so the quotation can be based on a defined supply scope."
+      },
+      {
+        "title": "Extending an existing route?",
+        "desc": "Share the system model, interface dimensions, and photos of its joints and supports. Discuss connection fit before ordering new components."
+      },
+      {
+        "title": "Need a custom part?",
+        "desc": "Send a marked drawing for holes, slots, or other changes. Identify which dimensions, colors, and features need approval before production."
+      }
+    ]
+  },
+  "workflow": {
+    "eyebrow": "From inquiry to delivery",
+    "title": "Your order, step by step.",
+    "description": "Clarify the scope, confirm approvals, and agree on delivery terms. Use these steps to plan the order with your procurement and installation teams.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Share your project",
+        "description": "Send channel sizes, quantities, fittings, and destination. Include drawings for custom parts."
+      },
+      {
+        "number": "02",
+        "title": "Review the quote",
+        "description": "Check materials, the parts list, pricing, and delivery terms. Clarify missing items before approval."
+      },
+      {
+        "number": "03",
+        "title": "Approve the order",
+        "description": "Confirm specifications and any required drawings or samples, then arrange the 40% T/T deposit."
+      },
+      {
+        "number": "04",
+        "title": "Production & checks",
+        "description": "Check products against the approved requirements and prepare carton packaging with wooden pallets."
+      },
+      {
+        "number": "05",
+        "title": "Arrange dispatch",
+        "description": "Arrange the remaining 60% T/T balance before shipment, and confirm the delivery address and shipping documents."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Before your first order",
+    "title": "A clearer start to your project.",
+    "description": "Discuss samples, quantities, and delivery expectations before committing to production. For an existing order, include your order reference when contacting us.",
+    "items": [
+      {
+        "question": "Can I request samples before a bulk order?",
+        "answer": "Tell us which channels and fittings you want to evaluate and whether you need to check dimensions, joint fit, cover engagement, or appearance. Confirm sample availability, charges, and shipping arrangements with us before proceeding.",
+        "cta_text": "Ask about samples →",
+        "cta_link": "#fr-inquiry"
+      },
+      {
+        "question": "How do I confirm the minimum order quantity (MOQ)?",
+        "answer": "Send quantities by item, including straight channels and each fitting type. Identify custom colors, slots, logos, or packaging separately. We will confirm the MOQ for specified items and customization."
+      },
+      {
+        "question": "What should I confirm about lead time?",
+        "answer": "Include the required on-site date and destination in your inquiry. Discuss production lead time and transit time separately, and confirm when the schedule starts under the agreed order, payment, and approval terms.",
+        "cta_text": "Discuss your delivery date →",
+        "cta_link": "#fr-inquiry"
+      },
+      {
+        "question": "What are your payment terms?",
+        "answer": "Payment terms are 40% deposit upon order confirmation and the remaining 60% balance before shipment."
+      },
+      {
+        "question": "How are the products packed?",
+        "answer": "Our standard export packaging consists of heavy-duty corrugated cartons reinforced with wooden pallets and stretch wrap to prevent transit damage."
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "Fiber Duct",
+    "title": "Based in Suzhou, China.",
+    "address": "Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China",
+    "note": "For an in-person meeting, contact us to confirm availability and arrival details before travelling.",
+    "map_embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6810.281934995254!2d120.45551188911556!3d31.41024197188613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35b3993758e096b1%3A0xf829df0af1a77c4b!2sBrother%20Industry%20Community!5e0!3m2!1sen!2sus!4v1772433009023!5m2!1sen!2sus"
+  },
+  "intro": {
+    "eyebrow": "HOW CAN WE HELP?",
+    "title": "Tell Us About Your Requirements",
+    "description": "Whether you need standard fiber duct components or a customized solution, share the information you have available. Product specifications, quantities, and project details are helpful starting points.",
+    "benefits": [
+      {
+        "number": "01",
+        "title": "Product Selection",
+        "description": "Tell us whether you're interested in PPO, PC-ABS, or custom fittings."
+      },
+      {
+        "number": "02",
+        "title": "Project Specifications",
+        "description": "Include dimensions, fittings, estimated quantities, and installation requirements where available."
+      },
+      {
+        "number": "03",
+        "title": "Quotation Requirements",
+        "description": "Share your delivery destination and target timeline to help provide an accurate quotation."
+      }
+    ],
+    "help_title": "Not sure which material to choose?",
+    "help_text": "Describe your application in the project details field. You can also review our PPO and PC-ABS product pages before submitting your inquiry."
+  },
+  "form": {
+    "name_label": "Full Name *",
+    "turnstile_site_key": "0x4AAAAAAFnxGmo7Dl9rYYRw",
+    "endpoint_url": "",
+    "eyebrow": "GET STARTED",
+    "country_placeholder": "Country",
+    "country_label": "Country / Region *",
+    "success_message": "Thank you for reaching out. We will review your project and get back to you shortly.",
+    "intro": "Share the details you know. You can confirm the remaining specifications during the discussion.",
+    "project_placeholder": "Tell us about dimensions, material preferences (PPO or PC-ABS), estimated quantities, and project timelines...",
+    "project_label": "Project Details & Material Requirements *",
+    "email_placeholder": "Email",
+    "email_label": "Business Email *",
+    "company_placeholder": "Company Name",
+    "required_note": "Fields marked with * are required.",
+    "company_label": "Company Name *",
+    "notice_text": "Quote submission is not available yet. The form has not been connected to a live email endpoint.",
+    "next_steps_title": "What happens next?",
+    "next_steps_desc": "Our engineering and sales team will review your requirements, confirm sample needs, and provide factory quotation details.",
+    "title": "Request a Quote",
+    "submit_button": "Submit Quote Request",
+    "message_placeholder": "Message",
+    "name_placeholder": "Name"
+  }
+}

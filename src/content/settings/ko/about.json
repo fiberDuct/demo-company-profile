@@ -1,0 +1,135 @@
+{
+  "facilities": {
+    "eyebrow": "쑤저우 정밀 제조 캠퍼스",
+    "title": "당사의 제조 역량",
+    "description": "20,000m² 이상의 대규모 부지에서 원료 배합부터 10개 이상의 고정밀 압출 라인, 20개 이상의 자동 사출기, 자체 금형 정비 워크숍까지 일원화된 원스톱 생산 시스템을 운영합니다."
+  },
+  "engineering_support": {
+    "eyebrow": "종합 엔지니어링 지원",
+    "title": "성공적인 프로젝트를 위한 종합 엔지니어링 지원",
+    "description": "현장 배선 도면이나 필요 자재 목록을 보내주시면 최적의 덕트 규격, 피팅 종류, 드롭 위치 및 행거 브래킷 간격을 전문적으로 검토해 드립니다. 기존 시설 확장 시에는 모델명과 결합부 치수를 함께 제공해 주십시오.",
+    "image": "/images/Fiber-raceway-drawing-overview.webp",
+    "image_alt": "광케이블 레이스웨이 규격 치수 및 부속품 기술 CAD 도면",
+    "docs": [
+      {
+        "title": "상세 카탈로그 PDF",
+        "desc": "규격별 치수, 피팅 옵션 및 장착 부속품이 총망라된 공식 카탈로그를 확인하실 수 있습니다."
+      },
+      {
+        "title": "2D 및 3D CAD 도면",
+        "desc": "시공 공간 검토, 브래킷 간격 계산 및 정밀 설계를 위한 DWG 및 3D STEP 모델을 제공합니다."
+      },
+      {
+        "title": "소재 물성 시험 데이터시트",
+        "desc": "난연 등급, 연기 밀도, 인장 강도 및 규격 적합성 정보가 포함된 공인 시험 성적 데이터를 제공합니다."
+      }
+    ],
+    "closing": "당사의 전담 엔지니어링 팀은 맞춤형 설계 문의 및 기술적 검토 요청에 신속하게 답변해 드립니다."
+  },
+  "cases": {
+    "eyebrow": "글로벌 프로젝트 구축 사례",
+    "title": "전 세계 통신사 및 데이터센터가 선택한 품질",
+    "description": "저희 시스템은 글로벌 데이터센터, 통신사 국사 및 대형 건축 통신 인프라에 널리 구축되어 있습니다. 배선반과 서버 장비 사이의 광케이블을 위한 전용 보호 경로를 형성하며, 직선 경로, 수평/수직 엘보우 회전, 티 분기, 랙 드롭 및 유지보수 점검구를 사전에 포괄적으로 검토하여 최적의 부속품과 브래킷을 공급합니다."
+  },
+  "meta": {
+    "title": "FIBER DUCT 소개 | 20년 이상 전통의 광케이블 덕트 전문 제조사",
+    "description": "공사 중입니다"
+  },
+  "materials": {
+    "eyebrow": "특화 소재 기술",
+    "title": "고기능성 PPO 및 PC+ABS 광 레이스웨이 시스템",
+    "intro": "장비실, 서버 랙 및 캐비닛 간의 고밀도 광케이블을 안전하게 보호 및 포설하는 전용 레이스웨이 시스템을 생산합니다. 직선 구간뿐만 아니라 방향 전환, 분기, 규격 축소 및 케이블 인출을 위한 정밀 피팅을 완비하고 있습니다. 단순히 소재의 명칭뿐만 아니라 제품 치수, 결합 방식, 시공 용이성 및 공인 시험 성적서를 바탕으로 최적의 시스템을 선택하십시오.",
+    "image": "/images/Fiber-raceway-material-rjdslqirpmkd822m0z4bzn003ygie6engjhkfjmq2k.webp",
+    "image_alt": "광덕트 고기능성 엔지니어링 폴리머 PPO 및 PC+ABS 물성 비교",
+    "items": [
+      {
+        "title": "PPO 스냅핏 시스템",
+        "description": "별도 공구 없이 손쉽게 조립 가능한 스냅핏 결합 방식. 높은 내열 변형 온도(>105°C)와 저연 무할로겐(LSZH) 특성으로 고밀도 티어 IV 데이터센터 및 AI 컴퓨팅 홀에 이상적입니다.",
+        "link": "/ko/ppo/"
+      },
+      {
+        "title": "PC+ABS 고충격 시스템",
+        "description": "간선 포설을 위한 고강도 모듈러 덕트 및 부속품. 뛰어난 기계적 충격 강도와 UL94 V-0 난연성을 갖추어 장거리 천장 행거 포설 및 대형 통신실에 최적화되어 있습니다.",
+        "link": "/ko/pc-abs/"
+      }
+    ]
+  },
+  "manufacturing_support": {
+    "eyebrow": "프로젝트 조달 및 재발주 기술 지원",
+    "title": "프로젝트 및 반복 발주를 위한 제조 엔지니어링 지원",
+    "description": "광 레이스웨이 발주에는 직선 덕트뿐만 아니라 커버, 엘보우 벤드, 티 분기구, 드롭 아웃렛 및 브래킷 고정 액세서리가 완벽히 포함되어야 합니다. 품목별 필요 수량을 검토하고 표준 규격 부품과 현장 맞춤 부품을 정확히 분류하도록 지원합니다. 재발주의 경우 기존 모델명, 도면 또는 승인된 샘플 정보를 공유해주시면 정확한 견적 산출 전 세부 사양을 철저히 확인합니다. 생산 일정 및 최적의 운송 물류 계획이 각 발주 건마다 투명하게 확정됩니다.",
+    "image": "/images/Zhongliang-fiber-raceway-annual-sales-2048x1152.webp",
+    "image_alt": "파이버 덕트 - 광케이블 레이스웨이 연간 매출 성장률 및 판매량"
+  },
+  "history": {
+    "eyebrow": "20년 전통의 엔지니어링",
+    "title": "파이버 덕트 연혁",
+    "items": []
+  },
+  "certifications": {
+    "eyebrow": "품질 보증 및 공인 인증",
+    "title": "품질 보증 및 글로벌 산업 인증",
+    "subtitle": "신뢰를 구축하고 입찰 경쟁력을 높이는 공인 인증",
+    "description": "선택하신 제품의 소재 및 규격에 해당하는 공식 품질 문서를 요청하십시오. 프로젝트 시방서 요구조건에 맞추어 제품 식별 정보, 시험 규격, 시편 상세 및 공인 성적서 결과를 꼼꼼히 확인하실 수 있습니다. 샘플 승인 또는 본 발주 전 해당되는 공인 문서를 사전에 검토하십시오.",
+    "items": [
+      {
+        "title": "ISO 9001:2015 국제 품질 경영 인증",
+        "description": "제조 및 품질 관리 프로세스가 국제 표준 기구의 엄격한 품질 경영 체계를 준수함을 보증합니다.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "PC-ABS 광 레이스웨이 종합 성능 시험 성적서",
+        "description": "외관 및 치수 정밀도, 굴곡 변형, 내충격성, 하중 지지력 및 전기적 절연 성능 시험 결과를 포함합니다.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "폴리머 난연 안전성 및 물리적 특성 시험 성적서",
+        "description": "규격 치수, 하중 처짐, 기계적 내구성 및 인명 안전을 위한 연소성 난연 시험 성적을 완비하고 있습니다.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "20년 이상의 정밀 제조 기술력",
+    "title": "데이터센터 및 통신망을 위한 세계적 광케이블 덕트 제조사",
+    "description": "FIBER DUCT는 데이터센터, 통신 인프라 및 네트워크 설치 환경에 적합한 고품질 광케이블(Fiber Optic, FO) 및 UTP 케이블 트레이와 레이스웨이 솔루션을 전문적으로 제공하는 기업입니다.\n\n당사의 제품은 효율적인 케이블 배선과 체계적인 설치를 지원하며, 케이블을 안전하게 보호하고 깔끔하게 정리할 수 있도록 설계되었습니다. 이를 통해 깨끗하고 안전하며 체계적으로 관리되는 네트워크 인프라 환경을 구축할 수 있습니다.\n\nFIBER DUCT는 품질, 내구성 및 혁신을 최우선 가치로 삼아 실용적이고 신뢰할 수 있는 케이블 관리 솔루션을 제공합니다. 또한 현대적인 연결 환경과 지속적으로 증가하는 인프라 수요에 대응할 수 있도록 최선을 다하고 있습니다.",
+    "button_text": "제조 시설 둘러보기",
+    "button_link": "#facilities",
+    "image": "/uploads/building-under-construction-banner.png",
+    "image_alt": "공사 중입니다"
+  },
+  "team": {
+    "eyebrow": "기술 리더십 & 글로벌 전담 지원",
+    "title": "파이버 덕트 전문 기술팀",
+    "items": [
+      {
+        "role": "R&D 및 설계 엔지니어링",
+        "title": "12인의 수석 엔지니어",
+        "description": "광통신 사출 성형 및 고분자 재료 과학 분야 평균 8년 이상의 전문 경력. 스냅핏 레이스웨이 관련 3건의 실용신안 특허 보유. 맞춤형 금형 개발 및 기술 CAD 지원 전담.",
+        "icon": "chip"
+      },
+      {
+        "role": "해외 영업 및 고객 기술 지원",
+        "title": "글로벌 어카운트 매니저",
+        "description": "전 세계 30개국 이상의 고객을 전담하는 다국어 지원 팀. 데이터센터 및 통신 인프라 조달 분야의 풍부한 실무 경험. 신속한 공식 견적 발행 및 안정적인 글로벌 해상 물류 조율.",
+        "icon": "support"
+      },
+      {
+        "role": "경영진 및 기술 고문",
+        "title": "20년 이상의 산업 베테랑",
+        "description": "대형 통신 인프라 기술 총괄 출신의 20년 이상 제조 전문가로 구성. 지속 가능한 기술 성장 주도 및 ISO, RoHS, UL94 등 글로벌 엄격 인증 체계 확립.",
+        "icon": "leadership"
+      }
+    ]
+  },
+  "stats": []
+}

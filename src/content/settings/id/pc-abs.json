@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "title": "Sistem Fiber Raceway PVC & PC-ABS | Produsen Langsung Berbaut",
+    "description": "Sistem fiber raceway PVC & PC-ABS berkinerja tinggi dan hemat biaya. Pemasangan baut mekanis kokoh, opsi ukuran 50-600mm, memenuhi standar tahan api untuk data center & telekomunikasi."
+  },
+  "hero": {
+    "eyebrow": "SISTEM RACEWAY FIBER PVC & PC-ABS",
+    "title": "Sistem Fiber Raceway PVC & PC-ABS",
+    "description": "Manajemen kabel berbaut (screw-fixed) yang hemat biaya dan andal untuk proyek telekomunikasi, ruang server, dan pusat data modern.",
+    "image": "/images/Banner-16.webp",
+    "image_alt": "PVC and PC-ABS fiber raceway system banner",
+    "highlights": [
+      "Peringkat Api GB/T2408-2008 FV-0",
+      "Pilihan Ukuran Luas (50–600mm)",
+      "Struktur Pengencang Baut Kokoh",
+      "Pasokan Langsung Pabrik & Kustomisasi"
+    ],
+    "catalog_pdf": "/documents/PVC-PCABS-Fiber-Raceway-Catalog.pdf",
+    "button_quote_text": "Minta Penawaran",
+    "button_catalog_text": "Unduh Katalog"
+  },
+  "overview": {
+    "eyebrow": "Produsen langsung dengan pengalaman produksi lebih dari 20 tahun",
+    "title": "Gambaran Umum Produk",
+    "badge_text": "Pilihan Ukuran Lengkap ｜ Pemasangan Baut Presisi ｜ Tahan Api Standar",
+    "images": [
+      {
+        "src": "/images/pc-abs-fiber-raceway-scaled.webp",
+        "alt": "PC-ABS fiber raceway straight channel section"
+      },
+      {
+        "src": "/images/pvc-fiber-raceway-scaled.webp",
+        "alt": "PVC fiber raceway finished channel section"
+      },
+      {
+        "src": "/images/fiber-raceway-tee-scaled.webp",
+        "alt": "PVC and PC-ABS fiber raceway horizontal tee fitting"
+      },
+      {
+        "src": "/images/fiber-raceway-reducer-scaled.webp",
+        "alt": "Fiber raceway transition reducer fitting"
+      }
+    ],
+    "paragraphs": [
+      "Sistem raceway fiber PVC dan PC-ABS dirancang untuk perutean kabel fiber optik yang terorganisir dan aman dalam lingkungan telekomunikasi dan pusat data.",
+      "Menggunakan struktur pemasangan dengan baut dan mur pengencang, sistem ini memberikan dukungan mekanis yang sangat stabil dan keandalan struktural jangka panjang untuk infrastruktur permanen.",
+      "Tersedia dalam berbagai opsi lebar mulai dari 50mm hingga 600mm, solusi ini mendukung berbagai kapasitas kabel, mulai dari jalur distribusi kecil hingga sistem trunk tulang punggung berdensitas tinggi.",
+      "Diproduksi di bawah standar kendali mutu ketat, sistem raceway kami memenuhi persyaratan ketahanan api GB/T2408-2008 FV-0 dan menjadi pilihan favorit untuk proyek telekomunikasi yang efisien dan andal."
+    ]
+  },
+  "material_table": {
+    "eyebrow": "Pilihan Material Raceway Fiber",
+    "title": "Perbandingan Material PVC, PVC+ABS & PC+ABS",
+    "description": "Catatan: PVC bukan LSZH. PVC+ABS dapat mencapai emisi asap rendah tetapi tidak bebas halogen. Sementara PC+ABS dan PPO memenuhi standar penuh LSZH.",
+    "headers": [
+      "Properti",
+      "PVC",
+      "PVC+ABS",
+      "PC+ABS"
+    ],
+    "rows": [
+      [
+        "Material Type",
+        "Polyvinyl Chloride",
+        "PVC + ABS Blend",
+        "Polycarbonate + ABS Blend"
+      ],
+      [
+        "Flame Rating",
+        "UL94 V-0 / V-1 (Optional)",
+        "UL94 V-0 (Optional)",
+        "UL94 V-0 (Optional)"
+      ],
+      [
+        "Operating Temperature",
+        "-10°C ~ +60°C",
+        "-15°C ~ +75°C",
+        "-20°C ~ +90°C"
+      ],
+      [
+        "Impact Resistance",
+        "Medium",
+        "Medium-High",
+        "High"
+      ],
+      [
+        "Mechanical Strength",
+        "Standard",
+        "Standard-Plus",
+        "High"
+      ],
+      [
+        "Low Smoke",
+        "Optional",
+        "Possible",
+        "Yes"
+      ],
+      [
+        "Halogen Free",
+        "No",
+        "No",
+        "Yes"
+      ],
+      [
+        "Application",
+        "Standard Indoor Cabling",
+        "Commercial / Indoor Cabling",
+        "Data Center / Telecom"
+      ]
+    ],
+    "note_html": "<strong>Catatan:</strong> PVC <strong>bukan</strong> LSZH. PVC+ABS <strong>dapat</strong> mencapai asap rendah, namun <strong>tidak</strong> bebas halogen. Sementara PC+ABS dan PPO memenuhi standar LSZH. <span class=\"material-note-price\">Harga: <span class=\"tag-pvc\">PVC</span> &lt; <span class=\"tag-pvc-abs\">PVC+ABS</span> &lt; <span class=\"tag-pc-abs\">PC+ABS</span></span>"
+  },
+  "capacity_table": {
+    "eyebrow": "Referensi Kapasitas Kabel",
+    "title": "Referensi Kapasitas Kabel (Cable Capacity Reference)",
+    "description": "Kapasitas kabel maksimum dapat bervariasi tergantung pada struktur jaket kabel dan kondisi instalasi lapangan.",
+    "headers": [
+      "Ukuran Tray",
+      "1.6mm",
+      "2.0mm",
+      "3.0mm",
+      "5.2mm",
+      "6.1mm"
+    ],
+    "tables": [
+      {
+        "rate": "Tingkat Pengisian 50% (50% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "650",
+            "450",
+            "200",
+            "60",
+            "40"
+          ],
+          [
+            "120×100",
+            "2300",
+            "1450",
+            "650",
+            "200",
+            "135"
+          ],
+          [
+            "150×100",
+            "2900",
+            "1850",
+            "800",
+            "250",
+            "175"
+          ],
+          [
+            "240×100",
+            "4750",
+            "2900",
+            "1300",
+            "425",
+            "300"
+          ],
+          [
+            "300×100",
+            "5850",
+            "3750",
+            "1650",
+            "550",
+            "380"
+          ],
+          [
+            "360×100",
+            "7000",
+            "4350",
+            "1950",
+            "650",
+            "460"
+          ],
+          [
+            "600×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ]
+        ]
+      },
+      {
+        "rate": "Tingkat Pengisian 75% (75% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "975",
+            "675",
+            "300",
+            "90",
+            "60"
+          ],
+          [
+            "120×100",
+            "3450",
+            "2175",
+            "975",
+            "300",
+            "200"
+          ],
+          [
+            "150×100",
+            "4350",
+            "2775",
+            "1200",
+            "375",
+            "260"
+          ],
+          [
+            "240×100",
+            "6975",
+            "4350",
+            "1950",
+            "630",
+            "450"
+          ],
+          [
+            "300×100",
+            "8775",
+            "5625",
+            "2475",
+            "825",
+            "570"
+          ],
+          [
+            "360×100",
+            "10500",
+            "6525",
+            "2925",
+            "975",
+            "690"
+          ],
+          [
+            "600×100",
+            "17550",
+            "11250",
+            "4950",
+            "1650",
+            "1140"
+          ]
+        ]
+      },
+      {
+        "rate": "Tingkat Pengisian 100% (100% Fill Rate)",
+        "rows": [
+          [
+            "50×50",
+            "1300",
+            "900",
+            "400",
+            "120",
+            "80"
+          ],
+          [
+            "120×100",
+            "4600",
+            "2900",
+            "1300",
+            "400",
+            "270"
+          ],
+          [
+            "150×100",
+            "5800",
+            "3700",
+            "1600",
+            "500",
+            "350"
+          ],
+          [
+            "240×100",
+            "9300",
+            "5800",
+            "2600",
+            "850",
+            "600"
+          ],
+          [
+            "300×100",
+            "11700",
+            "7500",
+            "3300",
+            "1100",
+            "760"
+          ],
+          [
+            "360×100",
+            "14000",
+            "8700",
+            "3900",
+            "1300",
+            "920"
+          ],
+          [
+            "600×100",
+            "23400",
+            "15000",
+            "6600",
+            "2200",
+            "1520"
+          ]
+        ]
+      }
+    ]
+  },
+  "load_table": {
+    "eyebrow": "Performa Kekuatan Beban",
+    "title": "Performa Kekuatan Beban (Load-Bearing Performance)",
+    "description": "Diuji di bawah kondisi instalasi standar industri. Setelah beban dilepaskan, tray kembali ke bentuk semula tanpa deformasi permanen. Persyaratan defleksi: ≤ L/200 dan ≤ 7mm.",
+    "headers": [
+      "Item Pengujian",
+      "60×60",
+      "120×100",
+      "150×100",
+      "240×100",
+      "300×100",
+      "360×100",
+      "600×100"
+    ],
+    "groups": [
+      {
+        "span": "Bentang Rentang 1000mm (Span 1000mm)",
+        "tag": "span-1000",
+        "rows": [
+          [
+            "Kapasitas Beban (kg)",
+            "25 kg",
+            "45 kg",
+            "55 kg",
+            "90 kg",
+            "110 kg",
+            "130 kg",
+            "200 kg"
+          ],
+          [
+            "Defleksi Lentur (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "Bentang Rentang 1500mm (Span 1500mm)",
+        "tag": "span-1500",
+        "rows": [
+          [
+            "Kapasitas Beban (kg)",
+            "15 kg",
+            "30 kg",
+            "38 kg",
+            "60 kg",
+            "75 kg",
+            "90 kg",
+            "140 kg"
+          ],
+          [
+            "Defleksi Lentur (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      },
+      {
+        "span": "Bentang Rentang 2000mm (Span 2000mm)",
+        "tag": "span-2000",
+        "rows": [
+          [
+            "Kapasitas Beban (kg)",
+            "8 kg",
+            "18 kg",
+            "25 kg",
+            "40 kg",
+            "50 kg",
+            "60 kg",
+            "95 kg"
+          ],
+          [
+            "Defleksi Lentur (mm)",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm",
+            "≤ 7mm"
+          ]
+        ]
+      }
+    ]
+  },
+  "accessories": {
+    "eyebrow": "AKSESORIS SISTEM LENGKAP",
+    "title": "Aksesoris Sistem Raceway Berbaut",
+    "description": "Komponen fitting modular lengkap untuk mendukung setiap skenario perutean kabel optik telekomunikasi dan pusat data.",
+    "items": [
+      {
+        "title": "Fiber Raceway with Cover",
+        "spec": "120/240/300/360/600mm",
+        "image": "/images/Fiber-Raceway-with-Cover.webp",
+        "category": "Main Channel",
+        "video": "/videos/Fiber_Raceway_System_Installation.mp4"
+      },
+      {
+        "title": "Horizontal Elbow 90 Deg",
+        "spec": "Smooth R30 Direction Change",
+        "image": "/images/Horizontal-Elbow-90-deg.webp",
+        "category": "Turn Fitting",
+        "video": "/videos/PPO_90_Snap_Assembly_Trial.mp4"
+      },
+      {
+        "title": "Horizontal Tee",
+        "spec": "3-Way Distribution Junction",
+        "image": "/images/Horizontal-Tee.webp",
+        "category": "Branch Fitting",
+        "video": "/videos/PPO_220_Tee_Assembly.mp4"
+      },
+      {
+        "title": "Horizontal Cross",
+        "spec": "4-Way Optical Interconnect",
+        "image": "/images/Horizontal-Cross.webp",
+        "category": "Cross Fitting",
+        "video": "/videos/PPO_220_Cross_Assembly.mp4"
+      },
+      {
+        "title": "Reducer",
+        "spec": "Channel Transition Adapter",
+        "image": "/images/Reducer.webp",
+        "category": "Adapter",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Upward)",
+        "spec": "Vertical Elevation Rise",
+        "image": "/images/Vertical-Elbow-Upward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Up_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Vertical Elbow (Downward)",
+        "spec": "Vertical Drop Route",
+        "image": "/images/Vertical-Elbow-Downward.webp",
+        "category": "Elevation",
+        "video": "/videos/PPO_220_Down_Bend_Assembly.mp4"
+      },
+      {
+        "title": "Adjustable Fiber Drop Outlet",
+        "spec": "Direct Server Rack Exit",
+        "image": "/images/Adjustable-Fiber-Drop-Outlet.webp",
+        "category": "Drop Fitting",
+        "video": "/videos/PPO_Removable_Outlet_Assembly_v3.mp4"
+      },
+      {
+        "title": "End Cap",
+        "spec": "Channel Closure & Dust Protection",
+        "image": "/images/End-Cap.webp",
+        "category": "Termination"
+      },
+      {
+        "title": "End Cap Outlet",
+        "spec": "End Terminal Exit Drop",
+        "image": "/images/Drop-out-Outlet.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Flared Outlet",
+        "spec": "Gentle Radius Cable Discharge",
+        "image": "/images/Flared-Outlet.webp",
+        "category": "Cable Exit"
+      },
+      {
+        "title": "Flexible Conduit",
+        "spec": "50mm Corrugated Protective Tubing",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Conduit Tube"
+      },
+      {
+        "title": "Support System",
+        "spec": "Suspension & Bracket Bracing",
+        "image": "/images/Support-System.webp",
+        "category": "Mounting Bracket"
+      },
+      {
+        "title": "Bolts & Nuts",
+        "spec": "Corrosion-Resistant Fasteners",
+        "image": "/images/Bolts-Nuts.webp",
+        "category": "Hardware"
+      },
+      {
+        "title": "Cover Fixing Clip",
+        "spec": "Secure Snap Clamp Closure",
+        "image": "/images/Cover-Fixing-Clip.webp",
+        "category": "Fastener"
+      },
+      {
+        "title": "Cable Clip",
+        "spec": "Fiber Patch Organizing Clip",
+        "image": "/images/Cable-Clip.webp",
+        "category": "Cable Retainer"
+      }
+    ]
+  },
+  "installation_system": {
+    "eyebrow": "STRUKTUR PENGIKAT MEKANIS",
+    "title": "Sistem Pemasangan Berbaut",
+    "description": "Sistem sambungan baut dan mur terstandarisasi memberikan stabilitas struktural maksimum untuk instalasi permanen.",
+    "video": "/videos/Fiber_Raceway_System_Installation.mp4",
+    "cards": [
+      {
+        "title": "Struktur Pengencang Mekanis",
+        "description": "Semua seksi dan aksesori raceway PVC & PC+ABS dirakit menggunakan baut dan mur untuk memastikan performa struktural yang sangat stabil."
+      },
+      {
+        "title": "Stabilitas Beban Tinggi",
+        "description": "Koneksi berbaut meningkatkan kapasitas penahan beban dan mempertahankan stabilitas dalam bentang instalasi yang panjang."
+      },
+      {
+        "title": "Perakitan Modular Presisi",
+        "description": "Seksi tray dan aksesori terstandarisasi diproduksi secara presisi untuk integrasi sistem yang andal tanpa deviasi."
+      },
+      {
+        "title": "Pengikatan Penutup Aman",
+        "description": "Penutup terpasang kokoh dengan klip khusus untuk mencegah pergeseran dan melindungi kabel dalam jangka panjang."
+      }
+    ]
+  },
+  "structural_strength": {
+    "eyebrow": "KEANDALAN STRUKTURAL TINGGI",
+    "title": "Verifikasi Kekuatan Struktural",
+    "description": "Pengujian mekanis ketat menjamin ketahanan benturan luar biasa dan perlindungan penuh untuk kabel serat optik.",
+    "youtube_embed": "https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2",
+    "cards": [
+      {
+        "title": "Keandalan Struktural",
+        "description": "Sistem raceway PVC & PC+ABS dirancang untuk mempertahankan integritas struktural di bawah tekanan mekanis yang tinggi."
+      },
+      {
+        "title": "Ketahanan Kompresi",
+        "description": "Raceway mempertahankan bentuk dan stabilitas di bawah tekanan eksternal berat tanpa retak atau deformasi."
+      },
+      {
+        "title": "Kekuatan Benturan Tinggi",
+        "description": "Material polimer berkinerja tinggi memberikan ketahanan benturan kuat selama pengangkutan dan instalasi di lapangan."
+      },
+      {
+        "title": "Daya Tahan Jangka Panjang",
+        "description": "Sifat material yang stabil memastikan keandalan performa di seluruh siklus operasi jangka panjang fasilitas telekomunikasi."
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "MANUFAKTUR KUSTOM",
+    "title": "Kustomisasi OEM untuk Solusi Fiber Raceway",
+    "description": "Di ZhongLiang, kami menyediakan layanan kustomisasi OEM komprehensif untuk sistem fiber raceway kami. Meskipun cetakan kami terstandarisasi untuk efisiensi produksi, kami memberikan fleksibilitas untuk menyesuaikan branding dengan mencetak logo atau tanda identitas proyek langsung pada produk. Tim kami memastikan setiap kustomisasi memenuhi standar mutu tertinggi, menjaga proyek Anda tetap sesuai identitas merek dan tepat waktu.",
+    "items": [
+      {
+        "title": "Warna Kustom (Custom Colors)",
+        "description": "Pilih dari beragam pilihan warna untuk menyelaraskan dengan identitas merek atau spesifikasi teknis proyek Anda.",
+        "image": "/images/Custom-Colors-1024x768.webp"
+      },
+      {
+        "title": "Perforasi Kustom (Custom Perforations)",
+        "description": "Kami juga dapat menyesuaikan pola lubang perforasi untuk mengoptimalkan sirkulasi udara atau manajemen kabel sesuai kebutuhan.",
+        "image": "/images/Custom-Perforations-1024x768.webp"
+      },
+      {
+        "title": "Pencetakan Kustom (Custom printing)",
+        "description": "Dapat mencetak logo perusahaan atau identifikasi nomor proyek langsung pada permukaan sistem fiber raceway.",
+        "image": "/images/Custom-Logos-1024x768.webp"
+      }
+    ]
+  },
+  "certificates_section": {
+    "eyebrow": "SERTIFIKASI & KEPATUHAN",
+    "title": "Sertifikat dan Laporan Pengujian",
+    "description": "Diverifikasi oleh laboratorium akreditasi internasional untuk uji ketahanan api, kepatuhan lingkungan, dan kekuatan beban mekanis.",
+    "features": [
+      {
+        "title": "Manufaktur Tersertifikasi ISO 9001",
+        "text": "Proses produksi dan kendali mutu dikelola di bawah standar sistem manajemen mutu ISO 9001."
+      },
+      {
+        "title": "Verifikasi Low Smoke & Bebas Halogen",
+        "text": "Uji performa material untuk memastikan karakteristik emisi asap rendah dan keselamatan kerja."
+      },
+      {
+        "title": "Uji Kinerja Penahan Beban",
+        "text": "Kekuatan struktural divalidasi di bawah kondisi beban terukur untuk menjamin stabilitas mekanis."
+      },
+      {
+        "title": "Uji Ketahanan Benturan",
+        "text": "Performa benturan diuji untuk mengonfirmasi ketahanan selama transportasi dan instalasi."
+      },
+      {
+        "title": "Uji Pembakaran & Penghambat Api",
+        "text": "Evaluasi ketahanan api untuk memenuhi standar penghambat api FV-0 dan keselamatan kebakaran."
+      },
+      {
+        "title": "Verifikasi Performa Elektrikal",
+        "text": "Insulasi dan keselamatan elektrikal diuji sesuai dengan standar teknis relevan industri."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Apa perbedaan utama antara raceway PVC dan PC+ABS?",
+      "answer": "PVC menawarkan solusi perutean yang paling hemat biaya untuk instalasi komersial standar. PC+ABS memberikan ketahanan benturan lebih tinggi, rentang suhu operasi yang lebih luas (-20°C ~ +90°C), dan bebas halogen untuk pusat data standar tinggi."
+    },
+    {
+      "question": "Metode apa yang digunakan untuk menyambung raceway ini?",
+      "answer": "Sistem raceway PVC & PC-ABS menggunakan sambungan berbaut mekanis yang kokoh dengan baut dan mur, menjamin integritas struktural yang sangat stabil untuk pemasangan jangka panjang."
+    },
+    {
+      "question": "Apakah raceway PVC dan PC-ABS tahan api?",
+      "answer": "Ya, sistem ini memenuhi standar ketahanan api GB/T2408-2008 FV-0 dan opsi UL94 V-0 untuk mencegah penyebaran api di fasilitas penting."
+    },
+    {
+      "question": "Berapa kapasitas beban maksimum yang dapat didukung?",
+      "answer": "Sistem kami teruji mampu menahan beban kabel hingga 200 kg pada bentang 1 meter dengan defleksi sangat kecil (≤ 7mm), dan kembali ke bentuk semula setelah beban dilepas."
+    },
+    {
+      "question": "Ukuran apa saja yang tersedia?",
+      "answer": "Tersedia pilihan ukuran lebar lengkap mulai dari 50mm, 120mm, 150mm, 240mm, 300mm, 360mm, hingga 600mm untuk kebutuhan backbone berkapasitas besar."
+    },
+    {
+      "question": "Apakah ZhongLiang menyediakan layanan OEM untuk raceway ini?",
+      "answer": "Ya, kami menyediakan kustomisasi warna RAL, pola perforasi CNC khusus, dan pencetakan logo brand perusahaan Anda langsung pada produk."
+    }
+  ],
+  "main_duct_table": {
+    "title": "Spesifikasi Saluran Utama (Main Duct)",
+    "description": "Anda dapat mengombinasikan berbagai ukuran dalam satu proyek sesuai dengan kebutuhan kapasitas perutean kabel. Panjang standar adalah 1000mm atau 2000mm tergantung pada serinya. Konfigurasi kustom tersedia berdasarkan permintaan.",
+    "headers": [
+      "Seri",
+      "Produk",
+      "Ukuran Internal (L×T×P mm)",
+      "Ukuran Eksternal (mm)"
+    ],
+    "rows": [
+      [
+        "50",
+        "50 Saluran (Duct)",
+        "50 × 50 × 2000",
+        "58 × 58 × 2000"
+      ],
+      [
+        "50",
+        "50 Penutup (Cover)",
+        "50 × 7.5 × 2000",
+        "55 × 7.5 × 2000"
+      ],
+      [
+        "120",
+        "120 Saluran (Duct)",
+        "120 × 100 × 2000",
+        "158 × 118 × 2000"
+      ],
+      [
+        "120",
+        "120 Penutup (Cover)",
+        "120 × 12 × 2000",
+        "155 × 12 × 2000"
+      ],
+      [
+        "240",
+        "240 Saluran (Duct)",
+        "240 × 100 × 2000",
+        "278 × 118 × 2000"
+      ],
+      [
+        "240",
+        "240 Penutup (Cover)",
+        "240 × 12 × 2000",
+        "274 × 12 × 2000"
+      ],
+      [
+        "300",
+        "300 Saluran (Duct)",
+        "300 × 100 × 2000",
+        "329 × 113 × 2000"
+      ],
+      [
+        "360",
+        "360 Saluran (Duct)",
+        "360 × 100 × 2000",
+        "396 × 118 × 2000"
+      ],
+      [
+        "360",
+        "360 Penutup (Cover)",
+        "360 × 12 × 2000",
+        "389 × 12 × 2000"
+      ],
+      [
+        "600",
+        "600 Saluran (Duct)",
+        "600 × 100 × 2000",
+        "629 × 118 × 2000"
+      ],
+      [
+        "600",
+        "600 Penutup (Cover)",
+        "600 × 12 × 2000",
+        "620 × 12 × 2000"
+      ]
+    ]
+  }
+}

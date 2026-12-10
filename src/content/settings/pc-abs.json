@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "PC+ABS Modular Fiber Optic Raceway System | FIBER DUCT",
+    "description": "High-impact, flame-retardant PC+ABS optical raceway channels and fittings engineered for enterprise telecom rooms, central offices, and data center routing."
+  },
+  "hero": {
+    "eyebrow": "HIGH-IMPACT MODULAR RACEWAY",
+    "title": "PC+ABS Modular Fiber Optic Raceway System",
+    "description": "Combining the high-impact fracture toughness of Polycarbonate with the precision dimensional stability of ABS. Engineered for heavy cable loading, UL94 V-0 fire safety, and long bracket spans.",
+    "button_text": "Explore PC+ABS Specs",
+    "button_link": "#specifications",
+    "image": "/images/PC-ABS-Fiber-Runner-Straight.webp",
+    "image_alt": "PC+ABS modular fiber raceway channel with cover"
+  },
+  "overview": {
+    "eyebrow": "ENGINEERING PERFORMANCE",
+    "title": "Toughness, Rigidity & Clean Field Adaptability",
+    "description": "PC+ABS blends provide the optimal balance of mechanical impact strength and cost-efficiency for large-scale enterprise telecom centers, ODF rooms, and commercial colocation facilities.",
+    "features": [
+      {
+        "title": "High Impact & Fracture Resistance",
+        "description": "Superior tensile and impact strength prevents cracking and chipping during field sawing, handling, and heavy cable pulling.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report-768x1024.webp",
+        "image_alt": "PC+ABS impact and mechanical strength test"
+      },
+      {
+        "title": "Certified UL94 V-0 Flammability",
+        "description": "Self-extinguishes within 10 seconds without producing dripping flaming droplets, providing robust passive fire safety.",
+        "image": "/images/fiber-raceway-testing-report-768x1024.webp",
+        "image_alt": "UL94 V-0 laboratory certification"
+      },
+      {
+        "title": "Zero Splintering Field Modification",
+        "description": "Ducts can be cleanly cut with standard field saws without splintering, burring, or creating abrasive edge hazards for optical jackets.",
+        "image": "/images/PC-ABS-Fiber-Runner-Straight.webp",
+        "image_alt": "Clean extruded PC+ABS raceway profile"
+      },
+      {
+        "title": "Controlled 30mm Minimum Bend Radius",
+        "description": "Every elbow, tee, cross, and trumpet fitting ensures strict optical bend radius protection under full cable loading.",
+        "image": "/images/Flared-Outlet.webp",
+        "image_alt": "Flared trumpet cable exit"
+      }
+    ]
+  },
+  "capacity_table": {
+    "eyebrow": "LOAD & CAPACITY",
+    "title": "Main Duct Specifications & Cable Loading Capacity",
+    "description": "Cable counts engineered for maximum cable fill ratio with structural load-bearing verification.",
+    "headers": [
+      "Channel Size (W × H)",
+      "Usable Area",
+      "2.0mm Patch Cords (50% Fill)",
+      "Max Span Load (1.5m Spacing)"
+    ],
+    "rows": [
+      [
+        "120 × 100 mm",
+        "12,000 mm²",
+        "~800 cables",
+        "55 kg/m"
+      ],
+      [
+        "240 × 100 mm",
+        "24,000 mm²",
+        "~1,600 cables",
+        "80 kg/m"
+      ],
+      [
+        "300 × 100 mm",
+        "30,000 mm²",
+        "~2,400 cables",
+        "100 kg/m"
+      ],
+      [
+        "360 × 100 mm",
+        "36,000 mm²",
+        "~3,000 cables",
+        "120 kg/m"
+      ]
+    ]
+  },
+  "accessories": {
+    "eyebrow": "COMPLETE COMPONENT ECOSYSTEM",
+    "title": "PC+ABS System Accessories & Fittings",
+    "description": "Comprehensive range of injection-molded fittings with screw-lock or snap fittings for rigid overhead and underfloor routing.",
+    "items": [
+      {
+        "title": "PC+ABS Straight Channel & Cover",
+        "spec": "120/240/300/360mm",
+        "image": "/images/PC-ABS-Fiber-Runner-Straight.webp",
+        "category": "Main Channel"
+      },
+      {
+        "title": "90° Horizontal Bend",
+        "spec": "R30 Smooth Radius",
+        "image": "/images/PC-ABS-Fiber-Runner-Horizontal-Bend.webp",
+        "category": "Turn Fitting"
+      },
+      {
+        "title": "Horizontal Tee Junction with Cover",
+        "spec": "Branch Distribution",
+        "image": "/images/PC-ABS-Fiber-Runner-Tee-with-Cover.webp",
+        "category": "Branch Fitting"
+      },
+      {
+        "title": "4-Way Cross Fitting",
+        "spec": "4-Way Junction",
+        "image": "/images/Horizontal-Cross.webp",
+        "category": "Cross Fitting"
+      },
+      {
+        "title": "Elbow Cover Fitting",
+        "spec": "Snap-on Protective Cover",
+        "image": "/images/PC-ABS-Fiber-Runner-Bend-Cover.webp",
+        "category": "Cover Fitting"
+      },
+      {
+        "title": "Rigid Channel Connector Joiner",
+        "spec": "Heavy-Duty Coupling",
+        "image": "/images/PC-ABS-Fiber-Runner-Connector.webp",
+        "category": "Connector"
+      },
+      {
+        "title": "Cable Exit Drop Outlet",
+        "spec": "Direct Rack Drop",
+        "image": "/images/PC-ABS-Fiber-Runner-Outlet.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Channel End Cap",
+        "spec": "Terminal Seal",
+        "image": "/images/PC-ABS-Fiber-Runner-End-Cap.webp",
+        "category": "Termination"
+      },
+      {
+        "title": "Flared Trumpet Outlet",
+        "spec": "Gentle Cable Egress",
+        "image": "/images/Flared-Outlet.webp",
+        "category": "Drop Fitting"
+      },
+      {
+        "title": "Flexible Corrugated Bellows Conduit",
+        "spec": "Multi-Directional Tube",
+        "image": "/images/Flexible-Conduit.webp",
+        "category": "Flexible Guide"
+      },
+      {
+        "title": "Straight Channel Coupler",
+        "spec": "Duct-to-Duct Lock",
+        "image": "/images/Straight-Connector.webp",
+        "category": "Coupler"
+      },
+      {
+        "title": "Straight Channel Reducer",
+        "spec": "Step-Down Transition",
+        "image": "/images/Reducer.webp",
+        "category": "Adapter"
+      }
+    ]
+  },
+  "customization": {
+    "eyebrow": "OEM & ODM MANUFACTURING",
+    "title": "Custom Production for PC+ABS Projects",
+    "description": "Direct factory customization options for large telecom infrastructure rollouts and corporate identity matching.",
+    "items": [
+      {
+        "title": "Color Customization",
+        "description": "Standard optical yellow (Pantone 123C), charcoal grey, safety orange, or custom project color matching.",
+        "image": "/images/placeholder.svg"
+      },
+      {
+        "title": "Precision Pre-Slotted Routing",
+        "description": "Factory CNC or tool-stamped sidewall breakouts at specified spacing for rapid server rack patch cord drop-offs.",
+        "image": "/images/placeholder.svg"
+      },
+      {
+        "title": "Private Label Branding",
+        "description": "Embossed client logos, laser-etched meter markings, and custom project barcoding on channel sections.",
+        "image": "/images/placeholder.svg"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What are the primary advantages of PC+ABS optical raceway?",
+      "answer": "PC+ABS combines the mechanical impact resistance of Polycarbonate with the extrusion stability and cost-effectiveness of ABS. It provides excellent resistance to physical abuse, sagging, and micro-cracking while maintaining certified UL94 V-0 flame retardance."
+    },
+    {
+      "question": "How does PC+ABS compare with PPO?",
+      "answer": "Both materials meet UL94 V-0 self-extinguishing safety standards. PPO is 100% halogen-free with higher heat deflection (>105°C), making it ideal for hyperscale AI data halls. PC+ABS offers outstanding impact resistance and cost-efficiency for telecom central offices and enterprise server rooms."
+    },
+    {
+      "question": "Can PC+ABS channels be cut easily in the field?",
+      "answer": "Yes. PC+ABS cuts smoothly and cleanly using hand or power saws without splintering, cracking, or producing jagged edges that could harm fiber optic jackets."
+    },
+    {
+      "question": "What certifications are provided with shipments?",
+      "answer": "All PC+ABS orders include ISO 9001:2015 factory quality verification, third-party laboratory flammability test reports (UL94 V-0), and structural deflection test certificates."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "topbar": {
+    "phone": "+62 821 3010 2358 (Robin)",
+    "email": "sales@fiber-duct.com",
+    "address": "Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503.",
+    "map_link": "https://www.google.com/maps/search/Graha+Surveyor+Indonesia,+Jl.+Gatot+Subroto+No.+Kav.+56,+Lantai+15+Suite+1503,+Desa%2FKelurahan+Kuningan+Timur,+Kec.+Setiabudi,+Kota+Adm.+Jakarta+Selatan,+Provinsi+DKI+Jakarta,+Kode+Pos:+12950/@-6.2392888,106.829815,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTEwOC4wIKXMDSoASAFQAw%3D%3D",
+    "search_label": "Search"
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/fiber-duct",
+    "linkedin_enabled": false,
+    "youtube": "https://www.youtube.com/@fiberduct",
+    "youtube_enabled": false,
+    "instagram": "https://www.instagram.com/fiberduct",
+    "instagram_enabled": false
+  },
+  "header": {
+    "logo_image": "/images/logo-fiber-duct.webp",
+    "logo_text": "FIBER DUCT",
+    "contact_text": "QUOTE →",
+    "contact_text_mobile": "QUOTE →",
+    "contact_link": "/contact/",
+    "navigation": [
+      {
+        "label": "HOME",
+        "url": "/"
+      },
+      {
+        "label": "ABOUT",
+        "url": "/about/"
+      },
+      {
+        "label": "PPO",
+        "url": "/ppo/"
+      },
+      {
+        "label": "PC-ABS",
+        "url": "/pc-abs/"
+      },
+      {
+        "label": "BLOG",
+        "url": "/blog/"
+      }
+    ]
+  },
+  "footer": {
+    "quick_links_title": "Solutions",
+    "opening_hours_title": "Opening Hours",
+    "opening_hours_text": "Monday – Friday:\n08:00 AM – 11:00 AM\n13:00 PM – 17:00 PM\nSaturday – Sunday:\n08:00 PM – 11:00 PM",
+    "visit_title": "Headquarters & Plant",
+    "copyright_text": "FIBER DUCT Systems Ltd. All rights reserved.",
+    "address": "Headquarters & plant\n\nHeadquarts : Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503, Desa/Kelurahan Kuningan Timur, Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta, Kode Pos: 12950\n\nPlant : Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China\n",
+    "terms_url": "/terms/",
+    "privacy_url": "/privacy/",
+    "contact_title": "Direct Contact",
+    "terms_label": "Terms & Conditions",
+    "description": "Leading manufacturer of engineered optical raceway channel solutions and halogen-free fiber routing systems designed for hyperscale data centers, telecom central offices, and mission-critical network facilities.",
+    "privacy_label": "Privacy Policy"
+  }
+}

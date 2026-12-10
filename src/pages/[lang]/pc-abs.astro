@@ -1,0 +1,13 @@
+---
+import PcAbsPage from "../../components/pages/PcAbsPage.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "id" } },
+    { params: { lang: "ko" } },
+  ];
+}
+
+const { lang } = Astro.params;
+---
+<PcAbsPage lang={lang} />

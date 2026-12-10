@@ -1,0 +1,135 @@
+{
+  "facilities": {
+    "eyebrow": "TOUR OUR SUZHOU MANUFACTURING CAMPUS",
+    "title": "Our Manufacturing Capabilities",
+    "description": "Fully integrated manufacturing operations across 20,000+ m² with 10+ precision extrusion lines, 20+ injection molding machines, and in-house mold maintenance tooling."
+  },
+  "engineering_support": {
+    "eyebrow": "COMPREHENSIVE ENGINEERING SUPPORT",
+    "title": "Comprehensive Engineering Support for Your Projects",
+    "description": "Send your route drawing or parts list to discuss channel sizes, fitting types, outlet positions, and mounting needs. For an extension to an existing system, include its model and connection dimensions.",
+    "image": "/images/Fiber-raceway-drawing-overview.webp",
+    "image_alt": "Fiber raceway engineering drawings with dimensions and technical specifications",
+    "docs": [
+      {
+        "title": "Catalog PDFs",
+        "desc": "Access our complete product catalogs for detailed dimensional specifications and fittings options."
+      },
+      {
+        "title": "2D/3D CAD Drawings",
+        "desc": "Download DWG/STEP models for exact interface planning, bracket spacing, and BIM models."
+      },
+      {
+        "title": "Material Datasheets",
+        "desc": "Get in-depth technical data for each polymer formulation, including flame retardance and compliance standards."
+      }
+    ],
+    "closing": "Our engineering team is always available to help with quick responses to custom requests and technical questions."
+  },
+  "cases": {
+    "eyebrow": "GLOBAL PROJECT DEPLOYMENTS",
+    "title": "Trusted by Global Telecom Operators & Data Centers",
+    "description": "Our systems are used in data centers, telecom equipment rooms, and building communications infrastructure. They provide dedicated routes for fiber cables between distribution points and equipment. Planning should cover the whole route: straight runs, changes of direction, branches, rack drops, and maintenance access. Select fittings and supports that suit the cable requirements and available installation space."
+  },
+  "meta": {
+    "title": "About FIBER DUCT | 20+ Years Optical Raceway Manufacturing",
+    "description": "Under Construction"
+  },
+  "materials": {
+    "eyebrow": "MATERIAL SPECIALIZATION",
+    "title": "Fiber Raceway Systems in PPO and PC+ABS",
+    "intro": "We manufacture fiber raceway systems for routing fiber optic cables between equipment areas, racks, and cabinets. The range includes straight sections and matching components for turns, branches, size changes, and cable exits. Choose a system by its dimensions, connection design, installation method, and documented performance, not by the material name alone.",
+    "image": "/images/Fiber-raceway-material-rjdslqirpmkd822m0z4bzn003ygie6engjhkfjmq2k.webp",
+    "image_alt": "Fiber raceway engineered polymer material comparison PPO and PC+ABS",
+    "items": [
+      {
+        "title": "PPO Snap-Fit Systems",
+        "description": "Channels, covers, and fittings with tool-free snap-fit connections. High heat deflection (>105°C) and Low-Smoke Zero-Halogen (LSZH) performance ideal for dense Tier IV data center halls and AI computing clusters.",
+        "link": "/ppo/"
+      },
+      {
+        "title": "PC+ABS Systems",
+        "description": "Heavy-duty modular channels and accessories for dedicated fiber routing. High mechanical impact strength, UL94 V-0 flame-retardant performance, and long-span overhead tray deployments.",
+        "link": "/pc-abs/"
+      }
+    ]
+  },
+  "manufacturing_support": {
+    "eyebrow": "PROJECT PROCUREMENT & REPEAT ORDERS",
+    "title": "Manufacturing Support for Project and Repeat Orders",
+    "description": "A fiber raceway order needs more than straight channels. Covers, bends, branches, outlets, and mounting accessories must be included in the supply list. We help customers review quantities by item and separate standard parts from custom requirements. For repeat orders, share the previous model, drawing, or approved sample so we can check the specification before quoting. Production timing and delivery arrangements are confirmed for each order.",
+    "image": "/images/Zhongliang-fiber-raceway-annual-sales-2048x1152.webp",
+    "image_alt": "Fiber Duct - fiber raceway annual sales growth and volume"
+  },
+  "history": {
+    "eyebrow": "TWO DECADES OF EXCELLENCE",
+    "title": "Fiber Duct History",
+    "items": []
+  },
+  "certifications": {
+    "eyebrow": "QUALITY ASSURANCE & TESTING",
+    "title": "Quality Assurance and Industry Certifications",
+    "subtitle": "Certifications That Build Trust & Win Bids",
+    "description": "Ask for the quality documents relevant to your selected material and model. Check the product identification, test method, sample details, and reported results against your project specification. A report for one material or sample should not be treated as evidence for every product in the range. Confirm which documents apply before sample approval or ordering.",
+    "items": [
+      {
+        "title": "ISO 9001:2015 Certification",
+        "description": "Ensures our manufacturing processes meet international quality management standards.",
+        "image": "/images/ISO9000.webp",
+        "pdf": ""
+      },
+      {
+        "title": "Low Smoke, Halogen-Free",
+        "description": "Ensures that our fiber raceway systems are safe in environments where smoke density and corrosive gases are a concern.",
+        "image": "/images/Low-Smoke-and-Halogen-Free-Test-Report.webp",
+        "pdf": "/certification/Low-Smoke-and-Halogen-Free-Testing-Report.pdf"
+      },
+      {
+        "title": "PC-ABS Fiber Raceway Performance Test Report",
+        "description": "Includes tests for appearance & dimensions, deflection, impact resistance, load-bearing capacity, electrical performance, etc.",
+        "image": "/images/Pcabs-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/Pcabs-fiber-raceway-testing-report.pdf"
+      },
+      {
+        "title": "Polymer Fire Performance & Physical Test Report",
+        "description": "Covers sizes, deflection, impact resistance, load-bearing capacity, electrical performance, and includes combustion flammability tests for safety.",
+        "image": "/images/PVC-fiber-raceway-testing-report.webp",
+        "pdf": "/certification/PVC-fiber-raceway-testing-report.pdf"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "20+ YEARS PRECISION MANUFACTURING",
+    "title": "Fiber Raceway Manufacturer for Data Centers and Telecom Networks",
+    "description": "FIBER DUCT specializes in providing high-quality Fiber Optic (FO) and UTP cable tray and raceway solutions for data centers, telecommunications infrastructure, and network installations.\n\nOur products are designed to ensure efficient cable routing, neat and organized installations, and optimal cable protection, creating a clean, safe, and well-structured network infrastructure.\n\nDriven by a strong commitment to quality, durability, and innovation, FIBER DUCT delivers practical and reliable cable management solutions to support modern connectivity and meet the growing demands of today's infrastructure.",
+    "button_text": "Explore Our Facilities",
+    "button_link": "#facilities",
+    "image": "/uploads/wide_landscape_corporate_under_construction_styl.png",
+    "image_alt": "Under Construction"
+  },
+  "team": {
+    "eyebrow": "TECHNICAL LEADERSHIP & GLOBAL SUPPORT",
+    "title": "Fiber Duct Professional Team",
+    "items": [
+      {
+        "role": "R&D & Engineering",
+        "title": "12 Senior Engineers",
+        "description": "Average 8+ years in fiber optic injection molding and material science. Holders of 3 utility patents in snap-fit raceway systems. Dedicated to custom product development and technical CAD support.",
+        "icon": "chip"
+      },
+      {
+        "role": "Sales & Customer Support",
+        "title": "Global Account Managers",
+        "description": "Multilingual team serving clients in 30+ countries. Experienced in telecom and data center procurement. Fast response, technical quotation, and after-sales coordination.",
+        "icon": "support"
+      },
+      {
+        "role": "Leadership",
+        "title": "Industry Veterans",
+        "description": "Former technical directors from tier-1 telecom infrastructure with 20+ years in telecom & precision polymer manufacturing. Driving strategic growth and international certification (ISO, RoHS, UL94).",
+        "icon": "leadership"
+      }
+    ]
+  },
+  "stats": []
+}

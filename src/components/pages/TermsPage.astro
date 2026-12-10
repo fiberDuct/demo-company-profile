@@ -1,0 +1,47 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getTermsSettings, normalizeLang } from "../../utils/i18n";
+
+interface Props {
+  lang?: string;
+}
+
+const { lang: rawLang = "en" } = Astro.props;
+const lang = normalizeLang(rawLang);
+const terms = getTermsSettings(lang);
+---
+
+<MainLayout
+  title={terms.meta.title}
+  description={terms.meta.description}
+  lang={lang}
+>
+  <main>
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">{terms.eyebrow}</p>
+          <h1>{terms.title}</h1>
+          <p>{terms.intro}</p>
+        </div>
+      </div>
+
+      <div class="policy-content">
+        {terms.sections.map((section) => (
+          <section class="policy-section">
+            <h2>{section.title}</h2>
+            <p>{section.body}</p>
+
+            {section.paragraphs && section.paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </section>
+        ))}
+
+        <p class="policy-updated">
+          {terms.last_updated}
+        </p>
+      </div>
+    </section>
+  </main>
+</MainLayout>

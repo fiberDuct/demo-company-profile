@@ -1,0 +1,111 @@
+local_backend: true
+locale: "en"
+
+backend:
+  name: github
+  repo: fiberDuct/company-profile
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "site_settings"
+    label: "Website Settings"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "src/content/settings/home.json"
+        format: "json"
+        fields:
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Page Description", name: "description", widget: "text" }
+
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Main Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Main Image", name: "image", widget: "image", required: false }
+              - { label: "Primary Button Text", name: "primaryButtonText", widget: "string" }
+              - { label: "Primary Button Link", name: "primaryButtonLink", widget: "string" }
+              - { label: "Secondary Button Text", name: "secondaryButtonText", widget: "string" }
+              - { label: "Secondary Button Link", name: "secondaryButtonLink", widget: "string" }
+
+          - label: "Our Capabilities"
+            name: "capabilities"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - label: "Capability Cards"
+                name: "items"
+                widget: "list"
+                min: 3
+                max: 3
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Product Portfolio"
+            name: "products"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Section Title", name: "title", widget: "string" }
+              - { label: "All Products Link Text", name: "viewAllText", widget: "string" }
+              - { label: "All Products Link", name: "viewAllLink", widget: "string" }
+              - label: "Product Cards"
+                name: "items"
+                widget: "list"
+                min: 3
+                max: 3
+                fields:
+                  - { label: "Product Name", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Product Image", name: "image", widget: "image", required: false }
+                  - { label: "Link", name: "link", widget: "string" }
+
+          - label: "Applications & Solutions"
+            name: "solutions"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Image", name: "image", widget: "image", required: false }
+              - { label: "Button Text", name: "buttonText", widget: "string" }
+              - { label: "Button Link", name: "buttonLink", widget: "string" }
+
+          - label: "Knowledge Center"
+            name: "resources"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Section Title", name: "title", widget: "string" }
+              - label: "Resource Cards"
+                name: "items"
+                widget: "list"
+                min: 3
+                max: 3
+                fields:
+                  - { label: "Category", name: "category", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image", required: false }
+                  - { label: "Link Text", name: "buttonText", widget: "string" }
+                  - { label: "Link", name: "link", widget: "string" }
+
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "buttonText", widget: "string" }
+              - { label: "Email Address", name: "email", widget: "string" }

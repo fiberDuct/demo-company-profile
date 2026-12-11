@@ -1,0 +1,1238 @@
+local_backend: false
+locale: "en"
+
+backend:
+  name: github
+  repo: fiberDuct/company-profile
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "settings_en"
+    label: "Settings (English)"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "src/content/settings/en/home.json"
+        format: "json"
+        fields: &home_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Page Description", name: "description", widget: "text" }
+
+          - label: "Top Banner"
+            name: "banner"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Banner Image (Desktop)", name: "image", widget: "image", required: false, default: "/images/banner-fiber-duct.webp" }
+              - { label: "Banner Image (Tablet/iPad)", name: "imageIpad", widget: "image", required: false, default: "/images/banner-fiber-duct-ipad.webp" }
+              - { label: "Banner Image (Mobile)", name: "imageMobile", widget: "image", required: false, default: "/images/banner-fiber-duct-mobile.webp" }
+              - { label: "Banner Alt Text", name: "alt", widget: "string", required: false, default: "Fiber Duct Systems Banner" }
+
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Main Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Main Image", name: "image", widget: "image", required: false }
+              - { label: "Primary Button Text", name: "primaryButtonText", widget: "string" }
+              - { label: "Primary Button Link", name: "primaryButtonLink", widget: "string" }
+              - { label: "Secondary Button Text", name: "secondaryButtonText", widget: "string" }
+              - { label: "Secondary Button Link", name: "secondaryButtonLink", widget: "string" }
+              - label: "Key Features / Checklist"
+                name: "features"
+                widget: "list"
+                required: false
+                fields:
+                  - { label: "Feature Title", name: "title", widget: "string" }
+                  - { label: "Feature Description", name: "desc", widget: "string" }
+
+          - label: "PPO Products Section"
+            name: "ppoProducts"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Section Title", name: "title", widget: "string" }
+              - { label: "All Products Link Text", name: "viewAllText", widget: "string" }
+              - { label: "All Products Link", name: "viewAllLink", widget: "string" }
+              - label: "PPO Products List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Product Name", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Product Image", name: "image", widget: "image", required: false }
+                  - { label: "Tag / Badge", name: "tag", widget: "string", required: false }
+                  - { label: "Link", name: "link", widget: "string", required: false }
+
+          - label: "PC+ABS Products Section"
+            name: "pcAbsProducts"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Section Title", name: "title", widget: "string" }
+              - { label: "All Products Link Text", name: "viewAllText", widget: "string" }
+              - { label: "All Products Link", name: "viewAllLink", widget: "string" }
+              - label: "PC+ABS Products List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Product Name", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Product Image", name: "image", widget: "image", required: false }
+                  - { label: "Tag / Badge", name: "tag", widget: "string", required: false }
+                  - { label: "Link", name: "link", widget: "string", required: false }
+
+          - label: "Engineering & CAD Specs"
+            name: "cad"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "CAD Button Text", name: "buttonText", widget: "string", required: false }
+              - label: "CAD Images List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Model / Section Title", name: "title", widget: "string" }
+                  - { label: "CAD Image", name: "image", widget: "image" }
+                  - { label: "Specification / Format", name: "spec", widget: "string" }
+
+          - label: "Applications & Solutions"
+            name: "solutions"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Image", name: "image", widget: "image", required: false }
+              - { label: "Button Text", name: "buttonText", widget: "string" }
+              - { label: "Button Link", name: "buttonLink", widget: "string" }
+
+          - label: "Factory & Manufacturing"
+            name: "factory"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Factory Description", name: "description", widget: "text" }
+              - { label: "Main Factory Image", name: "image", widget: "image" }
+              - { label: "Production Stages Section Title", name: "stagesTitle", widget: "string", required: false }
+              - label: "Factory Stats"
+                name: "stats"
+                widget: "list"
+                fields:
+                  - { label: "Value", name: "value", widget: "string" }
+                  - { label: "Stat Label", name: "label", widget: "string" }
+              - label: "Production Stages (Facility Tour)"
+                name: "stages"
+                widget: "list"
+                fields:
+                  - { label: "Stage Name", name: "title", widget: "string" }
+                  - { label: "Stage Description", name: "desc", widget: "text" }
+                  - { label: "Facility / Machine Photos", name: "image", widget: "image" }
+
+          - label: "Our Capabilities"
+            name: "capabilities"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string", required: false }
+              - label: "Capability Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Case Studies & Projects"
+            name: "cases"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Case Studies List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Project Name", name: "title", widget: "string" }
+                  - { label: "Project Location", name: "location", widget: "string" }
+                  - { label: "Project Category", name: "category", widget: "string" }
+                  - { label: "Project Photo", name: "image", widget: "image" }
+                  - { label: "Project Description", name: "description", widget: "text" }
+
+          - label: "Testimonials & Reviews"
+            name: "testimonials"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Client Reviews List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Review Quote", name: "quote", widget: "text" }
+                  - { label: "Client Name", name: "name", widget: "string" }
+                  - { label: "Position / Company", name: "role", widget: "string" }
+
+          - label: "Quality Assurance & Certifications"
+            name: "resources"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Section Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Certificates List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Certificate / Document Name", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Certificate Image", name: "image", widget: "image", required: false }
+                  - { label: "PDF Link / File", name: "pdf", widget: "string", required: false }
+
+          - label: "FAQ Section"
+            name: "faq"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Contact Note", name: "contactNote", widget: "string", required: false }
+              - { label: "Contact Button Label", name: "contactLabel", widget: "string", required: false }
+              - label: "FAQ Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Question", name: "question", widget: "string" }
+                  - { label: "Answer", name: "answer", widget: "text" }
+
+      - name: "site"
+        label: "Header & Footer"
+        file: "src/content/settings/en/site.json"
+        format: "json"
+        fields: &site_fields
+          - label: "Top Bar"
+            name: "topbar"
+            widget: "object"
+            fields:
+              - { label: "Phone Number", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Google Maps Link", name: "map_link", widget: "string" }
+              - { label: "Search Label", name: "search_label", widget: "string" }
+
+          - label: "Social Media"
+            name: "socials"
+            widget: "object"
+            fields:
+              - { label: "LinkedIn URL", name: "linkedin", widget: "string" }
+              - { label: "Show LinkedIn", name: "linkedin_enabled", widget: "boolean", default: false }
+              - { label: "YouTube URL", name: "youtube", widget: "string" }
+              - { label: "Show YouTube", name: "youtube_enabled", widget: "boolean", default: false }
+              - { label: "Instagram URL", name: "instagram", widget: "string" }
+              - { label: "Show Instagram", name: "instagram_enabled", widget: "boolean", default: false }
+
+          - label: "Header & Navigation"
+            name: "header"
+            widget: "object"
+            fields:
+              - { label: "Logo Image", name: "logo_image", widget: "image", required: false }
+              - { label: "Logo Text", name: "logo_text", widget: "string" }
+              - { label: "Contact Button Text (Desktop)", name: "contact_text", widget: "string" }
+              - { label: "Contact Button Text (Mobile/Tablet)", name: "contact_text_mobile", widget: "string", required: false }
+              - { label: "Contact Button Link", name: "contact_link", widget: "string" }
+              - label: "Navigation Menu"
+                name: "navigation"
+                widget: "list"
+                fields:
+                  - { label: "Menu Label", name: "label", widget: "string" }
+                  - { label: "Menu URL", name: "url", widget: "string" }
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - { label: "Company Description", name: "description", widget: "text" }
+              - { label: "Quick Links Heading", name: "quick_links_title", widget: "string" }
+              - { label: "Opening Hours Heading", name: "opening_hours_title", widget: "string" }
+              - { label: "Opening Hours Schedule (Press Enter for new line)", name: "opening_hours_text", widget: "text" }
+              - { label: "Visit Us Heading", name: "visit_title", widget: "string" }
+              - { label: "Address (Press Enter for new line)", name: "address", widget: "text" }
+              - { label: "Contact Heading", name: "contact_title", widget: "string" }
+              - { label: "Privacy Policy Label", name: "privacy_label", widget: "string" }
+              - { label: "Privacy Policy URL", name: "privacy_url", widget: "string" }
+              - { label: "Terms Label", name: "terms_label", widget: "string" }
+              - { label: "Terms URL", name: "terms_url", widget: "string" }
+              - { label: "Copyright Text", name: "copyright_text", widget: "string" }
+
+      - name: "about"
+        label: "About Page"
+        file: "src/content/settings/en/about.json"
+        format: "json"
+        fields: &about_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Primary Button Text", name: "button_text", widget: "string" }
+              - { label: "Primary Button Link", name: "button_link", widget: "string" }
+              - { label: "Secondary Button Text", name: "secondary_button_text", widget: "string", required: false }
+              - { label: "Image Badge Text", name: "badge_text", widget: "string", required: false }
+              - { label: "Factory Campus Image", name: "image", widget: "image", required: false }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+
+          - label: "Manufacturing Stats"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Value (e.g. 20+)", name: "value", widget: "string" }
+              - { label: "Label (e.g. Years Manufacturing)", name: "label", widget: "string" }
+
+          - label: "Company History & Milestones"
+            name: "history"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Milestones Timeline"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Year / Date", name: "year", widget: "string" }
+                  - { label: "Milestone Title", name: "title", widget: "string" }
+                  - { label: "Key Stat / Achievement", name: "key_stat", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Manufacturing Support"
+            name: "manufacturing_support"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "button_text", widget: "string", required: false }
+              - { label: "Growth Chart Image", name: "image", widget: "image" }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+
+          - label: "Polymer Material Specialization"
+            name: "materials"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Intro Description", name: "intro", widget: "text" }
+              - { label: "Polymer Profile Image", name: "image", widget: "image" }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+              - label: "Material Profiles"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Material Name", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Link URL", name: "link", widget: "string" }
+
+          - label: "Professional Team"
+            name: "team"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Team Pillars"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Role Category", name: "role", widget: "string" }
+                  - { label: "Heading / Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Icon Identifier (chip, support, leadership)", name: "icon", widget: "string" }
+
+          - label: "Global Project Deployments Header"
+            name: "cases"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+
+          - label: "Manufacturing Facilities Header"
+            name: "facilities"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+
+          - label: "Engineering Support"
+            name: "engineering_support"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "button_text", widget: "string", required: false }
+              - { label: "Technical CAD Image", name: "image", widget: "image" }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+              - { label: "Closing Note", name: "closing", widget: "text", required: false }
+              - label: "Engineering Deliverables / Docs"
+                name: "docs"
+                widget: "list"
+                fields:
+                  - { label: "Document Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+
+          - label: "Certifications Header & List"
+            name: "certifications"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Subtitle", name: "subtitle", widget: "string", required: false }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Certificates List"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Certificate Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Certificate Image", name: "image", widget: "image" }
+                  - { label: "PDF Document Link", name: "pdf", widget: "string", required: false }
+
+      - name: "ppo"
+        label: "PPO Page"
+        file: "src/content/settings/en/ppo.json"
+        format: "json"
+        fields: &ppo_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Quote Button Text", name: "button_quote_text", widget: "string", required: false }
+              - { label: "Catalog Button Text", name: "button_catalog_text", widget: "string", required: false }
+              - { label: "Catalog PDF Link", name: "catalog_pdf", widget: "string", required: false }
+              - { label: "Hero Image", name: "image", widget: "image", required: false }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+              - label: "Key Highlights / Checklist"
+                name: "highlights"
+                widget: "list"
+                field: { label: "Highlight Point", name: "point", widget: "string" }
+
+          - label: "Product Overview & Carousel"
+            name: "overview"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Badge Pill Text", name: "badge_text", widget: "string", required: false }
+              - label: "Overview Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Paragraph Text", name: "text", widget: "text" }
+              - label: "Slider Images"
+                name: "images"
+                widget: "list"
+                fields:
+                  - { label: "Image", name: "src", widget: "image" }
+                  - { label: "Alt Text / Caption", name: "alt", widget: "string" }
+
+          - label: "Material Comparison Table"
+            name: "material_table"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Column Headers"
+                name: "headers"
+                widget: "list"
+                field: { label: "Header Name", name: "header", widget: "string" }
+              - label: "Table Rows"
+                name: "rows"
+                widget: "list"
+                fields:
+                  - { label: "Property", name: "0", widget: "string" }
+                  - { label: "Standard Spec", name: "1", widget: "string" }
+                  - { label: "Medium Spec", name: "2", widget: "string" }
+                  - { label: "PPO Performance", name: "3", widget: "string" }
+
+          - label: "Cable Capacity Matrix"
+            name: "capacity_table"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Column Headers"
+                name: "headers"
+                widget: "list"
+                field: { label: "Header Name", name: "header", widget: "string" }
+              - label: "Capacity Rows"
+                name: "rows"
+                widget: "list"
+                fields:
+                  - { label: "Duct Size", name: "0", widget: "string" }
+                  - { label: "Cross Section", name: "1", widget: "string" }
+                  - { label: "2mm Fibers", name: "2", widget: "string" }
+                  - { label: "3mm Fibers", name: "3", widget: "string" }
+                  - { label: "Cat5e Cables", name: "4", widget: "string", required: false }
+                  - { label: "Cat6 Cables", name: "5", widget: "string", required: false }
+                  - { label: "Cat6a Cables", name: "6", widget: "string", required: false }
+
+          - label: "System Accessories Grid"
+            name: "accessories"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Accessory Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Accessory Name", name: "title", widget: "string" }
+                  - { label: "Category", name: "category", widget: "string" }
+                  - { label: "Specification", name: "spec", widget: "string" }
+                  - { label: "Accessory Image", name: "image", widget: "image" }
+                  - { label: "Installation Video Link / File", name: "video", widget: "string", required: false }
+
+          - label: "Installation System"
+            name: "installation_system"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Installation Highlights"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Structural Strength"
+            name: "structural_strength"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Strength Characteristics"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Customization Capabilities"
+            name: "customization"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Customization Options"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Option Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Image", name: "image", widget: "image", required: false }
+
+          - label: "Certifications Section"
+            name: "certificates_section"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Certification Features"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Product Technical FAQs"
+            name: "faqs"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
+
+      - name: "pc_abs"
+        label: "PC-ABS Page"
+        file: "src/content/settings/en/pc-abs.json"
+        format: "json"
+        fields: &pc_abs_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Quote Button Text", name: "button_quote_text", widget: "string", required: false }
+              - { label: "Catalog Button Text", name: "button_catalog_text", widget: "string", required: false }
+              - { label: "Catalog PDF Link", name: "catalog_pdf", widget: "string", required: false }
+              - { label: "Hero Image", name: "image", widget: "image", required: false }
+              - { label: "Image Alt Text", name: "image_alt", widget: "string", required: false }
+              - label: "Key Highlights / Checklist"
+                name: "highlights"
+                widget: "list"
+                field: { label: "Highlight Point", name: "point", widget: "string" }
+
+          - label: "Product Overview & Carousel"
+            name: "overview"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Badge Pill Text", name: "badge_text", widget: "string", required: false }
+              - label: "Overview Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field: { label: "Paragraph Text", name: "text", widget: "text" }
+              - label: "Slider Images"
+                name: "images"
+                widget: "list"
+                fields:
+                  - { label: "Image", name: "src", widget: "image" }
+                  - { label: "Alt Text / Caption", name: "alt", widget: "string" }
+
+          - label: "Material Comparison Table"
+            name: "material_table"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "Footer Note", name: "note_html", widget: "string", required: false }
+              - label: "Column Headers"
+                name: "headers"
+                widget: "list"
+                field: { label: "Header Name", name: "header", widget: "string" }
+              - label: "Table Rows"
+                name: "rows"
+                widget: "list"
+                fields:
+                  - { label: "Property", name: "0", widget: "string" }
+                  - { label: "PVC Material", name: "1", widget: "string" }
+                  - { label: "PVC+ABS Blend", name: "2", widget: "string" }
+                  - { label: "PC+ABS Material", name: "3", widget: "string" }
+
+          - label: "Main Duct Specifications Table"
+            name: "main_duct_table"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Column Headers"
+                name: "headers"
+                widget: "list"
+                field: { label: "Header Name", name: "header", widget: "string" }
+              - label: "Duct Specification Rows"
+                name: "rows"
+                widget: "list"
+                fields:
+                  - { label: "Series", name: "0", widget: "string" }
+                  - { label: "Product Name", name: "1", widget: "string" }
+                  - { label: "Inner Size (mm)", name: "2", widget: "string" }
+                  - { label: "Outer Size (mm)", name: "3", widget: "string" }
+
+          - label: "System Accessories Grid"
+            name: "accessories"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Accessory Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Accessory Name", name: "title", widget: "string" }
+                  - { label: "Category", name: "category", widget: "string" }
+                  - { label: "Specification", name: "spec", widget: "string" }
+                  - { label: "Accessory Image", name: "image", widget: "image" }
+                  - { label: "Installation Video Link / File", name: "video", widget: "string", required: false }
+
+          - label: "Installation System"
+            name: "installation_system"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "Video Link / Embed", name: "video", widget: "string", required: false }
+              - label: "Installation Cards"
+                name: "cards"
+                widget: "list"
+                fields:
+                  - { label: "Card Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Structural Strength"
+            name: "structural_strength"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - { label: "YouTube / Video Embed URL", name: "youtube_embed", widget: "string", required: false }
+              - label: "Strength Cards"
+                name: "cards"
+                widget: "list"
+                fields:
+                  - { label: "Card Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Customization Capabilities"
+            name: "customization"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Customization Options"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Option Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Image", name: "image", widget: "image", required: false }
+
+          - label: "Certifications Section"
+            name: "certificates_section"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text", required: false }
+              - label: "Certification Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "text", widget: "text" }
+
+          - label: "Product Technical FAQs"
+            name: "faqs"
+            widget: "list"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
+
+      - name: "blog_page"
+        label: "Blog Page"
+        file: "src/content/settings/en/blog.json"
+        format: "json"
+        fields: &blog_page_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - label: "Blog Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Tagline", name: "tagline", widget: "string", required: false }
+              - { label: "Banner Image", name: "image", widget: "image", required: false }
+              - { label: "Quote Button Text", name: "button_quote", widget: "string", required: false }
+
+          - label: "Knowledge Hubs"
+            name: "hubs"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Knowledge Hub Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Icon Emoji / Text", name: "icon", widget: "string" }
+                  - { label: "Hub Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+                  - { label: "Topics Summary", name: "topics", widget: "string" }
+                  - { label: "Articles Count Label", name: "count", widget: "string" }
+                  - { label: "Filter Category", name: "category", widget: "string" }
+
+          - label: "Featured Guides"
+            name: "featured_guides"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Guide Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Guide Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+                  - { label: "Why It Matters Label", name: "note_label", widget: "string", required: false }
+                  - { label: "Why It Matters Note", name: "note", widget: "text", required: false }
+                  - { label: "Article Link URL", name: "link", widget: "string" }
+
+          - label: "Latest Articles Section Header"
+            name: "latest_articles"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "All Articles Tab Label", name: "all_label", widget: "string" }
+              - { label: "Read More Button Text", name: "read_more", widget: "string" }
+              - { label: "Empty Results Message", name: "empty_message", widget: "string" }
+
+          - label: "Common Problems & Solutions"
+            name: "common_problems"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Problem Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Question / Problem", name: "title", widget: "string" }
+                  - { label: "Solution / Explanation", name: "desc", widget: "text" }
+
+          - label: "Real-World Applications"
+            name: "applications"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Application Cards"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Facility Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+                  - { label: "Photo", name: "image", widget: "image" }
+                  - { label: "Location", name: "location", widget: "string" }
+                  - { label: "Category", name: "category", widget: "string" }
+
+          - label: "Decision Guide Steps"
+            name: "decision_steps"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Closing Note", name: "note", widget: "string", required: false }
+              - { label: "Action Link Text", name: "action_text", widget: "string", required: false }
+              - label: "Steps"
+                name: "steps"
+                widget: "list"
+                fields:
+                  - { label: "Step Number / Name", name: "step", widget: "string" }
+                  - { label: "Step Title", name: "title", widget: "string" }
+                  - { label: "Step Description", name: "desc", widget: "text" }
+
+          - label: "Bottom CTA Banner"
+            name: "cta"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Button Text", name: "button_text", widget: "string" }
+
+      - name: "contact_page"
+        label: "Contact Page"
+        file: "src/content/settings/en/contact.json"
+        format: "json"
+        fields: &contact_page_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Bullet Points / Highlights"
+                name: "bullet_points"
+                widget: "list"
+                field: { label: "Point", name: "point", widget: "string" }
+
+          - label: "Complete Route / Capability"
+            name: "complete_route"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Visual Cards"
+                name: "visual_cards"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image" }
+                  - { label: "Specification", name: "spec", widget: "string" }
+              - label: "Scenarios"
+                name: "scenarios"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "desc", widget: "text" }
+
+          - label: "Order Process / Workflow"
+            name: "workflow"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Steps"
+                name: "steps"
+                widget: "list"
+                fields:
+                  - { label: "Number", name: "number", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "FAQ Section"
+            name: "faq"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "FAQ Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - { label: "Question", name: "question", widget: "string" }
+                  - { label: "Answer", name: "answer", widget: "text" }
+                  - { label: "CTA Link Text", name: "cta_text", widget: "string", required: false }
+                  - { label: "CTA Link URL", name: "cta_link", widget: "string", required: false }
+
+          - label: "Plant Location"
+            name: "location"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Google Maps Embed URL", name: "map_embed_url", widget: "string", required: false }
+              - { label: "Note", name: "note", widget: "text", required: false }
+
+          - label: "Intro Section (Shared Quote)"
+            name: "intro"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Benefits"
+                name: "benefits"
+                widget: "list"
+                fields:
+                  - { label: "Number", name: "number", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+              - { label: "Help Title", name: "help_title", widget: "string" }
+              - { label: "Help Text", name: "help_text", widget: "text" }
+
+          - label: "Form Configuration (Shared Quote)"
+            name: "form"
+            widget: "object"
+            required: false
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string", required: false }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Intro Description", name: "intro", widget: "text", required: false }
+              - { label: "Name Placeholder", name: "name_placeholder", widget: "string", required: false }
+              - { label: "Email Placeholder", name: "email_placeholder", widget: "string", required: false }
+              - { label: "Company Placeholder", name: "company_placeholder", widget: "string", required: false }
+              - { label: "Country Placeholder", name: "country_placeholder", widget: "string", required: false }
+              - { label: "Message Placeholder", name: "message_placeholder", widget: "text", required: false }
+              - { label: "Submit Button Text", name: "submit_button", widget: "string" }
+              - { label: "Next Steps Title", name: "next_steps_title", widget: "string", required: false }
+              - { label: "Next Steps Description", name: "next_steps_desc", widget: "text", required: false }
+              - { label: "Success Feedback Message", name: "success_message", widget: "text", required: false }
+              - { label: "Live API Endpoint URL (Cloudflare Worker / Formspree URL)", name: "endpoint_url", widget: "string", required: false }
+              - { label: "Cloudflare Turnstile Site Key (Optional)", name: "turnstile_site_key", widget: "string", required: false }
+
+      - name: "privacy"
+        label: "Privacy Policy"
+        file: "src/content/settings/en/privacy.json"
+        format: "json"
+        fields: &privacy_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "Introduction", name: "intro", widget: "text" }
+
+          - label: "Policy Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Section Heading", name: "title", widget: "string" }
+              - { label: "Main Paragraph", name: "body", widget: "text" }
+              - label: "Additional Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field:
+                  label: "Paragraph"
+                  name: "paragraph"
+                  widget: "text"
+
+          - { label: "Last Updated", name: "last_updated", widget: "string" }
+
+      - name: "terms"
+        label: "Terms & Conditions"
+        file: "src/content/settings/en/terms.json"
+        format: "json"
+        fields: &terms_fields
+          - label: "SEO"
+            name: "meta"
+            widget: "object"
+            fields:
+              - { label: "Page Title", name: "title", widget: "string" }
+              - { label: "Meta Description", name: "description", widget: "text" }
+
+          - { label: "Eyebrow", name: "eyebrow", widget: "string" }
+          - { label: "Page Heading", name: "title", widget: "string" }
+          - { label: "Introduction", name: "intro", widget: "text" }
+
+          - label: "Terms Sections"
+            name: "sections"
+            widget: "list"
+            fields:
+              - { label: "Section Heading", name: "title", widget: "string" }
+              - { label: "Main Paragraph", name: "body", widget: "text" }
+              - label: "Additional Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field:
+                  label: "Paragraph"
+                  name: "paragraph"
+                  widget: "text"
+
+          - { label: "Last Updated", name: "last_updated", widget: "string" }
+
+  - name: "settings_id"
+    label: "Settings (Bahasa Indonesia)"
+    files:
+      - name: "home_id"
+        label: "Halaman Beranda"
+        file: "src/content/settings/id/home.json"
+        format: "json"
+        fields: *home_fields
+
+      - name: "site_id"
+        label: "Header & Footer"
+        file: "src/content/settings/id/site.json"
+        format: "json"
+        fields: *site_fields
+
+      - name: "about_id"
+        label: "Halaman Tentang Kami"
+        file: "src/content/settings/id/about.json"
+        format: "json"
+        fields: *about_fields
+
+      - name: "ppo_id"
+        label: "Halaman PPO"
+        file: "src/content/settings/id/ppo.json"
+        format: "json"
+        fields: *ppo_fields
+
+      - name: "pc_abs_id"
+        label: "Halaman PC-ABS"
+        file: "src/content/settings/id/pc-abs.json"
+        format: "json"
+        fields: *pc_abs_fields
+
+      - name: "blog_page_id"
+        label: "Halaman Blog"
+        file: "src/content/settings/id/blog.json"
+        format: "json"
+        fields: *blog_page_fields
+
+      - name: "contact_page_id"
+        label: "Halaman Kontak"
+        file: "src/content/settings/id/contact.json"
+        format: "json"
+        fields: *contact_page_fields
+
+      - name: "privacy_id"
+        label: "Kebijakan Privasi"
+        file: "src/content/settings/id/privacy.json"
+        format: "json"
+        fields: *privacy_fields
+
+      - name: "terms_id"
+        label: "Syarat & Ketentuan"
+        file: "src/content/settings/id/terms.json"
+        format: "json"
+        fields: *terms_fields
+
+  - name: "settings_ko"
+    label: "Settings (한국어)"
+    files:
+      - name: "home_ko"
+        label: "홈 페이지"
+        file: "src/content/settings/ko/home.json"
+        format: "json"
+        fields: *home_fields
+
+      - name: "site_ko"
+        label: "헤더 & 푸터"
+        file: "src/content/settings/ko/site.json"
+        format: "json"
+        fields: *site_fields
+
+      - name: "about_ko"
+        label: "회사 소개"
+        file: "src/content/settings/ko/about.json"
+        format: "json"
+        fields: *about_fields
+
+      - name: "ppo_ko"
+        label: "PPO 페이지"
+        file: "src/content/settings/ko/ppo.json"
+        format: "json"
+        fields: *ppo_fields
+
+      - name: "pc_abs_ko"
+        label: "PC-ABS 페이지"
+        file: "src/content/settings/ko/pc-abs.json"
+        format: "json"
+        fields: *pc_abs_fields
+
+      - name: "blog_page_ko"
+        label: "블로그 페이지"
+        file: "src/content/settings/ko/blog.json"
+        format: "json"
+        fields: *blog_page_fields
+
+      - name: "contact_page_ko"
+        label: "문의 페이지"
+        file: "src/content/settings/ko/contact.json"
+        format: "json"
+        fields: *contact_page_fields
+
+      - name: "privacy_ko"
+        label: "개인정보처리방침"
+        file: "src/content/settings/ko/privacy.json"
+        format: "json"
+        fields: *privacy_fields
+
+      - name: "terms_ko"
+        label: "이용약관"
+        file: "src/content/settings/ko/terms.json"
+        format: "json"
+        fields: *terms_fields
+
+  - name: "blog_posts"
+    label: "Blog Articles"
+    label_singular: "Blog Article"
+    folder: "src/content/blog"
+    create: true
+    delete: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}} - {{date}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description / Excerpt", name: "description", widget: "text" }
+      - { label: "Publish Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Company News", value: "Company News" }
+          - { label: "Materials", value: "Materials" }
+          - { label: "Industry Insights", value: "Industry Insights" }
+      - { label: "Cover Image", name: "cover", widget: "image", required: false }
+      - { label: "Draft", name: "draft", widget: "boolean", default: true }
+      - { label: "Featured Article", name: "featured", widget: "boolean", default: false }
+      - { label: "Article Body", name: "body", widget: "markdown" }

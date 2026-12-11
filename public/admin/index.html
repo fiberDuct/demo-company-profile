@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>FIBER DUCT Admin</title>
+    <link rel="stylesheet" href="/admin/cms-search.css" />
+  </head>
+  <body>
+    <script>
+      window.CMS_MANUAL_INIT = true;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3/dist/decap-cms.js"></script>
+    <script>
+      const isLocal =
+        window.location.hostname === 'localhost' ||
+        window.location.hostname === '127.0.0.1';
+
+      CMS.init({
+        config: {
+          load_config_file: true,
+          locale: 'en',
+          backend: {
+            name: 'github',
+            repo: 'fiberDuct/company-profile',
+            branch: 'main',
+            base_url: isLocal
+              ? 'http://127.0.0.1:8787'
+              : 'https://decap-oauth-proxy.fiber-duct-acc.workers.dev',
+            auth_endpoint: '/auth',
+          },
+        },
+      });
+    </script>
+    <script src="/admin/cms-search.js" defer></script>
+  </body>
+</html>

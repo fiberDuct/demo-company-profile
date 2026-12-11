@@ -21,6 +21,8 @@ jobs:
         with:
           package-manager: npm
           node-version: 22
+        env:
+          PUBLIC_INQUIRY_ENDPOINT: https://inquiry-worker.fiber-duct-acc.workers.dev/api/inquiries
 
   deploy:
     needs: build

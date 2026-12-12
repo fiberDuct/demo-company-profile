@@ -996,6 +996,153 @@ h4.footer-subheading { margin-top: 20px; }
 .mobile-nav {
   z-index: 9999;
 }
+/* ========================================
+   MOBILE HEADER ACTIONS
+======================================== */
+
+/* Hide mobile actions on desktop */
+.mobile-header-actions {
+  display: none;
+}
+
+@media (max-width: 920px) {
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .main-nav {
+    display: none !important;
+  }
+
+  /* Mobile action wrapper */
+  .mobile-header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 9px;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  /* Language switcher */
+  .mobile-lang-switcher {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .mobile-lang-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 8px 10px;
+
+    color: var(--text-ink);
+    background: var(--bg-pure-white);
+    border: 1px solid var(--border-delicate);
+
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+
+  .mobile-lang-button:hover,
+  .mobile-lang-switcher:focus-within .mobile-lang-button {
+    color: var(--accent-crimson);
+    background: var(--hover-ice);
+  }
+
+  .mobile-lang-button .caret {
+    width: 7px;
+    height: 7px;
+  }
+
+  /* Language dropdown */
+  .mobile-lang-dropdown {
+    top: calc(100% + 12px);
+    left: auto;
+    right: 0;
+    z-index: 10050;
+    min-width: 175px;
+  }
+
+  .mobile-lang-switcher:hover .mobile-lang-dropdown,
+  .mobile-lang-switcher:focus-within .mobile-lang-dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  /* Quote button */
+  .mobile-header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 40px;
+    margin-left: 0;
+    padding: 9px 13px;
+
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+
+  /* Hamburger */
+  .menu-toggle {
+    display: flex;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    padding: 0 9px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+
+  .header-inner {
+    gap: 7px;
+  }
+
+  .mobile-header-actions {
+    gap: 6px;
+  }
+
+  .mobile-lang-button {
+    min-height: 38px;
+    padding: 7px 8px;
+    gap: 5px;
+  }
+
+  .mobile-header-cta {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 9px;
+    letter-spacing: 0.04em;
+  }
+
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .logo-image {
+    width: auto;
+    max-width: 110px;
+    max-height: 42px;
+    object-fit: contain;
+  }
+}
 
 /* Hindari overflow yang mengganggu sticky */
 body {

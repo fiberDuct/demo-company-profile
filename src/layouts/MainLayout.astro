@@ -168,7 +168,86 @@ const openingHoursLines: string[] | undefined = openingHoursText
         {contactTextDesktop}
       </a>
     </nav>
+ <!-- MOBILE HEADER ACTIONS -->
+<div class="mobile-header-actions">
 
+  <!-- LANGUAGE SWITCHER -->
+  <div class="nav-item has-drop mobile-lang-switcher">
+    <button
+      type="button"
+      class="nav-link lang-button mobile-lang-button"
+      aria-label="Change language"
+      aria-expanded="false"
+      aria-haspopup="true"
+      id="mobile-lang-menu-button"
+    >
+      <svg
+        class="lang-globe-icon"
+        width="15"
+        height="15"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="10"></circle>
+        <line x1="2" y1="12" x2="22" y2="12"></line>
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1-4 10"></path>
+      </svg>
+
+      <span class="lang-current">{lang.toUpperCase()}</span>
+      <span class="caret" aria-hidden="true"></span>
+    </button>
+
+    <ul
+      class="dropdown mobile-lang-dropdown"
+      role="menu"
+      aria-labelledby="mobile-lang-menu-button"
+    >
+      <li>
+        <a
+          href={getLocalizedPath(currentPath, "en")}
+          class={lang === "en" ? "is-active" : undefined}
+          role="menuitem"
+        >
+          English
+        </a>
+      </li>
+
+      <li>
+        <a
+          href={getLocalizedPath(currentPath, "id")}
+          class={lang === "id" ? "is-active" : undefined}
+          role="menuitem"
+        >
+          Bahasa Indonesia
+        </a>
+      </li>
+
+      <li>
+        <a
+          href={getLocalizedPath(currentPath, "ko")}
+          class={lang === "ko" ? "is-active" : undefined}
+          role="menuitem"
+        >
+          한국어
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- MOBILE QUOTE BUTTON -->
+  <a
+    class="nav-cta mobile-header-cta"
+    href={contactUrl}
+  >
+    {contactTextMobile}
+  </a>
+
+</div>
     <button
       class="menu-toggle"
       id="menuToggle"

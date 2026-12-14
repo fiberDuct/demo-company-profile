@@ -312,6 +312,44 @@ const openingHoursLines: string[] | undefined = openingHoursText
     </div>
   </nav>
 </header>
+<!-- Header Interactions -->
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuBtn?.addEventListener("click", () => {
+    const isOpen = !mobileMenu?.classList.contains("hidden");
+
+    mobileMenu?.classList.toggle("hidden");
+    menuBtn.setAttribute("aria-expanded", String(!isOpen));
+    menuBtn.setAttribute(
+      "aria-label",
+      isOpen ? "Open navigation" : "Close navigation"
+    );
+  });
+
+  const languageButton = document.getElementById("lang-menu-button");
+  const languageDropdown = document.getElementById("languageDropdown");
+
+  languageButton?.addEventListener("click", () => {
+    const isOpen = !languageDropdown?.classList.contains("hidden");
+
+    languageDropdown?.classList.toggle("hidden");
+    languageButton.setAttribute("aria-expanded", String(!isOpen));
+  });
+
+  document.addEventListener("click", (event) => {
+    const target = event.target;
+
+    if (
+      target instanceof Node &&
+      !document.getElementById("languageMenu")?.contains(target)
+    ) {
+      languageDropdown?.classList.add("hidden");
+      languageButton?.setAttribute("aria-expanded", "false");
+    }
+  });
+</script>
 
   <main>
     <slot />

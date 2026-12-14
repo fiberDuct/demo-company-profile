@@ -122,15 +122,16 @@ const recentCases = home.cases?.items || [];
     </div>
 
     
+
 {/* Hero Image */}
 <div class="relative flex items-center justify-center">
-  <div class="image-placeholder flex aspect-[4/3] w-full items-center justify-center overflow-hidden border border-line bg-white p-4 sm:p-6">
+  <div class="image-placeholder aspect-[4/3] w-full overflow-hidden border border-line bg-white">
     <img
       src={hero.image || "/images/Banner-T7.webp"}
       alt={hero.image_alt || hero.title}
       loading="eager"
       decoding="async"
-      class="h-full w-full object-contain object-center"
+      class="h-full w-full object-cover object-center"
     />
   </div>
 

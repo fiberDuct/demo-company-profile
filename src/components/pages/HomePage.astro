@@ -578,6 +578,52 @@ const faqItems = home.faq?.items || [];
   </div>
 </section>
 
+
+{/* CAPABILITIES - LUMEN MATERIALS STRIP */}
+<section id="capabilities" class="bg-white py-16 md:py-20 lg:py-24">
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
+
+    {/* SECTION HEADING */}
+    <div class="mb-10 max-w-2xl sm:mb-14">
+      <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+        <span class="h-px w-9 bg-navy"></span>
+        {home.capabilities.eyebrow}
+      </span>
+
+      <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+        {home.capabilities.title}
+      </h2>
+    </div>
+
+    {/* CAPABILITIES GRID */}
+    <div class="grid grid-cols-1 border-t border-line sm:grid-cols-2 lg:grid-cols-3">
+      {home.capabilities.items.map((item, index) => (
+        <article
+          class="group relative min-w-0 border-b border-line py-7 sm:px-6 sm:py-9 lg:px-8"
+        >
+          {/* NUMBER */}
+          <span class="editorial mb-7 block text-3xl leading-none text-navy/50 transition-colors duration-300 group-hover:text-navy sm:text-4xl">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+
+          {/* CONTENT */}
+          <h3 class="text-lg font-bold leading-snug text-ink transition-colors duration-300 group-hover:text-navy sm:text-xl">
+            {item.title}
+          </h3>
+
+          <p class="mt-3 max-w-sm text-sm leading-7 text-muted">
+            {item.description}
+          </p>
+
+          {/* ACCENT LINE */}
+          <span class="absolute bottom-0 left-0 h-[2px] w-0 bg-navy transition-all duration-500 group-hover:w-full"></span>
+        </article>
+      ))}
+    </div>
+
+  </div>
+</section>
+
   {caseStudies.length > 0 && (
   <div class="band band-featured" id="cases">
     <div class="container">

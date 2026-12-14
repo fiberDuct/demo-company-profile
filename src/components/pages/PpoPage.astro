@@ -121,41 +121,42 @@ const recentCases = home.cases?.items || [];
       </div>
     </div>
 
-    {/* Hero Image */}
-    <div class="relative">
-      <div class="image-placeholder overflow-hidden border border-line bg-white">
-        <img
-          src={hero.image || "/images/Banner-T7.webp"}
-          alt={hero.image_alt || hero.title}
-          loading="eager"
-          decoding="async"
-          class="aspect-[4/3] w-full object-cover"
-        />
-      </div>
+    
+{/* Hero Image */}
+<div class="relative flex items-center justify-center">
+  <div class="image-placeholder flex aspect-[4/3] w-full items-center justify-center overflow-hidden border border-line bg-white p-4 sm:p-6">
+    <img
+      src={hero.image || "/images/Banner-T7.webp"}
+      alt={hero.image_alt || hero.title}
+      loading="eager"
+      decoding="async"
+      class="h-full w-full object-contain object-center"
+    />
+  </div>
 
-      {/* Image Lightbox Trigger */}
-      <div
-        class="absolute bottom-4 right-4 flex h-10 w-10 cursor-pointer items-center justify-center border border-line bg-white text-navy shadow-sm transition hover:bg-navy hover:text-white js-lightbox-trigger"
-        data-full-img={hero.image || "/images/Banner-T7.webp"}
-        data-title={hero.title}
-        data-spec={hero.eyebrow}
-        role="button"
-        tabindex="0"
-        aria-label={`View full image: ${hero.title}`}
-      >
-        <svg
-          class="h-4 w-4"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-        </svg>
-      </div>
-    </div>
+  {/* Image Lightbox Trigger */}
+  <div
+    class="js-lightbox-trigger absolute bottom-4 right-4 flex h-10 w-10 cursor-pointer items-center justify-center border border-line bg-white text-navy shadow-sm transition hover:bg-navy hover:text-white"
+    data-full-img={hero.image || "/images/Banner-T7.webp"}
+    data-title={hero.title}
+    data-spec={hero.eyebrow}
+    role="button"
+    tabindex="0"
+    aria-label={`View full image: ${hero.title}`}
+  >
+    <svg
+      class="h-4 w-4"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+    </svg>
+  </div>
+</div>
 
   </div>
 </section>

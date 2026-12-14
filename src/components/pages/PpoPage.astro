@@ -74,10 +74,11 @@ const recentCases = home.cases?.items || [];
       )}
 
       {/* Hero Actions */}
-      <div class="mt-8 flex flex-wrap items-stretch gap-4">
+      
+<div class="mt-8 grid w-full max-w-xl grid-cols-2 gap-4">
   <a
     href={getLocalizedPath('/contact/', lang)}
-    class="inline-flex min-h-12 items-center justify-center bg-navy px-7 py-3 text-sm font-semibold leading-5 !text-white transition hover:bg-ink"
+    class="flex min-h-12 w-full items-center justify-center whitespace-nowrap bg-navy px-3 py-3 text-center text-sm font-semibold leading-5 !text-white transition hover:bg-ink"
   >
     {hero.button_quote_text || (
       lang === 'id'
@@ -92,7 +93,7 @@ const recentCases = home.cases?.items || [];
     href={hero.catalog_pdf || '/documents/PPO-Fiber-Raceway-Catalog.pdf'}
     target="_blank"
     rel="noopener noreferrer"
-    class="inline-flex min-h-12 items-center justify-center gap-2 border border-navy px-7 py-3 text-sm font-semibold leading-5 text-navy transition hover:bg-navy hover:!text-white"
+    class="flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap border border-navy px-3 py-3 text-center text-sm font-semibold leading-5 text-navy transition hover:bg-navy hover:!text-white"
   >
     <svg
       class="h-4 w-4 shrink-0"
@@ -119,9 +120,6 @@ const recentCases = home.cases?.items || [];
     </span>
   </a>
 </div>
-</div>
-
-    
 
 {/* Hero Image */}
 <div class="relative flex items-center justify-center">

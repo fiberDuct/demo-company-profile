@@ -74,52 +74,52 @@ const recentCases = home.cases?.items || [];
       )}
 
       {/* Hero Actions */}
-      <div class="mt-8 flex flex-wrap gap-4">
-        <a
-          href={getLocalizedPath('/contact/', lang)}
-          class="inline-flex items-center bg-navy px-7 py-3.5 text-sm font-semibold !text-white transition hover:bg-ink"
-        >
-          {hero.button_quote_text || (
-            lang === 'id'
-              ? 'Minta Penawaran'
-              : lang === 'ko'
-                ? '견적 문의하기'
-                : 'Get a Quote'
-          )}
-        </a>
+      <div class="mt-8 flex flex-wrap items-stretch gap-4">
+  <a
+    href={getLocalizedPath('/contact/', lang)}
+    class="inline-flex min-h-12 items-center justify-center bg-navy px-7 py-3 text-sm font-semibold leading-5 !text-white transition hover:bg-ink"
+  >
+    {hero.button_quote_text || (
+      lang === 'id'
+        ? 'Minta Penawaran'
+        : lang === 'ko'
+          ? '견적 문의하기'
+          : 'Get a Quote'
+    )}
+  </a>
 
-        <a
-          href={hero.catalog_pdf || '/documents/PPO-Fiber-Raceway-Catalog.pdf'}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 border border-navy px-7 py-3.5 text-sm font-semibold text-navy transition hover:bg-navy hover:!text-white"
-        >
-          <svg
-            class="h-4 w-4"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-            <polyline points="7 10 12 15 17 10" />
-            <line x1="12" y1="15" x2="12" y2="3" />
-          </svg>
+  <a
+    href={hero.catalog_pdf || '/documents/PPO-Fiber-Raceway-Catalog.pdf'}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="inline-flex min-h-12 items-center justify-center gap-2 border border-navy px-7 py-3 text-sm font-semibold leading-5 text-navy transition hover:bg-navy hover:!text-white"
+  >
+    <svg
+      class="h-4 w-4 shrink-0"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" y1="15" x2="12" y2="3" />
+    </svg>
 
-          <span>
-            {hero.button_catalog_text || (
-              lang === 'id'
-                ? 'Unduh Katalog'
-                : lang === 'ko'
-                  ? '카탈로그 다운로드'
-                  : 'Download Catalog'
-            )}
-          </span>
-        </a>
-      </div>
-    </div>
+    <span>
+      {hero.button_catalog_text || (
+        lang === 'id'
+          ? 'Unduh Katalog'
+          : lang === 'ko'
+            ? '카탈로그 다운로드'
+            : 'Download Catalog'
+      )}
+    </span>
+  </a>
+</div>
+</div>
 
     
 

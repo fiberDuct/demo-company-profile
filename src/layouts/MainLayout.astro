@@ -73,286 +73,245 @@ const openingHoursLines: string[] | undefined = openingHoursText
 <body class="bg-white text-ink antialiased">
 <header class="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
   <div class="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-10">
-    <a href={homeUrl} class="brand" aria-label="Fiber Duct Home">
+
+    <!-- Logo -->
+    <a
+      href={homeUrl}
+      class="flex items-center"
+      aria-label="FIBER DUCT home"
+    >
       {header.logo_image ? (
         <img
-          class="logo-image"
           src={header.logo_image}
-          alt={header.logo_text || "FIBER DUCT"}
+          alt={header.logo_text || "FIBER DUCT — Connecting a Brighter Future"}
+          class="h-auto w-[220px] object-contain sm:w-[255px]"
           loading="eager"
           decoding="async"
         />
       ) : (
-        header.logo_text || "FIBER DUCT"
+        <span class="text-3xl font-extrabold italic tracking-tight text-navy">
+          FIBER<span class="text-gold">DUCT</span>
+        </span>
       )}
     </a>
 
-    <nav class="hidden items-center gap-7 text-[13px] font-semibold text-ink xl:flex" aria-label="Main navigation">
-      <a href="/" class="text-navy">Home</a>
-      <a href="/about/" class="transition hover:text-navy">About</a>
-      <a href="/ppo/" class="transition hover:text-navy">PPO</a>
-      <a href="/pc-abs/" class="transition hover:text-navy">PC-ABS</a>
-      <a href="/blog/" class="transition hover:text-navy">Blog</a>
-    </nav>
+    <!-- Desktop Navigation -->
+    <nav
+      class="hidden items-center gap-7 text-[13px] font-semibold text-ink xl:flex"
+      aria-label="Main navigation"
+    >
+      {header.navigation.map((item) => {
+        const itemPath = getLocalizedPath(item.url, lang);
 
-    <a href="/contact/" class="hidden items-center gap-3 bg-navy px-5 py-3.5 text-xs font-bold text-white transition hover:bg-ink xl:inline-flex">
-      Request a Quote <span aria-hidden="true">↗</span>
-    </a>
+        const normCurrent = currentPath.endsWith("/")
+          ? currentPath
+          : `${currentPath}/`;
 
-    <button id="menuBtn" class="border border-line p-3 xl:hidden" aria-label="Toggle navigation" aria-expanded="false">
-      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-  <nav id="mobileMenu" class="hidden border-t border-line bg-white px-5 py-5 xl:hidden" aria-label="Mobile navigation">
-    <div class="flex flex-col gap-4 text-sm font-semibold">
-      <a href="/" class="text-navy">Home</a><a href="/about/">About</a><a href="/ppo/">PPO</a><a href="/pc-abs/">PC-ABS</a><a href="/blog/">Blog</a>
-      <a href="/contact/" class="mt-2 inline-flex w-fit bg-navy px-5 py-3 text-white">Request a Quote →</a>
-    </div>
-  </nav>
-</header>
-    <div class="site-header-wrapper" id="site-header-wrapper">
+        const normItem = itemPath.endsWith("/")
+          ? itemPath
+          : `${itemPath}/`;
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a href={homeUrl} class="brand" aria-label="Fiber Duct Home">
-      {header.logo_image ? (
-        <img
-          class="logo-image"
-          src={header.logo_image}
-          alt={header.logo_text || "FIBER DUCT"}
-          loading="eager"
-          decoding="async"
-        />
-      ) : (
-        header.logo_text || "FIBER DUCT"
-      )}
-    </a>
+        const isHome =
+          normItem === "/" ||
+          normItem === "/id/" ||
+          normItem === "/ko/";
 
-    <nav class="main-nav" aria-label="Primary">
-      <ul class="nav-list">
-        {header.navigation.map((item) => {
-          const itemPath = getLocalizedPath(item.url, lang);
-          const normCurrent = currentPath.endsWith("/")
-            ? currentPath
-            : `${currentPath}/`;
-          const normItem = itemPath.endsWith("/")
-            ? itemPath
-            : `${itemPath}/`;
+        const isActive = isHome
+          ? normCurrent === normItem
+          : normCurrent === normItem ||
+            normCurrent.startsWith(normItem);
 
-          const isHome =
-            normItem === "/" ||
-            normItem === "/id/" ||
-            normItem === "/ko/";
-
-          const isActive = isHome
-            ? normCurrent === normItem
-            : normCurrent === normItem ||
-              normCurrent.startsWith(normItem);
-
-          return (
-            <li class="nav-item">
-              <a
-                class:list={["nav-link", { "is-active": isActive }]}
-                href={itemPath}
-                aria-current={isActive ? "page" : undefined}
-              >
-                {item.label}
-              </a>
-            </li>
-          );
-        })}
-
-        <li class="nav-item">
+        return (
           <a
-            class="nav-link header-search"
-            href={searchUrl}
-            aria-label={topbar.search_label || "Search"}
+            href={itemPath}
+            class:list={[
+              "transition hover:text-navy",
+              { "text-navy": isActive }
+            ]}
+            aria-current={isActive ? "page" : undefined}
           >
-            <span aria-hidden="true">&#8981;</span>
-            <span>{topbar.search_label || "Search"}</span>
+            {item.label}
           </a>
-        </li>
+        );
+      })}
 
-        <li class="nav-item has-drop">
-          <button
-            type="button"
-            class="nav-link lang-button"
-            aria-label="Change language"
-            aria-expanded="false"
-            aria-haspopup="true"
-            id="lang-menu-button"
-          >
-            <svg class="lang-globe-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="2" y1="12" x2="22" y2="12"></line>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
-            </svg>
-            <span class="lang-current">{lang.toUpperCase()}</span>
-            <span class="caret" aria-hidden="true"></span>
-          </button>
-
-          <ul class="dropdown" role="menu" aria-labelledby="lang-menu-button">
-            <li>
-              <a
-                href={getLocalizedPath(currentPath, "en")}
-                class={lang === "en" ? "is-active" : undefined}
-                role="menuitem"
-                data-lang="en"
-              >
-                English
-              </a>
-            </li>
-            <li>
-              <a
-                href={getLocalizedPath(currentPath, "id")}
-                class={lang === "id" ? "is-active" : undefined}
-                role="menuitem"
-                data-lang="id"
-              >
-                Bahasa Indonesia
-              </a>
-            </li>
-            <li>
-              <a
-                href={getLocalizedPath(currentPath, "ko")}
-                class={lang === "ko" ? "is-active" : undefined}
-                role="menuitem"
-                data-lang="ko"
-              >
-                한국어
-              </a>
-            </li>
-          </ul>
-        </li>
-      </ul>
-
-      <a class="nav-cta" href={contactUrl}>
-        {contactTextDesktop}
+      <!-- Search -->
+      <a
+        href={searchUrl}
+        class="flex items-center gap-2 transition hover:text-navy"
+        aria-label={topbar.search_label || "Search"}
+      >
+        <span aria-hidden="true">⌕</span>
+        <span>{topbar.search_label || "Search"}</span>
       </a>
-    </nav>
- <!-- MOBILE HEADER ACTIONS -->
-<div class="mobile-header-actions">
 
-  <!-- LANGUAGE SWITCHER -->
-  <div class="nav-item has-drop mobile-lang-switcher">
+      <!-- Language Dropdown -->
+      <div class="relative" id="languageMenu">
+        <button
+          type="button"
+          id="lang-menu-button"
+          class="flex items-center gap-2 transition hover:text-navy"
+          aria-label="Change language"
+          aria-expanded="false"
+          aria-haspopup="true"
+        >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
+          </svg>
+
+          <span>{lang.toUpperCase()}</span>
+          <span class="text-[10px]">▼</span>
+        </button>
+
+        <ul
+          id="languageDropdown"
+          class="absolute right-0 top-full mt-4 hidden min-w-[180px] border border-line bg-white py-2 shadow-lg"
+          role="menu"
+          aria-labelledby="lang-menu-button"
+        >
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "en")}
+              class:list={[
+                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
+                { "bg-ice text-navy": lang === "en" }
+              ]}
+              role="menuitem"
+              data-lang="en"
+            >
+              English
+            </a>
+          </li>
+
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "id")}
+              class:list={[
+                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
+                { "bg-ice text-navy": lang === "id" }
+              ]}
+              role="menuitem"
+              data-lang="id"
+            >
+              Bahasa Indonesia
+            </a>
+          </li>
+
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "ko")}
+              class:list={[
+                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
+                { "bg-ice text-navy": lang === "ko" }
+              ]}
+              role="menuitem"
+              data-lang="ko"
+            >
+              한국어
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Desktop CTA -->
+    <a
+      href={contactUrl}
+      class="hidden items-center gap-3 bg-navy px-5 py-3.5 text-xs font-bold text-white transition hover:bg-ink xl:inline-flex"
+    >
+      {contactTextDesktop}
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- Mobile Menu Button -->
     <button
+      id="menuBtn"
       type="button"
-      class="nav-link lang-button mobile-lang-button"
-      aria-label="Change language"
+      class="border border-line p-3 transition hover:border-navy xl:hidden"
+      aria-label="Toggle navigation"
       aria-expanded="false"
-      aria-haspopup="true"
-      id="mobile-lang-menu-button"
+      aria-controls="mobileMenu"
     >
       <svg
-        class="lang-globe-icon"
-        width="15"
-        height="15"
+        class="h-5 w-5"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        stroke-width="1.8"
         aria-hidden="true"
       >
-        <circle cx="12" cy="12" r="10"></circle>
-        <line x1="2" y1="12" x2="22" y2="12"></line>
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1-4 10"></path>
+        <path
+          stroke-linecap="round"
+          d="M4 7h16M4 12h16M4 17h16"
+        />
       </svg>
-
-      <span class="lang-current">{lang.toUpperCase()}</span>
-      <span class="caret" aria-hidden="true"></span>
     </button>
 
-    <ul
-      class="dropdown mobile-lang-dropdown"
-      role="menu"
-      aria-labelledby="mobile-lang-menu-button"
-    >
-      <li>
-        <a
-          href={getLocalizedPath(currentPath, "en")}
-          class={lang === "en" ? "is-active" : undefined}
-          role="menuitem"
-        >
-          English
-        </a>
-      </li>
-
-      <li>
-        <a
-          href={getLocalizedPath(currentPath, "id")}
-          class={lang === "id" ? "is-active" : undefined}
-          role="menuitem"
-        >
-          Bahasa Indonesia
-        </a>
-      </li>
-
-      <li>
-        <a
-          href={getLocalizedPath(currentPath, "ko")}
-          class={lang === "ko" ? "is-active" : undefined}
-          role="menuitem"
-        >
-          한국어
-        </a>
-      </li>
-    </ul>
   </div>
 
-  <!-- MOBILE QUOTE BUTTON -->
-  <a
-    class="nav-cta mobile-header-cta"
-    href={contactUrl}
+  <!-- Mobile Navigation -->
+  <nav
+    id="mobileMenu"
+    class="hidden border-t border-line bg-white px-5 py-5 xl:hidden"
+    aria-label="Mobile navigation"
   >
-    {contactTextMobile}
-  </a>
+    <div class="flex flex-col gap-4 text-sm font-semibold">
 
-</div>
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      type="button"
-      aria-label="Open menu"
-      aria-expanded="false"
-      aria-controls="mobileNav"
-    >
-      <span class="bar"></span>
-      <span class="bar"></span>
-      <span class="bar"></span>
-    </button>
-  </div>
-</header>
+      {header.navigation.map((item) => {
+        const itemPath = getLocalizedPath(item.url, lang);
 
-<nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
-  <ul>
-    {header.navigation.map((item) => {
-      const itemPath = getLocalizedPath(item.url, lang);
-
-      return (
-        <li>
-          <a class="m-link" href={itemPath}>
+        return (
+          <a
+            href={itemPath}
+            class="transition hover:text-navy"
+          >
             {item.label}
           </a>
-        </li>
-      );
-    })}
+        );
+      })}
 
-    <li>
-      <a class="m-link" href={searchUrl}>
+      <a
+        href={searchUrl}
+        class="transition hover:text-navy"
+      >
         {topbar.search_label || "Search"}
       </a>
-    </li>
 
-    <li>
-      <a class="m-link" href={contactUrl}>
+      <!-- Mobile Language -->
+      <div class="flex gap-5 border-t border-line pt-4 text-xs">
+        <a href={getLocalizedPath(currentPath, "en")} class={lang === "en" ? "text-navy font-bold" : "text-muted"}>
+          EN
+        </a>
+        <a href={getLocalizedPath(currentPath, "id")} class={lang === "id" ? "text-navy font-bold" : "text-muted"}>
+          ID
+        </a>
+        <a href={getLocalizedPath(currentPath, "ko")} class={lang === "ko" ? "text-navy font-bold" : "text-muted"}>
+          KO
+        </a>
+      </div>
+
+      <a
+        href={contactUrl}
+        class="mt-2 inline-flex w-fit items-center gap-3 bg-navy px-5 py-3 text-xs font-bold text-white transition hover:bg-ink"
+      >
         {contactTextMobile}
+        <span aria-hidden="true">↗</span>
       </a>
-    </li>
-  </ul>
-</nav>
-</div>
+    </div>
+  </nav>
+</header>
 
   <main>
     <slot />

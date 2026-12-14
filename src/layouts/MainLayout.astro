@@ -52,6 +52,21 @@ const openingHoursLines: string[] | undefined = openingHoursText
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
+<style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .editorial { font-family: 'Cormorant Garamond', serif; }
+    .eyebrow { letter-spacing: .2em; }
+    .hero-grid {
+      background-image: linear-gradient(rgba(1,38,105,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(1,38,105,.045) 1px, transparent 1px);
+      background-size: 42px 42px;
+    }
+    .image-frame { background: linear-gradient(145deg,#f4f9fc,#e4f1f8); }
+    .product-card { transition: transform .25s ease, box-shadow .25s ease; }
+    .product-card:hover { transform: translateY(-5px); box-shadow: 0 18px 35px rgba(1,38,105,.09); }
+    .arrow-link svg { transition: transform .2s ease; }
+    .arrow-link:hover svg { transform: translateX(4px); }
+  </style>
     <title>{title}</title>
   </head>
 

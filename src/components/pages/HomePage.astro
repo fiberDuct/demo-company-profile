@@ -820,43 +820,47 @@ const faqItems = home.faq?.items || [];
   </section>
 )}
 
-  {home.resources && (
-  <div class="band band-featured cert-showcase" id="certificates">
-    <div class="container">
+  
+{/* CERTIFICATES & RESOURCES */}
+{home.resources && (
+  <section id="certificates" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
 
-      <div class="section-head reveal visible">
-        <div>
-          <span class="eyebrow">
-            {home.resources.eyebrow}
-          </span>
+      {/* SECTION HEADING */}
+      <div class="mb-10 max-w-3xl sm:mb-14">
+        <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+          <span class="h-px w-9 bg-navy"></span>
+          {home.resources.eyebrow}
+        </span>
 
-          <h2 class="editorial-title section-title">
-            {home.resources.title}
-          </h2>
+        <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+          {home.resources.title}
+        </h2>
 
-          {home.resources.subtitle && (
-            <p class="lede" style="margin-top: 20px;">
-              {home.resources.subtitle}
-            </p>
-          )}
+        {home.resources.subtitle && (
+          <p class="mt-6 max-w-2xl text-base leading-7 text-muted">
+            {home.resources.subtitle}
+          </p>
+        )}
 
-          {home.resources.description && (
-            <p class="lede" style="margin-top: 12px;">
-              {home.resources.description}
-            </p>
-          )}
-        </div>
+        {home.resources.description && (
+          <p class="mt-3 max-w-2xl text-sm leading-7 text-muted">
+            {home.resources.description}
+          </p>
+        )}
       </div>
 
-      <CertificatesGrid
-        lang={lang}
-        class="cert-showcase-grid"
-      />
+      {/* CERTIFICATES GRID */}
+      <div class="cert-showcase-grid">
+        <CertificatesGrid
+          lang={lang}
+          class="cert-showcase-grid"
+        />
+      </div>
 
     </div>
-  </div>
+  </section>
 )}
-
   
 {/* FAQ */}
 {faqItems.length > 0 && (

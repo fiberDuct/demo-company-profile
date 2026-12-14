@@ -16,9 +16,7 @@ const home = getHomeSettings(lang);
 
 const {
   meta,
-  hero,
-  stats,
-  history,
+  atelier,
   manufacturing_support,
   materials,
   team,
@@ -49,105 +47,10 @@ const caseStudies = home.cases?.items || [];
           </a>
         </div>
       </div>
-      <div class="frame reveal"><img src="images/lumen-ph.jpg" alt="Pencil drawings of chair profiles pinned to a white wall" loading="lazy"></div>
+      <div class="frame reveal"><img src="images/banner-scaled-45.webp" alt="Pencil drawings of chair profiles pinned to a white wall" loading="lazy"></div>
     </div>
   </div>
 </section>
-
-  <!-- Hero Section with Factory Background -->
-  <section class="about-hero">
-    <div class="about-hero-bg">
-      <img
-        src={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
-        alt={hero.image_alt || hero.title}
-        loading="eager"
-        decoding="async"
-      />
-      <div class="about-hero-overlay"></div>
-    </div>
-
-    <div class="about-hero-inner">
-      <div class="about-hero-content">
-        <p class="eyebrow">{hero.eyebrow}</p>
-        <h1>{hero.title}</h1>
-        <p>{hero.description}</p>
-        <div class="about-hero-actions">
-          <a class="button button-primary" href={hero.button_link || '#facilities'}>
-            {hero.button_text}
-          </a>
-          <a class="button button-outline-light" href={getLocalizedPath('/contact/', lang)}>
-            {hero.secondary_button_text || (lang === 'id' ? 'Hubungi Pabrik' : lang === 'ko' ? '공장 문의하기' : 'Contact Factory')}
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <div
-      class="about-hero-badge js-lightbox-trigger"
-      data-full-img={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
-      data-title="Zhongliang Suzhou Manufacturing Campus"
-      data-spec="20,000+ m² Production Facility"
-      role="button"
-      tabindex="0"
-      aria-label={`View full image: ${hero.title}`}
-    >
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
-      </svg>
-      <span>{hero.badge_text || (lang === 'id' ? 'Lihat Foto Pabrik' : lang === 'ko' ? '공장 전경 보기' : 'View Campus Photo')}</span>
-    </div>
-  </section>
-
-  <!-- Key Manufacturing Stats -->
-  {stats && (
-    <section class="about-stats-section">
-      <div class="about-stats-grid">
-        {stats.map((stat: any) => (
-          <div class="about-stat-card">
-            <span class="about-stat-value">{stat.value}</span>
-            <span class="about-stat-label">{stat.label}</span>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
-
-  <!-- History Section -->
-  {history && (
-    <section class="section about-history-section" id="company-history">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{history.eyebrow}</p>
-        <h2>{history.title}</h2>
-      </div>
-
-      <div class="history-module">
-        <div class="timeline-grid">
-          {history.items.map((item: any, idx: number) => {
-            const isLast = idx === history.items.length - 1;
-            return (
-              <div class="timeline-item">
-                <div class="timeline-left">
-                  <span class="timeline-year">{item.year}</span>
-                </div>
-                <div class="timeline-dot-wrapper">
-                  <div class="timeline-dot"></div>
-                  {!isLast && <div class="timeline-line"></div>}
-                </div>
-                <div class="timeline-right">
-                  <h3>{item.title}</h3>
-                  <p>
-                    <span class="key-stat">{item.key_stat}</span>
-                    <br />
-                    <span class="achievement">{item.description}</span>
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  )}
 
   <!-- Manufacturing Support for Project and Repeat Orders -->
   {manufacturing_support && (

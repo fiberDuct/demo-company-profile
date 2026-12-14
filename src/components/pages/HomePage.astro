@@ -624,60 +624,85 @@ const faqItems = home.faq?.items || [];
   </div>
 </section>
 
-  {caseStudies.length > 0 && (
-  <div class="band band-featured" id="cases">
-    <div class="container">
+  
+{/* CASE STUDIES */}
+{caseStudies.length > 0 && (
+  <section id="cases" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
 
-      <div class="section-head reveal visible">
-        <div>
-          <span class="eyebrow">{home.cases.eyebrow}</span>
+      {/* SECTION HEADING */}
+      <div class="mb-10 max-w-3xl sm:mb-12">
+        <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+          <span class="h-px w-9 bg-navy"></span>
+          {home.cases.eyebrow}
+        </span>
 
-          <h2 class="editorial-title section-title">
-            {home.cases.title}
-          </h2>
+        <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+          {home.cases.title}
+        </h2>
 
-          {home.cases.description && (
-            <p class="lede" style="margin-top: 20px;">
-              {home.cases.description}
-            </p>
-          )}
-        </div>
+        {home.cases.description && (
+          <p class="mt-6 max-w-2xl text-sm leading-7 text-muted sm:text-base sm:leading-8">
+            {home.cases.description}
+          </p>
+        )}
       </div>
 
-      <div class="product-grid">
+      {/* CASE STUDIES GRID */}
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
         {caseStudies.map((item) => (
           <article
-            class="product-card reveal visible js-lightbox-trigger"
+            class="js-lightbox-trigger group min-w-0 cursor-pointer"
             data-full-img={item.image}
             data-title={item.title}
             data-spec={`${item.location} • ${item.category}`}
             role="button"
             tabindex="0"
             aria-label={`View case: ${item.title}`}
-            style="cursor: pointer;"
           >
-            <div class="frame">
+            {/* CASE IMAGE */}
+            <div class="relative overflow-hidden border border-line bg-white">
               <img
                 src={item.image}
                 alt={item.title}
                 loading="lazy"
                 decoding="async"
+                class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-[1.04]"
               />
+
+              <span
+                class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100"
+                aria-hidden="true"
+              >
+                ↗
+              </span>
             </div>
 
-            <div class="product-info">
-              <div>
-                <p class="product-cat">
-                  {item.category} · {item.location}
-                </p>
+            {/* CASE INFORMATION */}
+            <div class="border-b border-line py-5">
+              <p class="mb-3 text-[10px] font-bold uppercase tracking-[.16em] text-navy sm:text-xs">
+                {item.category}
+                <span class="mx-2 text-muted">·</span>
+                <span class="text-muted">{item.location}</span>
+              </p>
 
-                <h3 class="product-name">
-                  {item.title}
-                </h3>
+              <div class="flex items-start justify-between gap-4">
+                <div class="min-w-0">
+                  <h3 class="text-lg font-bold leading-snug text-ink transition-colors duration-300 group-hover:text-navy sm:text-xl">
+                    {item.title}
+                  </h3>
 
-                <p style="margin-top: 10px;">
-                  {item.description}
-                </p>
+                  <p class="mt-3 text-sm leading-7 text-muted">
+                    {item.description}
+                  </p>
+                </div>
+
+                <span
+                  class="mt-1 shrink-0 text-lg text-muted transition-transform duration-300 group-hover:translate-x-1 group-hover:text-navy"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
               </div>
             </div>
           </article>
@@ -685,93 +710,104 @@ const faqItems = home.faq?.items || [];
       </div>
 
     </div>
-  </div>
+  </section>
 )}
 
+
+{/* TESTIMONIALS */}
 {testimonials.length > 0 && (
-  <section class="section" id="testimonials">
-    <div class="container">
+  <section id="testimonials" class="bg-white py-16 md:py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
 
-      <!-- SECTION HEADING -->
-      <div class="section-head reveal visible">
-        <div>
-          <span class="eyebrow">
-            {home.testimonials.eyebrow}
-          </span>
+      {/* SECTION HEADING */}
+      <div class="mb-10 max-w-2xl sm:mb-14">
+        <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+          <span class="h-px w-9 bg-navy"></span>
+          {home.testimonials.eyebrow}
+        </span>
 
-          <h2 class="editorial-title section-title">
-            {home.testimonials.title}
-          </h2>
-        </div>
+        <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+          {home.testimonials.title}
+        </h2>
       </div>
 
-      <!-- TESTIMONIAL CAROUSEL -->
+      {/* TESTIMONIAL CAROUSEL */}
       <div
-        class="testimonial-carousel"
+        class="testimonial-carousel relative"
         data-testimonial-carousel
         aria-label="Customer testimonials"
       >
 
-        <!-- LEFT ARROW -->
-        <button
-          type="button"
-          class="testimonial-arrow testimonial-prev"
-          data-testimonial-prev
-          aria-label="Previous testimonial"
-        >
-          &#8592;
-        </button>
-
-        <!-- SLIDER -->
+        {/* SLIDER */}
         <div
-          class="testimonial-viewport"
+          class="testimonial-viewport overflow-hidden"
           data-testimonial-slider
           aria-live="off"
         >
-          <div class="testimonial-track">
+          <div class="testimonial-track flex">
 
             {testimonials.map((t) => (
-              <article class="testimonial-card">
+              <article class="testimonial-card min-w-0">
+                <div class="testimonial-card-inner flex h-full flex-col border border-line bg-[#F5FAFD] p-6 sm:p-8 lg:p-10">
 
-                <div class="testimonial-card-inner">
+                  {/* STARS */}
                   <span
-                    class="testimonial-stars"
+                    class="testimonial-stars mb-6 text-sm tracking-[.2em] text-[#F4B900]"
                     aria-label="5 out of 5 stars"
                   >
                     ★★★★★
                   </span>
 
-                  <p class="testimonial-quote">
+                  {/* QUOTE */}
+                  <p class="testimonial-quote editorial flex-1 text-2xl leading-relaxed text-ink sm:text-3xl">
                     “{t.quote}”
                   </p>
 
-                  <div class="testimonial-author">
-                    <h3>{t.name}</h3>
-                    <p class="product-cat">{t.role}</p>
-                  </div>
-                </div>
+                  {/* AUTHOR */}
+                  <div class="testimonial-author mt-8 border-t border-line pt-5">
+                    <h3 class="text-sm font-bold text-ink sm:text-base">
+                      {t.name}
+                    </h3>
 
+                    <p class="product-cat mt-1 text-xs font-medium text-muted">
+                      {t.role}
+                    </p>
+                  </div>
+
+                </div>
               </article>
             ))}
 
           </div>
         </div>
 
-        <!-- RIGHT ARROW -->
-        <button
-          type="button"
-          class="testimonial-arrow testimonial-next"
-          data-testimonial-next
-          aria-label="Next testimonial"
-        >
-          &#8594;
-        </button>
+        {/* NAVIGATION ARROWS */}
+        <div class="mt-7 flex items-center justify-end gap-3">
 
+          <button
+            type="button"
+            class="testimonial-arrow testimonial-prev flex h-11 w-11 items-center justify-center border border-line bg-white text-lg text-ink transition hover:border-navy hover:bg-navy hover:!text-white"
+            data-testimonial-prev
+            aria-label="Previous testimonial"
+          >
+            &#8592;
+          </button>
+
+          <button
+            type="button"
+            class="testimonial-arrow testimonial-next flex h-11 w-11 items-center justify-center border border-line bg-white text-lg text-ink transition hover:border-navy hover:bg-navy hover:!text-white"
+            data-testimonial-next
+            aria-label="Next testimonial"
+          >
+            &#8594;
+          </button>
+
+        </div>
       </div>
 
-      <!-- SLIDER INDICATORS -->
+      {/* SLIDER INDICATORS */}
       <div
-        class="testimonial-pagination"
+        class="testimonial-pagination mt-6 flex items-center justify-center gap-2"
         data-testimonial-pagination
         aria-label="Choose testimonial position"
       ></div>
@@ -817,57 +853,73 @@ const faqItems = home.faq?.items || [];
   </div>
 )}
 
-  {faqItems.length > 0 && (
-  <section class="section" id="faq">
-    <div class="container split">
+  
+{/* FAQ */}
+{faqItems.length > 0 && (
+  <section id="faq" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20 lg:px-10">
 
-      <!-- FAQ HEADER -->
-      <div class="split-content reveal visible">
-        <span class="eyebrow">
+      {/* FAQ HEADER */}
+      <div class="max-w-xl">
+        <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+          <span class="h-px w-9 bg-navy"></span>
           {home.faq.eyebrow}
         </span>
 
-        <h2 class="editorial-title section-title">
+        <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
           {home.faq.title}
         </h2>
 
         {home.faq.subtitle && (
-          <p class="lede" style="margin-top: 24px;">
+          <p class="mt-6 text-sm leading-7 text-muted sm:text-base sm:leading-8">
             {home.faq.subtitle}
           </p>
         )}
 
-        <div style="margin-top: 40px;">
-          <p>
+        {/* CONTACT CTA */}
+        <div class="mt-9 border-t border-line pt-7 sm:mt-12">
+          <p class="text-sm leading-7 text-muted">
             {home.faq.contactNote || 'Still have questions?'}
           </p>
 
-          <div class="hero-actions">
-            <a href="/contact" class="btn btn-solid">
+          <div class="mt-5">
+            <a
+              href="/contact"
+              class="inline-flex items-center gap-3 bg-navy px-7 py-4 text-xs font-bold !text-white transition hover:bg-[#001D50] hover:!text-white"
+            >
               {home.faq.contactLabel || 'Contact our team'}
+              <span class="!text-white" aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
       </div>
 
-      <!-- FAQ LIST -->
-      <div class="reveal visible">
-        <ul class="provenance-list">
+      {/* FAQ LIST */}
+      <div class="min-w-0">
+        <ul class="border-t border-line">
           {faqItems.map((item, idx) => (
-            <li>
-              <span class="material-num">
+            <li class="flex gap-5 border-b border-line py-6 sm:gap-7 sm:py-7">
+              
+              {/* NUMBER */}
+              <span class="editorial shrink-0 pt-0.5 text-2xl leading-none text-navy/50 sm:text-3xl">
                 {String(idx + 1).padStart(2, '0')}
               </span>
 
-              <details open={idx === 0} style="flex: 1; min-width: 0;">
-                <summary style="cursor: pointer; font-weight: 600;">
-                  {item.question}
+              {/* QUESTION & ANSWER */}
+              <details open={idx === 0} class="group min-w-0 flex-1">
+                <summary class="flex cursor-pointer list-none items-start justify-between gap-5 text-base font-bold leading-snug text-ink marker:hidden transition-colors hover:text-navy sm:text-lg">
+                  <span>{item.question}</span>
+
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center border border-line text-base font-normal text-navy transition-transform duration-300 group-open:rotate-45">
+                    +
+                  </span>
                 </summary>
 
-                <p style="margin-top: 14px; color: var(--text-muted);">
+                <p class="mt-4 max-w-2xl pr-2 text-sm leading-7 text-muted sm:pr-8">
                   {item.answer}
                 </p>
               </details>
+
             </li>
           ))}
         </ul>

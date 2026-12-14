@@ -70,7 +70,46 @@ const openingHoursLines: string[] | undefined = openingHoursText
     <title>{title}</title>
   </head>
 
-  <body>
+<body class="bg-white text-ink antialiased">
+<header class="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
+  <div class="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-10">
+    <a href={homeUrl} class="brand" aria-label="Fiber Duct Home">
+      {header.logo_image ? (
+        <img
+          class="logo-image"
+          src={header.logo_image}
+          alt={header.logo_text || "FIBER DUCT"}
+          loading="eager"
+          decoding="async"
+        />
+      ) : (
+        header.logo_text || "FIBER DUCT"
+      )}
+    </a>
+
+    <nav class="hidden items-center gap-7 text-[13px] font-semibold text-ink xl:flex" aria-label="Main navigation">
+      <a href="/" class="text-navy">Home</a>
+      <a href="/about/" class="transition hover:text-navy">About</a>
+      <a href="/ppo/" class="transition hover:text-navy">PPO</a>
+      <a href="/pc-abs/" class="transition hover:text-navy">PC-ABS</a>
+      <a href="/blog/" class="transition hover:text-navy">Blog</a>
+    </nav>
+
+    <a href="/contact/" class="hidden items-center gap-3 bg-navy px-5 py-3.5 text-xs font-bold text-white transition hover:bg-ink xl:inline-flex">
+      Request a Quote <span aria-hidden="true">↗</span>
+    </a>
+
+    <button id="menuBtn" class="border border-line p-3 xl:hidden" aria-label="Toggle navigation" aria-expanded="false">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden border-t border-line bg-white px-5 py-5 xl:hidden" aria-label="Mobile navigation">
+    <div class="flex flex-col gap-4 text-sm font-semibold">
+      <a href="/" class="text-navy">Home</a><a href="/about/">About</a><a href="/ppo/">PPO</a><a href="/pc-abs/">PC-ABS</a><a href="/blog/">Blog</a>
+      <a href="/contact/" class="mt-2 inline-flex w-fit bg-navy px-5 py-3 text-white">Request a Quote →</a>
+    </div>
+  </nav>
+</header>
     <div class="site-header-wrapper" id="site-header-wrapper">
 
 <header class="site-header">

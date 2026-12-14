@@ -383,11 +383,15 @@ const openingHoursLines: string[] | undefined = openingHoursText
       </h2>
 
       <div class="space-y-1 text-sm leading-6 text-ink">
-        {addressLines.map((line, index) => (
-    <p class={index === addressLines.length - 1 ? "mt-5" : ""}>
-      {line}
-    </p>
-  ))}
+         {addressLines.map((line) => {
+    const isPlant = line.trim().toLowerCase().startsWith("plant");
+
+    return (
+      <p class={isPlant ? "pt-4" : ""}>
+        {line}
+      </p>
+    );
+  })}
       </div>
 
       <!-- Direct Contact -->

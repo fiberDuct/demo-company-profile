@@ -1,3 +1,106 @@
+@import "tailwindcss";
+
+/*
+ * FIBER DUCT — Global Design System
+ * Tailwind CSS v4
+ * Import this file once from the main Astro layout.
+ */
+
+@theme {
+  /* Brand colors */
+  --color-navy: #012669;
+  --color-ice: #E0F2FE;
+  --color-ink: #1B1B24;
+  --color-muted: #68717C;
+  --color-line: #D6E4EF;
+  --color-gold: #F4B900;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-editorial: "Cormorant Garamond", serif;
+}
+
+/* Google Fonts are loaded in the main Layout.astro <head>. */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background: #fff;
+    color: var(--color-ink);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Shared FIBER DUCT components */
+@layer components {
+  .editorial {
+    font-family: "Cormorant Garamond", serif;
+  }
+
+  .eyebrow {
+    letter-spacing: .2em;
+  }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(rgba(1, 38, 105, .045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(1, 38, 105, .045) 1px, transparent 1px);
+    background-size: 42px 42px;
+  }
+
+  .image-frame {
+    background: linear-gradient(145deg, #f4f9fc, #e4f1f8);
+  }
+
+  .product-card {
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(1, 38, 105, .09);
+  }
+
+  .arrow-link svg {
+    transition: transform .2s ease;
+  }
+
+  .arrow-link:hover svg {
+    transform: translateX(4px);
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
 
 /* ========================================
    1. GLOBAL & RESET

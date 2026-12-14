@@ -46,68 +46,109 @@ const faqItems = home.faq?.items || [];
   lang={lang}
 >
 
-<section class="page active" id="page-home" aria-label="Fiber Raceway Hero">
-  <div class="hero" id="hero-content">
-    <div class="container hero-grid">
+<!-- HERO SECTION -->
+<section class="hero-grid relative overflow-hidden bg-[#F5FAFD]">
+  <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 py-14 sm:px-6 md:py-20 lg:grid-cols-[.95fr_1.05fr] lg:gap-12 lg:px-10 lg:py-24">
 
-      <!-- HERO CONTENT -->
-      <div class="reveal visible">
-        <span class="eyebrow">
-          {home.hero.eyebrow}
-        </span>
+    <!-- HERO CONTENT -->
+    <div class="relative z-10">
 
-        <h1 class="editorial-title hero-title" style="margin-top:22px;">
-          {home.hero.title}
-        </h1>
+      <p class="eyebrow flex items-center gap-3 text-[10px] font-extrabold uppercase text-navy sm:text-xs">
+        <span class="h-px w-9 bg-navy"></span>
+        {home.hero.eyebrow}
+      </p>
 
-        <p class="lede hero-copy">
-          {home.hero.description}
-        </p>
+      <h1 class="editorial mt-6 max-w-2xl text-[48px] leading-[.95] text-ink sm:text-7xl lg:text-[82px]">
+        {home.hero.title}
+      </h1>
 
-        {heroFeatures.length > 0 && (
-          <div class="hero-feature-list">
-            {heroFeatures.map((feat) => (
-              <div class="hero-feature-item">
-                <span class="hero-feature-bullet" aria-hidden="true">
-                  ✓
-                </span>
+      <p class="mt-7 max-w-xl text-sm leading-7 text-muted sm:text-base">
+        {home.hero.description}
+      </p>
 
-                <div>
-                  <strong>{feat.title}:</strong>
-                  <span>{feat.desc}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
-
-        <div class="hero-actions">
-          <a href={primaryHeroUrl} class="btn btn-solid">
-            {home.hero.primaryButtonText}
-          </a>
-
-          <a href={secondaryHeroUrl} class="btn">
-            {home.hero.secondaryButtonText}
-          </a>
+      <!-- HERO FEATURES -->
+      {heroFeatures.length > 0 && (
+        <div class="mt-8 grid gap-3 border-t border-line pt-5">
+          {heroFeatures.map((feat) => (
+            <div class="flex items-start gap-3 text-sm leading-6 text-muted">
+              <span class="mt-1 text-navy" aria-hidden="true">✓</span>
+              <p>
+                <strong class="font-semibold text-ink">{feat.title}:</strong>
+                {" "}{feat.desc}
+              </p>
+            </div>
+          ))}
         </div>
+      )}
+
+      <!-- HERO BUTTONS -->
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href={primaryHeroUrl}
+          class="inline-flex items-center gap-4 bg-navy px-6 py-4 text-xs font-bold text-white transition hover:bg-ink"
+        >
+          {home.hero.primaryButtonText}
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <a
+          href={secondaryHeroUrl}
+          class="inline-flex items-center gap-4 border border-ink/30 px-6 py-4 text-xs font-bold text-ink transition hover:border-navy hover:text-navy"
+        >
+          {home.hero.secondaryButtonText}
+          <span aria-hidden="true">→</span>
+        </a>
       </div>
 
-      <!-- HERO VISUAL -->
-      <div class="hero-visual reveal visible">
-        <div class="frame hero-img-main">
-          <img
-            src={heroBgImage}
-            alt="Fiber Duct fiber raceway and cable management solutions"
-            loading="eager"
-            decoding="async"
-          />
+      <!-- PRODUCT HIGHLIGHTS -->
+      <div class="mt-12 grid max-w-lg grid-cols-3 border-t border-line pt-5">
+        <div>
+          <p class="text-xl font-bold text-navy">PPO</p>
+          <p class="mt-1 text-[10px] text-muted sm:text-xs">Raceway Systems</p>
         </div>
-        <div class="frame hero-img-detail">
-          <img src="images/lumen-detail.jpg" alt="Close detail of joinery in pale oak" loading="lazy">
+
+        <div class="border-l border-line pl-4">
+          <p class="text-xl font-bold text-navy">PC+ABS</p>
+          <p class="mt-1 text-[10px] text-muted sm:text-xs">Material Solutions</p>
+        </div>
+
+        <div class="border-l border-line pl-4">
+          <p class="text-xl font-bold text-navy">Global</p>
+          <p class="mt-1 text-[10px] text-muted sm:text-xs">Project Support</p>
         </div>
       </div>
 
     </div>
+
+    <!-- HERO VISUAL -->
+    <div class="relative">
+
+      <div class="absolute -right-4 -top-4 h-28 w-28 border-r border-t border-gold sm:-right-6 sm:-top-6"></div>
+
+      <div class="image-frame relative overflow-hidden border border-line p-3 sm:p-5">
+        <img
+          src={heroBgImage}
+          alt="Fiber Duct fiber raceway and cable management solutions"
+          class="aspect-[1.18/1] w-full object-cover"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+
+      <!-- IMAGE CAPTION -->
+      <div class="absolute -bottom-5 left-0 bg-white px-5 py-4 shadow-lg sm:-left-5 sm:px-7">
+        <p class="eyebrow text-[9px] font-bold uppercase text-navy">
+          Engineered Cable Routing
+        </p>
+        <p class="editorial mt-1 text-2xl leading-none text-ink">
+          Connecting a Brighter Future
+        </p>
+      </div>
+
+      <div class="absolute -bottom-4 right-0 h-20 w-20 border-b border-r border-navy/30"></div>
+
+    </div>
+
   </div>
 </section>
 

@@ -33,14 +33,21 @@ const caseStudies = home.cases?.items || [];
 ---
 
 <MainLayout title={meta.title} description={meta.description} lang={lang}>
-<section class="page">
+<section class="page active">
 <div class="atelier-block">
     <div class="container split">
       <div class="split-content reveal">
-        <span class="eyebrow">Design Philosophy</span>
-        <h2 class="editorial-title">Subtract until it holds</h2>
-        <p class="lede">Every LUMEN // 80 piece begins as an over-drawn sketch. The work of the studio is removal: taking away line after line until only the structure that carries weight, light and use remains.</p>
-        <p class="lede" style="margin-top:16px;">We do not follow seasons. A chair drawn in 1984 still sits in the current catalogue because nothing about sitting has changed.</p>
+        <span class="eyebrow">{hero.eyebrow}</span>
+        <h1 class="editorial-title">{hero.title}</h1>
+        <p class="lede">{hero.description}</p>
+        <div class="about-hero-actions">
+          <a class="button button-primary" href={hero.button_link || '#facilities'}>
+            {hero.button_text}
+          </a>
+          <a class="button button-outline-light" href={getLocalizedPath('/contact/', lang)}>
+            {hero.secondary_button_text || (lang === 'id' ? 'Hubungi Pabrik' : lang === 'ko' ? '공장 문의하기' : 'Contact Factory')}
+          </a>
+        </div>
       </div>
       <div class="frame reveal"><img src="images/lumen-ph.jpg" alt="Pencil drawings of chair profiles pinned to a white wall" loading="lazy"></div>
     </div>

@@ -512,13 +512,14 @@ const faqItems = home.faq?.items || [];
   </section>
 )}
 
-  <!-- APPLICATIONS & SECTORS -->
-<section class="section" id="solutions">
-  <div class="container split">
+ 
+{/* APPLICATIONS & SECTORS */}
+<section id="solutions" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
+  <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-6 md:gap-12 lg:grid-cols-2 lg:gap-16 lg:px-10">
 
-    <!-- SOLUTIONS IMAGE -->
+    {/* SOLUTIONS IMAGE */}
     <div
-      class="frame reveal visible js-lightbox-trigger"
+      class="js-lightbox-trigger group relative min-w-0 cursor-pointer overflow-hidden border border-line bg-white"
       data-full-img={home.solutions.image}
       data-title={home.solutions.title}
       data-spec={home.solutions.eyebrow}
@@ -532,29 +533,44 @@ const faqItems = home.faq?.items || [];
           alt={home.solutions.title}
           loading="lazy"
           decoding="async"
+          class="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-[1.03] lg:aspect-[5/4]"
         />
       ) : (
-        <span>Solutions Visual</span>
+        <div class="flex aspect-[4/3] items-center justify-center bg-[#E0F2FE] lg:aspect-[5/4]">
+          <span class="editorial text-3xl text-navy">Solutions Visual</span>
+        </div>
       )}
+
+      <span
+        class="absolute bottom-5 right-5 flex h-11 w-11 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100"
+        aria-hidden="true"
+      >
+        ↗
+      </span>
     </div>
 
-    <!-- SOLUTIONS CONTENT -->
-    <div class="split-content reveal visible">
-      <span class="eyebrow">
+    {/* SOLUTIONS CONTENT */}
+    <div class="max-w-xl lg:py-8">
+      <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+        <span class="h-px w-9 bg-navy"></span>
         {home.solutions.eyebrow}
       </span>
 
-      <h2 class="editorial-title">
+      <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
         {home.solutions.title}
       </h2>
 
-      <p class="lede">
+      <p class="mt-6 max-w-lg text-sm leading-7 text-muted sm:text-base sm:leading-8">
         {home.solutions.description}
       </p>
 
-      <div class="hero-actions">
-        <a class="btn btn-solid" href={solutionsBtnUrl}>
+      <div class="mt-8">
+        <a
+          href={solutionsBtnUrl}
+          class="inline-flex items-center gap-3 bg-navy px-7 py-4 text-xs font-bold text-white transition hover:bg-[#001D50]"
+        >
           {home.solutions.buttonText}
+          <span aria-hidden="true">↗</span>
         </a>
       </div>
     </div>

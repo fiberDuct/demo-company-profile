@@ -415,24 +415,29 @@ const faqItems = home.faq?.items || [];
   </section>
 )}
 
-  <!-- ENGINEERING & CAD SPECS -->
-  {cadItems.length > 0 && (
-  <div class="band band-featured" id="cad-specs">
-    <div class="container">
+ 
+{/* ENGINEERING & CAD SPECS */}
+{cadItems.length > 0 && (
+  <section id="cad-specs" class="bg-white py-16 md:py-20 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
 
-      <!-- SECTION HEADING -->
-      <div class="section-head reveal visible">
-        <div>
-          <span class="eyebrow">
+      {/* SECTION HEADING */}
+      <div class="mb-8 flex flex-col gap-6 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
+        <div class="max-w-2xl">
+          <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
             {home.cad.eyebrow}
           </span>
 
-          <h2 class="editorial-title section-title">
+          <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
             {home.cad.title}
           </h2>
         </div>
 
-        <a class="text-link" href={contactUrl}>
+        <a
+          href={contactUrl}
+          class="group inline-flex w-fit shrink-0 items-center gap-3 border-b border-ink/30 pb-2 text-xs font-bold text-ink transition hover:border-navy hover:text-navy"
+        >
           {home.cad?.buttonText || (
             lang === 'id'
               ? 'Minta File CAD (2D/3D) ↗'
@@ -443,42 +448,60 @@ const faqItems = home.faq?.items || [];
         </a>
       </div>
 
-      <!-- SECTION DESCRIPTION -->
-      <p class="lede cad-section-desc">
+      {/* SECTION DESCRIPTION */}
+      <p class="mb-10 max-w-3xl text-sm leading-7 text-muted sm:mb-12 sm:text-base">
         {home.cad.description}
       </p>
 
-      <!-- CAD GRID -->
-      <div class="product-grid">
+      {/* CAD GRID */}
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
         {cadItems.map((cad) => (
           <article
-            class="product-card reveal visible js-lightbox-trigger"
+            class="js-lightbox-trigger group min-w-0 cursor-pointer"
             data-full-img={cad.image}
             data-title={cad.title}
             data-spec={cad.spec}
             tabindex="0"
             role="button"
             aria-label={`View full drawing: ${cad.title}`}
-            style="cursor: pointer;"
           >
-            <div class="frame">
+            {/* CAD IMAGE */}
+            <div class="relative overflow-hidden border border-line bg-[#F5FAFD]">
               <img
                 src={cad.image}
                 alt={cad.title}
                 loading="lazy"
                 decoding="async"
+                class="aspect-[4/3] w-full object-contain p-5 transition duration-500 group-hover:scale-[1.03] sm:p-7"
               />
+
+              <span
+                class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100"
+                aria-hidden="true"
+              >
+                ↗
+              </span>
             </div>
 
-            <div class="product-info">
-              <div>
-                <h3 class="product-name">
-                  {cad.title}
-                </h3>
+            {/* CAD INFORMATION */}
+            <div class="border-b border-line py-5">
+              <div class="flex items-start justify-between gap-4">
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold leading-snug text-ink transition-colors group-hover:text-navy sm:text-lg">
+                    {cad.title}
+                  </h3>
 
-                <p class="product-cat">
-                  {cad.spec}
-                </p>
+                  <p class="mt-2 text-sm leading-6 text-muted">
+                    {cad.spec}
+                  </p>
+                </div>
+
+                <span
+                  class="mt-1 shrink-0 text-lg text-muted transition-transform group-hover:translate-x-1 group-hover:text-navy"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
               </div>
             </div>
           </article>
@@ -486,7 +509,7 @@ const faqItems = home.faq?.items || [];
       </div>
 
     </div>
-  </div>
+  </section>
 )}
 
   <!-- APPLICATIONS & SECTORS -->

@@ -276,21 +276,34 @@ const caseStudies = home.cases?.items || [];
   </section>
 )}
 
-  <!-- Where our fiber raceway systems are used (Global Project Deployments) -->
-  {caseStudies.length > 0 && (
-    <section class="section about-cases-section" id="projects">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{cases?.eyebrow || (lang === 'id' ? 'PENYEBARAN PROYEK GLOBAL' : lang === 'ko' ? '글로벌 프로젝트 구축 실적' : 'GLOBAL PROJECT DEPLOYMENTS')}</p>
-        <h2>{cases?.title || (lang === 'id' ? 'Dipercaya oleh Operator Telekomunikasi & Data Center Dunia' : lang === 'ko' ? '세계 유수 통신사 및 데이터센터 공급 실적' : 'Trusted by Global Telecom Operators & Data Centers')}</h2>
+  
+{/* GLOBAL PROJECTS */}
+{caseStudies.length > 0 && (
+  <section class="bg-[#E0F2FE] py-14 lg:py-16" id="projects">
+    <div class="mx-auto grid max-w-7xl gap-7 px-5 lg:grid-cols-[.9fr_2.5fr] lg:items-center lg:px-10">
+
+      {/* SECTION INTRO */}
+      <div>
+        <p class="eyebrow text-[10px] font-bold uppercase text-navy">
+          {cases?.eyebrow || (lang === 'id' ? 'PENYEBARAN PROYEK GLOBAL' : lang === 'ko' ? '글로벌 프로젝트 구축 실적' : 'GLOBAL PROJECT DEPLOYMENTS')}
+        </p>
+
+        <h2 class="editorial mt-3 text-4xl font-semibold leading-[1.02]">
+          {cases?.title || (lang === 'id' ? 'Dipercaya oleh Operator Telekomunikasi & Data Center Dunia' : lang === 'ko' ? '세계 유수 통신사 및 데이터센터 공급 실적' : 'Trusted by Global Telecom Operators & Data Centers')}
+        </h2>
+
         {cases?.description && (
-          <p class="about-section-desc">{cases.description}</p>
+          <p class="mt-4 text-sm leading-6 text-muted">
+            {cases.description}
+          </p>
         )}
       </div>
 
-      <div class="about-cases-grid">
+      {/* PROJECT CARDS */}
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {caseStudies.map((item: any) => (
           <article
-            class="case-card js-lightbox-trigger"
+            class="js-lightbox-trigger group cursor-pointer overflow-hidden border border-line bg-white transition hover:border-navy"
             data-full-img={item.image}
             data-title={item.title}
             data-spec={`${item.location} • ${item.category}`}
@@ -298,41 +311,70 @@ const caseStudies = home.cases?.items || [];
             tabindex="0"
             aria-label={`View project: ${item.title}`}
           >
-            <div class="case-card-media">
+            <div class="overflow-hidden">
               <img
                 src={item.image}
                 alt={item.title}
+                class="h-32 w-full object-cover transition duration-500 group-hover:scale-105"
                 loading="lazy"
                 decoding="async"
               />
-              <span class="case-location-badge">{item.location}</span>
             </div>
-            <div class="case-card-body">
-              <p class="case-category">{item.category}</p>
-              <h3>{item.title}</h3>
-              <p class="case-desc">{item.description}</p>
+
+            <div class="p-3">
+              <p class="mb-1 text-[10px] font-bold uppercase tracking-wide text-navy">
+                {item.category}
+              </p>
+
+              <h3 class="text-xs font-bold leading-snug text-ink">
+                {item.title}
+              </h3>
+
+              <p class="mt-1 text-[11px] leading-5 text-muted">
+                {item.description}
+              </p>
+
+              <p class="mt-2 text-[11px] text-muted">
+                <span class="mr-1 text-navy">⌖</span>
+                {item.location}
+              </p>
             </div>
           </article>
         ))}
       </div>
-    </section>
-  )}
 
-  <!-- Our Manufacturing Capabilities (Swapped Title and Eyebrow) -->
-  {factoryStages.length > 0 && (
-    <section class="section about-facilities-section" id="facilities">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{facilities.eyebrow || 'TOUR OUR SUZHOU MANUFACTURING CAMPUS'}</p>
-        <h2>{facilities.title || 'Our Manufacturing Capabilities'}</h2>
+    </div>
+  </section>
+)}
+
+  
+{/* FACTORY */}
+{factoryStages.length > 0 && (
+  <section class="py-14 lg:py-16" id="facilities">
+    <div class="mx-auto grid max-w-7xl gap-7 px-5 lg:grid-cols-[.9fr_2.5fr] lg:items-center lg:px-10">
+
+      {/* SECTION CONTENT */}
+      <div>
+        <p class="eyebrow text-[10px] font-bold uppercase text-navy">
+          {facilities.eyebrow || 'TOUR OUR SUZHOU MANUFACTURING CAMPUS'}
+        </p>
+
+        <h2 class="editorial mt-3 text-4xl font-semibold leading-[1.02]">
+          {facilities.title || 'Our Manufacturing Capabilities'}
+        </h2>
+
         {facilities.description && (
-          <p class="about-section-desc">{facilities.description}</p>
+          <p class="mt-4 text-sm leading-6 text-muted">
+            {facilities.description}
+          </p>
         )}
       </div>
 
-      <div class="about-stages-grid">
+      {/* FACTORY GALLERY */}
+      <div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {factoryStages.map((stage: any) => (
           <div
-            class="stage-card js-lightbox-trigger"
+            class="js-lightbox-trigger group cursor-pointer overflow-hidden border border-line bg-slate-50"
             data-full-img={stage.image}
             data-title={stage.title}
             data-spec={stage.desc}
@@ -340,23 +382,20 @@ const caseStudies = home.cases?.items || [];
             tabindex="0"
             aria-label={`View stage: ${stage.title}`}
           >
-            <div class="stage-card-media">
-              <img
-                src={stage.image}
-                alt={stage.title}
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <div class="stage-card-body">
-              <h4>{stage.title}</h4>
-              <p>{stage.desc}</p>
-            </div>
+            <img
+              src={stage.image}
+              alt={stage.title}
+              class="h-36 w-full object-cover transition duration-500 group-hover:scale-105 sm:h-44"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         ))}
       </div>
-    </section>
-  )}
+
+    </div>
+  </section>
+)}
 
   <!-- Comprehensive Engineering Support -->
   {engineering_support && (

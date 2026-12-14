@@ -139,7 +139,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
       <!-- Search -->
       <a
         href={searchUrl}
-        class="flex items-center gap-2 font-sans text-[13px] leading-none font-semibold text-ink transition hover:text-navy"
+        class="flex items-center gap-2 !font-sans !text-[13px] !leading-none !font-semibold !text-ink transition hover:!text-navy"
         aria-label={topbar.search_label || "Search"}
       >
         <span aria-hidden="true">⌕</span>
@@ -151,7 +151,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
         <button
           type="button"
           id="lang-menu-button"
-          class="flex items-center gap-2 font-sans text-[13px] leading-none font-semibold text-ink transition hover:text-navy"
+          class="flex items-center gap-2 !font-sans !text-[13px] !leading-none !font-semibold !text-ink transition hover:!text-navy"
           aria-label="Change language"
           aria-expanded="false"
           aria-haspopup="true"
@@ -172,8 +172,8 @@ const openingHoursLines: string[] | undefined = openingHoursText
             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
           </svg>
 
-          <span>{lang.toUpperCase()}</span>
-          <span class="text-[10px]">▼</span>
+          <span class="!text-[13px] !leading-none">{lang.toUpperCase()}</span>
+          <span class="!text-[10px] !leading-none">▼</span>
         </button>
 
         <ul
@@ -283,10 +283,11 @@ const openingHoursLines: string[] | undefined = openingHoursText
 
       <a
         href={contactUrl}
-        class="mt-2 inline-flex w-fit items-center gap-3 bg-navy px-5 py-3 text-xs font-bold text-white transition hover:bg-ink"
+        class="mt-2 inline-flex w-fit items-center gap-3 bg-navy px-5 py-3 text-xs font-bold !text-white transition hover:bg-ink"
+  style="color: #ffffff;"
       >
-        {contactTextMobile}
-        <span aria-hidden="true">↗</span>
+        <span style="color: #ffffff;">{contactTextMobile}</span>
+  <span aria-hidden="true" style="color: #ffffff;">↗</span>
       </a>
 
     </div>

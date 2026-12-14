@@ -358,6 +358,39 @@ const openingHoursLines: string[] | undefined = openingHoursText
     <slot />
   </main>
 
+<!-- FOOTER -->
+<footer class="border-t border-line bg-white">
+  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-6 sm:grid-cols-2 lg:grid-cols-[1.2fr_.8fr_.9fr_1.25fr] lg:gap-12 lg:px-10 lg:py-16">
+    <div>
+      <a href="/" class="inline-block">
+        <img src="/images/fiberduct-logo.webp" alt="FIBER DUCT — Connecting a Brighter Future" class="h-auto w-full max-w-[310px] object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="hidden text-3xl font-extrabold italic tracking-tight text-navy">FIBER<span class="text-gold">DUCT</span></span>
+      </a>
+      <p class="mt-7 max-w-sm text-sm leading-6 text-muted">Leading manufacturer of engineered optical raceway channel solutions and halogen-free fiber routing systems designed for hyperscale data centers, telecom central offices, and mission-critical network facilities.</p>
+    </div>
+    <div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Solutions</h2>
+      <nav class="flex flex-col items-start gap-4 text-sm text-muted" aria-label="Footer navigation">
+        <a href="/" class="hover:text-navy">Home</a><a href="/about/" class="hover:text-navy">About</a><a href="/ppo/" class="hover:text-navy">PPO</a><a href="/pc-abs/" class="hover:text-navy">PC-ABS</a><a href="/blog/" class="hover:text-navy">Blog</a>
+      </nav>
+    </div>
+    <div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Opening Hours</h2>
+      <div class="space-y-1 text-sm leading-6 text-ink"><p>Monday – Friday:</p><p>08:00 AM – 11:00 AM</p><p>13:00 PM – 17:00 PM</p><p class="pt-1">Saturday – Sunday:</p><p>08:00 PM – 11:00 PM</p></div>
+    </div>
+    <div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Headquarters &amp; Plant</h2>
+      <div class="space-y-5 text-sm leading-6 text-ink">
+        <div><p class="mb-2">Headquarters &amp; plant</p><p>Headquarters : Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503, Desa/Kelurahan Kuningan Timur, Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta, Kode Pos: 12950</p></div>
+        <p>Plant : Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China</p>
+      </div>
+      <div class="mt-7"><h3 class="mb-5 text-xs font-bold uppercase tracking-[.22em] text-ink">Direct Contact</h3><div class="space-y-4 text-sm text-muted"><a href="mailto:sales@fiber-duct.com" class="block hover:text-navy">sales@fiber-duct.com</a><a href="tel:+6282130102358" class="block hover:text-navy">+62 821 3010 2358 (Robin)</a></div></div>
+    </div>
+  </div>
+  <div class="border-t border-line"><div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10"><p>© 2026 FIBER DUCT. All rights reserved.</p><p>Connecting a Brighter Future</p></div></div>
+</footer>
+
+
   <!-- ============ FOOTER ============ -->
 <footer class="site-footer">
   <div class="container">
@@ -434,30 +467,14 @@ const openingHoursLines: string[] | undefined = openingHoursText
 </footer>
 
   <script src="../scripts/lumen80.ts"></script>
-  <style is:global>
-    /* Header logo: keep its natural proportions and align it with the Lumen nav. */
-    .site-header .brand {
-      display: flex;
-      align-items: center;
-      flex: 0 0 auto;
-      line-height: 1;
-    }
-
-    .site-header .logo-image {
-      display: block;
-      width: auto;
-      height: auto;
-      max-width: 190px;
-      max-height: 130px;
-      object-fit: contain;
-    }
-
-    @media (max-width: 920px) {
-      .site-header .logo-image {
-        max-width: 160px;
-        max-height: 130px;
-      }
-    }
-  </style>
+  <script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const opening = mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    menuBtn.setAttribute('aria-expanded', String(opening));
+  });
+</script>
 </body>
 </html>

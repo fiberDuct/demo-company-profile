@@ -85,7 +85,7 @@ const faqItems = home.faq?.items || [];
       <div class="mt-8 flex flex-wrap gap-3">
         <a
           href={primaryHeroUrl}
-          class="inline-flex items-center gap-4 bg-navy px-6 py-4 text-xs font-bold text-white transition hover:bg-ink"
+          class="inline-flex items-center gap-4 bg-navy px-6 py-4 text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
         >
           {home.hero.primaryButtonText}
           <span aria-hidden="true">↗</span>
@@ -93,7 +93,7 @@ const faqItems = home.faq?.items || [];
 
         <a
           href={secondaryHeroUrl}
-          class="inline-flex items-center gap-4 border border-ink/30 px-6 py-4 text-xs font-bold text-ink transition hover:border-navy hover:text-navy"
+          class="inline-flex items-center gap-4 border border-ink/30 px-6 py-4 text-xs font-bold !text-ink transition hover:border-navy hover:!text-navy"
         >
           {home.hero.secondaryButtonText}
           <span aria-hidden="true">→</span>

@@ -358,74 +358,132 @@ const openingHoursLines: string[] | undefined = openingHoursText
     <slot />
   </main>
 
-<!-- FOOTER -->
+
+<!-- ============ FOOTER ============ -->
 <footer class="border-t border-line bg-white">
-  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-6 sm:grid-cols-2 lg:grid-cols-[1.2fr_.8fr_.9fr_1.25fr] lg:gap-12 lg:px-10 lg:py-16">
+  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.2fr_.8fr_.9fr_1.25fr] lg:gap-12 lg:px-10 lg:py-16">
+
+    <!-- Brand -->
     <div>
-      <a href={homeUrl} aria-label="Fiber Duct Home" class="inline-block" data-route="home">{header.logo_image ? (
-            <img
-              class="footer-logo-image"
-              src={header.logo_image}
-              alt={header.logo_text || "FIBER DUCT"}
-              loading="lazy"
-              decoding="async"
-            />
-          ) : (
-            header.logo_text
-          )}</a>
-      <p class="mt-7 max-w-sm text-sm leading-6 text-muted">{footer.description}</p>
+      <a href={homeUrl} aria-label="Fiber Duct Home" class="inline-block" data-route="home">
+        {header.logo_image ? (
+          <img
+            src={header.logo_image}
+            alt={header.logo_text || "FIBER DUCT"}
+            class="h-auto w-full max-w-[310px] object-contain"
+            loading="lazy"
+            decoding="async"
+          />
+        ) : (
+          <span class="text-3xl font-extrabold italic tracking-tight text-navy">
+            FIBER<span class="text-gold">DUCT</span>
+          </span>
+        )}
+      </a>
+
+      <p class="mt-7 max-w-sm text-sm leading-6 text-muted">
+        {footer.description}
+      </p>
     </div>
+
+    <!-- Solutions -->
     <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.quick_links_title}</h2>
-      <nav class="flex flex-col items-start gap-4 text-sm text-muted" aria-label="Footer navigation">
-         <ul aria-label="Footer navigation">
-          {header.navigation.map((item) => (
-            <li><a href={getLocalizedPath(item.url, lang)}>
-              {item.label.toUpperCase()}
-            </a></li>
-          ))}
-        </ul>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">
+        {footer.quick_links_title}
+      </h2>
+
+      <nav
+        class="flex flex-col items-start gap-4 text-sm text-muted"
+        aria-label="Footer navigation"
+      >
+        {header.navigation.map((item) => (
+          <a
+            href={getLocalizedPath(item.url, lang)}
+            class="transition-colors hover:text-navy"
+          >
+            {item.label}
+          </a>
+        ))}
       </nav>
     </div>
+
+    <!-- Opening Hours -->
     <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.opening_hours_title}</h2>
-      <div class="space-y-1 text-sm leading-6 text-ink">{openingHoursLines ? (
-          <p class="footer-detail">
-            {openingHoursLines.map((line, index) => (
-              <>
-                {index > 0 && <br />}
-                {line}
-              </>
-            ))}
-          </p>
-        ) : (
-          <>
-            <p class="footer-detail">
-              {footer.weekday_label}<br />
-              {footer.weekday_hours}
-            </p>
-            <p class="footer-detail">
-              {footer.weekend_label}<br />
-              {footer.weekend_hours}
-            </p>
-          </>
-        )}</div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">
+        {footer.opening_hours_title}
+      </h2>
+
+      {openingHoursLines ? (
+        <div class="space-y-1 text-sm leading-6 text-ink">
+          {openingHoursLines.map((line) => (
+            <p>{line}</p>
+          ))}
+        </div>
+      ) : (
+        <div class="space-y-5 text-sm leading-6 text-ink">
+          <div class="space-y-1">
+            <p>{footer.weekday_label}</p>
+            <p>{footer.weekday_hours}</p>
+          </div>
+
+          <div class="space-y-1">
+            <p>{footer.weekend_label}</p>
+            <p>{footer.weekend_hours}</p>
+          </div>
+        </div>
+      )}
     </div>
+
+    <!-- Headquarters & Contact -->
     <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.visit_title}</h2>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">
+        {footer.visit_title}
+      </h2>
+
       <div class="space-y-5 text-sm leading-6 text-ink">
-        <div><p class="mb-2">{addressLines.map((line, index) => (
-            <>
-              {index > 0 && <br />}
-              {line}
-            </>
-          ))}</p>
+        <div>
+          <p class="mb-2">Headquarters &amp; Plant</p>
+          {addressLines.map((line) => (
+            <p>{line}</p>
+          ))}
+        </div>
       </div>
-      <div class="mt-7"><h3 class="mb-5 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.contact_title}</h3><div class="space-y-4 text-sm text-muted"><a href="{`mailto:${topbar.email}`}>{topbar.email}" class="block hover:text-navy">sales@fiber-duct.com</a><a href="{phoneLink}>{topbar.phone}" class="block hover:text-navy">+62 821 3010 2358 (Robin)</a></div></div>
+
+      <div class="mt-7">
+        <h3 class="mb-5 text-xs font-bold uppercase tracking-[.22em] text-ink">
+          {footer.contact_title}
+        </h3>
+
+        <div class="space-y-4 text-sm text-muted">
+          <a
+            href={`mailto:${topbar.email}`}
+            class="block transition-colors hover:text-navy"
+          >
+            {topbar.email}
+          </a>
+
+          <a
+            href={phoneLink}
+            class="block transition-colors hover:text-navy"
+          >
+            {topbar.phone}
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-line">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10">
+      <p>
+        © {new Date().getFullYear()} {footer.copyright_text}
+      </p>
+
+      <p>Connecting a Brighter Future</p>
     </div>
   </div>
-  <div class="border-t border-line"><div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10"><p>&copy; {new Date().getFullYear()}
-        {" "}{footer.copyright_text}</p><p>Connecting a Brighter Future</p></div></div>
 </footer>
 
   <script src="../scripts/lumen80.ts"></script>

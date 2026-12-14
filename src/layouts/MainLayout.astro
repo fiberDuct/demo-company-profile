@@ -373,7 +373,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
         </div>
       )}
     </div>
-    
+
 <!-- Headquarters & Plant -->
 <div>
   <h2 class="mb-6 !text-xs !font-bold uppercase !leading-5 !tracking-[.22em] !text-ink">
@@ -381,13 +381,9 @@ const openingHoursLines: string[] | undefined = openingHoursText
   </h2>
 
   <div class="space-y-1 text-sm leading-6 text-ink">
-    <p>Headquarters &amp; plant</p>
-
-    <div>
-      {addressLines.map((line) => (
-        <p>{line}</p>
-      ))}
-    </div>
+    {addressLines.map((line) => (
+      <p>{line}</p>
+    ))}
   </div>
 
   <!-- Direct Contact -->

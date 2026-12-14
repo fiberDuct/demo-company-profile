@@ -376,59 +376,20 @@ const openingHoursLines: string[] | undefined = openingHoursText
       <p class="mt-7 max-w-sm text-sm leading-6 text-muted">{footer.description}</p>
     </div>
     <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Solutions</h2>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.quick_links_title}</h2>
       <nav class="flex flex-col items-start gap-4 text-sm text-muted" aria-label="Footer navigation">
-        <a href="/" class="hover:text-navy">Home</a><a href="/about/" class="hover:text-navy">About</a><a href="/ppo/" class="hover:text-navy">PPO</a><a href="/pc-abs/" class="hover:text-navy">PC-ABS</a><a href="/blog/" class="hover:text-navy">Blog</a>
-      </nav>
-    </div>
-    <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Opening Hours</h2>
-      <div class="space-y-1 text-sm leading-6 text-ink"><p>Monday – Friday:</p><p>08:00 AM – 11:00 AM</p><p>13:00 PM – 17:00 PM</p><p class="pt-1">Saturday – Sunday:</p><p>08:00 PM – 11:00 PM</p></div>
-    </div>
-    <div>
-      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Headquarters &amp; Plant</h2>
-      <div class="space-y-5 text-sm leading-6 text-ink">
-        <div><p class="mb-2">Headquarters &amp; plant</p><p>Headquarters : Graha Surveyor Indonesia, Jl. Gatot Subroto No. Kav. 56, Lantai 15 Suite 1503, Desa/Kelurahan Kuningan Timur, Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKI Jakarta, Kode Pos: 12950</p></div>
-        <p>Plant : Wangting Town, Xiangcheng District, Suzhou, Jiangsu, China</p>
-      </div>
-      <div class="mt-7"><h3 class="mb-5 text-xs font-bold uppercase tracking-[.22em] text-ink">Direct Contact</h3><div class="space-y-4 text-sm text-muted"><a href="mailto:sales@fiber-duct.com" class="block hover:text-navy">sales@fiber-duct.com</a><a href="tel:+6282130102358" class="block hover:text-navy">+62 821 3010 2358 (Robin)</a></div></div>
-    </div>
-  </div>
-  <div class="border-t border-line"><div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10"><p>© 2026 FIBER DUCT. All rights reserved.</p><p>Connecting a Brighter Future</p></div></div>
-</footer>
-
-
-  <!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href={homeUrl} aria-label="Fiber Duct Home" class="brand" data-route="home">{header.logo_image ? (
-            <img
-              class="footer-logo-image"
-              src={header.logo_image}
-              alt={header.logo_text || "FIBER DUCT"}
-              loading="lazy"
-              decoding="async"
-            />
-          ) : (
-            header.logo_text
-          )}</a>
-        <p>{footer.description}</p>
-      </div>
-      <div class="footer-col">
-        <h4>{footer.quick_links_title}</h4>
-        <ul aria-label="Footer navigation">
+         <ul aria-label="Footer navigation">
           {header.navigation.map((item) => (
             <li><a href={getLocalizedPath(item.url, lang)}>
               {item.label.toUpperCase()}
             </a></li>
           ))}
         </ul>
-      </div>
-      <div class="footer-col">
-        <h4>{footer.opening_hours_title}</h4>
-        {openingHoursLines ? (
+      </nav>
+    </div>
+    <div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.opening_hours_title}</h2>
+      <div class="space-y-1 text-sm leading-6 text-ink">{openingHoursLines ? (
           <p class="footer-detail">
             {openingHoursLines.map((line, index) => (
               <>
@@ -448,29 +409,23 @@ const openingHoursLines: string[] | undefined = openingHoursText
               {footer.weekend_hours}
             </p>
           </>
-        )}
-      </div>
-      <div class="footer-col">
-        <h4>{footer.visit_title}</h4>
-        <p class="footer-detail">
-          {addressLines.map((line, index) => (
+        )}</div>
+    </div>
+    <div>
+      <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.visit_title}</h2>
+      <div class="space-y-5 text-sm leading-6 text-ink">
+        <div><p class="mb-2">{addressLines.map((line, index) => (
             <>
               {index > 0 && <br />}
               {line}
             </>
-          ))}
-        </p>
-
-        <h4 class="footer-subheading">{footer.contact_title}</h4>
-        <a href={`mailto:${topbar.email}`}>{topbar.email}</a>
-        <a href={phoneLink}>{topbar.phone}</a>
-        </div>
-    </div>
-    <div class="footer-base">
-      <span>&copy; {new Date().getFullYear()}
-        {" "}{footer.copyright_text}</span>
+          ))}</p>
+      </div>
+      <div class="mt-7"><h3 class="mb-5 text-xs font-bold uppercase tracking-[.22em] text-ink">{footer.contact_title}</h3><div class="space-y-4 text-sm text-muted"><a href="{`mailto:${topbar.email}`}>{topbar.email}" class="block hover:text-navy">sales@fiber-duct.com</a><a href="{phoneLink}>{topbar.phone}" class="block hover:text-navy">+62 821 3010 2358 (Robin)</a></div></div>
     </div>
   </div>
+  <div class="border-t border-line"><div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10"><p>&copy; {new Date().getFullYear()}
+        {" "}{footer.copyright_text}</p><p>Connecting a Brighter Future</p></div></div>
 </footer>
 
   <script src="../scripts/lumen80.ts"></script>

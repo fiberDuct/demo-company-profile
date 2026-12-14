@@ -85,40 +85,59 @@ const caseStudies = home.cases?.items || [];
   </div>
 </section>
 
-  <!-- Manufacturing Support for Project and Repeat Orders -->
-  {manufacturing_support && (
-    <section class="section about-mfg-support-section" id="manufacturing-support">
-      <div class="mfg-support-grid">
-        <div class="mfg-support-content">
-          <p class="eyebrow">{manufacturing_support.eyebrow}</p>
-          <h2>{manufacturing_support.title}</h2>
-          <p class="mfg-support-desc">{manufacturing_support.description}</p>
-          <div class="mfg-support-actions">
-            <a class="button button-primary" href={getLocalizedPath('/contact/', lang)}>
-              {manufacturing_support.button_text || (lang === 'id' ? 'Minta Dukungan Pengadaan ↗' : lang === 'ko' ? '프로젝트 주문 문의 ↗' : 'Request Project Support ↗')}
-            </a>
-          </div>
-        </div>
+  
+{/* MANUFACTURING SUPPORT */}
+{manufacturing_support && (
+  <section
+    class="relative overflow-hidden bg-[#E0F2FE] py-14 lg:py-16"
+    id="manufacturing-support"
+  >
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-2 lg:gap-16 lg:px-10">
 
-        <div
-          class="mfg-support-media js-lightbox-trigger"
-          data-full-img={manufacturing_support.image}
-          data-title={manufacturing_support.title}
-          data-spec="Annual Production & Distribution Growth"
-          role="button"
-          tabindex="0"
-          aria-label={`View full image: ${manufacturing_support.title}`}
+      {/* CONTENT */}
+      <div>
+        <p class="eyebrow text-[10px] font-bold uppercase text-navy">
+          {manufacturing_support.eyebrow}
+        </p>
+
+        <h2 class="editorial mt-3 max-w-lg text-4xl font-semibold leading-[1.02] sm:text-5xl">
+          {manufacturing_support.title}
+        </h2>
+
+        <p class="mt-5 max-w-lg text-sm leading-7 text-muted">
+          {manufacturing_support.description}
+        </p>
+
+        <a
+          href={getLocalizedPath('/contact/', lang)}
+          class="mt-6 inline-flex items-center bg-navy px-5 py-3 text-xs font-bold !text-white transition hover:bg-ink"
         >
-          <img
-            src={manufacturing_support.image}
-            alt={manufacturing_support.image_alt || manufacturing_support.title}
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
+          {manufacturing_support.button_text || (lang === 'id' ? 'Minta Dukungan Pengadaan ↗' : lang === 'ko' ? '프로젝트 주문 문의 ↗' : 'Request Project Support ↗')}
+        </a>
       </div>
-    </section>
-  )}
+
+      {/* IMAGE */}
+      <div
+        class="js-lightbox-trigger cursor-pointer border border-line bg-white p-3 shadow-sm sm:p-4"
+        data-full-img={manufacturing_support.image}
+        data-title={manufacturing_support.title}
+        data-spec="Annual Production & Distribution Growth"
+        role="button"
+        tabindex="0"
+        aria-label={`View full image: ${manufacturing_support.title}`}
+      >
+        <img
+          src={manufacturing_support.image}
+          alt={manufacturing_support.image_alt || manufacturing_support.title}
+          class="aspect-[4/3] w-full object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+
+    </div>
+  </section>
+)}
 
   <!-- Polymer Material Specialization (NO PVC) -->
   {materials && (

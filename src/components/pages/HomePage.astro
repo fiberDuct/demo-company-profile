@@ -81,24 +81,26 @@ const faqItems = home.faq?.items || [];
         </div>
       )}
 
-      <!-- HERO BUTTONS -->
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a
-          href={primaryHeroUrl}
-          class="inline-flex items-center gap-4 bg-navy px-6 py-4 text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
-        >
-          {home.hero.primaryButtonText}
-          <span aria-hidden="true">↗</span>
-        </a>
+      
+<!-- HERO BUTTONS -->
+<div class="mt-8 grid w-full max-w-xl grid-cols-2 gap-3">
+  <a
+    href={primaryHeroUrl}
+    class="flex h-12 w-full items-center justify-center gap-3 bg-navy px-4 text-center text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
+  >
+    {home.hero.primaryButtonText}
+    <span aria-hidden="true">↗</span>
+  </a>
 
-        <a
-          href={secondaryHeroUrl}
-          class="inline-flex items-center gap-4 border border-ink/30 px-6 py-4 text-xs font-bold !text-ink transition hover:border-navy hover:!text-navy"
-        >
-          {home.hero.secondaryButtonText}
-          <span aria-hidden="true">→</span>
-        </a>
-      </div>
+  <a
+    href={secondaryHeroUrl}
+    class="flex h-12 w-full items-center justify-center gap-3 border border-ink/30 px-4 text-center text-xs font-bold !text-ink transition hover:border-navy hover:!text-navy"
+  >
+    {home.hero.secondaryButtonText}
+    <span aria-hidden="true">→</span>
+  </a>
+</div>
+
 
       <!-- PRODUCT HIGHLIGHTS -->
       <div class="mt-12 grid max-w-lg grid-cols-3 border-t border-line pt-5">

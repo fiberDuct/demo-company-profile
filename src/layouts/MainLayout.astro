@@ -362,11 +362,18 @@ const openingHoursLines: string[] | undefined = openingHoursText
 <footer class="border-t border-line bg-white">
   <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-6 sm:grid-cols-2 lg:grid-cols-[1.2fr_.8fr_.9fr_1.25fr] lg:gap-12 lg:px-10 lg:py-16">
     <div>
-      <a href="/" class="inline-block">
-        <img src="/images/fiberduct-logo.webp" alt="FIBER DUCT — Connecting a Brighter Future" class="h-auto w-full max-w-[310px] object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-        <span class="hidden text-3xl font-extrabold italic tracking-tight text-navy">FIBER<span class="text-gold">DUCT</span></span>
-      </a>
-      <p class="mt-7 max-w-sm text-sm leading-6 text-muted">Leading manufacturer of engineered optical raceway channel solutions and halogen-free fiber routing systems designed for hyperscale data centers, telecom central offices, and mission-critical network facilities.</p>
+      <a href={homeUrl} aria-label="Fiber Duct Home" class="inline-block" data-route="home">{header.logo_image ? (
+            <img
+              class="footer-logo-image"
+              src={header.logo_image}
+              alt={header.logo_text || "FIBER DUCT"}
+              loading="lazy"
+              decoding="async"
+            />
+          ) : (
+            header.logo_text
+          )}</a>
+      <p class="mt-7 max-w-sm text-sm leading-6 text-muted">{footer.description}</p>
     </div>
     <div>
       <h2 class="mb-6 text-xs font-bold uppercase tracking-[.22em] text-ink">Solutions</h2>
@@ -467,6 +474,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
 </footer>
 
   <script src="../scripts/lumen80.ts"></script>
+
   <script>
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');

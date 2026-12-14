@@ -38,13 +38,13 @@ const caseStudies = home.cases?.items || [];
     <div class="container split">
       <div class="split-content reveal">
         <span class="eyebrow">{hero.eyebrow}</span>
-        <h1 class="editorial-title">{hero.title}</h1>
+        <h2 class="editorial-title">{hero.title}</h2>
         <p class="lede">{hero.description}</p>
-        <div class="about-hero-actions">
-          <a class="button button-primary" href={hero.button_link || '#facilities'}>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href={hero.button_link || '#facilities'}>
             {hero.button_text}
           </a>
-          <a class="button button-outline-light" href={getLocalizedPath('/contact/', lang)}>
+          <a class="btn" href={getLocalizedPath('/contact/', lang)}>
             {hero.secondary_button_text || (lang === 'id' ? 'Hubungi Pabrik' : lang === 'ko' ? '공장 문의하기' : 'Contact Factory')}
           </a>
         </div>

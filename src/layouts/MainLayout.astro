@@ -374,44 +374,55 @@ const openingHoursLines: string[] | undefined = openingHoursText
       )}
     </div>
 
-    <!-- Headquarters & Contact -->
+    <!-- Headquarters & Plant -->
+<div>
+  <h2 class="mb-6 !text-xs !font-bold uppercase !leading-5 !tracking-[.22em] !text-ink">
+    {footer.visit_title}
+  </h2>
+
+  <div class="space-y-5 text-sm leading-6 text-ink">
+
+    <!-- Headquarters -->
     <div>
-      <h2 class="mb-6 !text-xs !font-bold uppercase !leading-5 !tracking-[.22em] !text-ink">
-        {footer.visit_title}
-      </h2>
+      <p class="mb-2">
+        Headquarters &amp; plant
+      </p>
 
-      <div class="space-y-5 text-sm leading-6 text-ink">
-        <div>
-          <p class="mb-2">Headquarters &amp; Plant</p>
-          {addressLines.map((line) => (
-            <p>{line}</p>
-          ))}
-        </div>
-      </div>
-
-      <div class="mt-7">
-        <h3 class="mb-5 !text-xs !font-bold uppercase !leading-5 !tracking-[.22em] !text-ink">
-          {footer.contact_title}
-        </h3>
-
-        <div class="space-y-4 text-sm text-muted">
-          <a
-            href={`mailto:${topbar.email}`}
-            class="block transition-colors hover:text-navy"
-          >
-            {topbar.email}
-          </a>
-
-          <a
-            href={phoneLink}
-            class="block transition-colors hover:text-navy"
-          >
-            {topbar.phone}
-          </a>
-        </div>
-      </div>
+      <p>
+        {addressLines[1]}
+      </p>
     </div>
 
+    <!-- Plant -->
+    <p>
+      {addressLines[2]}
+    </p>
+
+  </div>
+
+  <!-- Direct Contact -->
+  <div class="mt-7">
+    <h3 class="mb-5 !text-xs !font-bold uppercase !leading-5 !tracking-[.22em] !text-ink">
+      {footer.contact_title}
+    </h3>
+
+    <div class="space-y-4 text-sm text-muted">
+      <a
+        href={`mailto:${topbar.email}`}
+        class="block transition-colors hover:text-navy"
+      >
+        {topbar.email}
+      </a>
+
+      <a
+        href={phoneLink}
+        class="block transition-colors hover:text-navy"
+      >
+        {topbar.phone}
+      </a>
+    </div>
+  </div>
+</div>
   </div>
 
   <!-- Copyright -->

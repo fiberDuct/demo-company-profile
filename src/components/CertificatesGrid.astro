@@ -25,14 +25,16 @@ const labels = {
 };
 ---
 
-<div class={`cert-grid ${className}`.trim()}>
+
+{/* CERTIFICATES GRID */}
+<div class={`grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7 ${className}`.trim()}>
 
   {certificates.map((item: any) => (
-    <article class="cert-card cert-showcase-card reveal visible">
+    <article class="group min-w-0 border border-line bg-white transition duration-300 hover:border-navy/40">
 
-      <!-- CERTIFICATE PREVIEW -->
+      {/* CERTIFICATE PREVIEW */}
       <div
-        class="frame cert-showcase-media js-lightbox-trigger"
+        class="cert-showcase-media js-lightbox-trigger relative flex aspect-[4/3] cursor-pointer items-center justify-center overflow-hidden bg-[#F5FAFD] p-5 sm:p-7"
         data-full-img={item.image}
         data-title={item.title}
         data-spec="Official Quality Test Report"
@@ -46,46 +48,48 @@ const labels = {
           alt={item.title}
           loading="lazy"
           decoding="async"
+          class="h-full w-full object-contain transition duration-500 group-hover:scale-[1.03]"
         />
 
-        <span class="cert-preview-label">
-          {labels.view} ↗
+        <span class="absolute bottom-4 right-4 inline-flex items-center gap-2 bg-white px-4 py-2.5 text-[10px] font-bold uppercase tracking-wider text-navy opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100">
+          {labels.view}
+          <span aria-hidden="true">↗</span>
         </span>
       </div>
 
-      <!-- CERTIFICATE INFORMATION -->
-      <div class="cert-showcase-body">
+      {/* CERTIFICATE INFORMATION */}
+      <div class="p-5 sm:p-6">
 
-        <h3 class="product-name">
+        <h3 class="text-base font-bold leading-snug text-ink transition-colors group-hover:text-navy sm:text-lg">
           {item.title}
         </h3>
 
-        <p class="product-cat cert-showcase-desc">
+        <p class="mt-2 text-sm leading-6 text-muted">
           {item.description}
         </p>
 
-        <!-- CERTIFICATE ACTIONS -->
-        <div class="cert-showcase-actions">
+        {/* CERTIFICATE ACTIONS */}
+        <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-line pt-5">
 
           <a
-            class="cert-action cert-action-view"
+            class="inline-flex items-center gap-2 bg-navy px-5 py-3 text-[11px] font-bold !text-white transition hover:bg-[#001D50] hover:!text-white"
             href={item.pdf || item.image}
             target="_blank"
             rel="noopener noreferrer"
           >
             {labels.view}
-            <span aria-hidden="true">↗</span>
+            <span class="!text-white" aria-hidden="true">↗</span>
           </a>
 
           {item.pdf && item.pdf.trim() !== '' && (
             <a
-              class="cert-action cert-action-download"
+              class="inline-flex items-center gap-2 border border-line bg-white px-5 py-3 text-[11px] font-bold text-ink transition hover:border-navy hover:text-navy"
               href={item.pdf}
               download
             >
               <svg
-                width="16"
-                height="16"
+                width="15"
+                height="15"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"

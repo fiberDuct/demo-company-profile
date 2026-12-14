@@ -33,53 +33,57 @@ const caseStudies = home.cases?.items || [];
 ---
 
 <MainLayout title={meta.title} description={meta.description} lang={lang}>
-<!-- Hero Section with Factory Background -->
-  <section class="about-hero">
-    <div class="about-hero-bg">
-      <img
-        src={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
-        alt={hero.image_alt || hero.title}
-        loading="eager"
-        decoding="async"
-      />
-      <div class="about-hero-overlay"></div>
-    </div>
 
-    <div class="about-hero-inner">
+<!-- ABOUT HERO - LUMEN80 EDITORIAL LAYOUT -->
+<section class="about-hero section">
+  <div class="container">
+    <div class="hero-grid">
+
       <div class="about-hero-content">
         <p class="eyebrow">{hero.eyebrow}</p>
         <h1>{hero.title}</h1>
-        <p>{hero.description}</p>
+        <p class="hero-description">{hero.description}</p>
+
         <div class="about-hero-actions">
           <a class="button button-primary" href={hero.button_link || '#facilities'}>
             {hero.button_text}
           </a>
-          <a class="button button-outline-light" href={getLocalizedPath('/contact/', lang)}>
+          <a class="button button-outline" href={getLocalizedPath('/contact/', lang)}>
             {hero.secondary_button_text || (lang === 'id' ? 'Hubungi Pabrik' : lang === 'ko' ? '공장 문의하기' : 'Contact Factory')}
           </a>
         </div>
       </div>
-    </div>
 
-    <div
-      class="about-hero-badge js-lightbox-trigger"
-      data-full-img={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
-      data-title="Zhongliang Suzhou Manufacturing Campus"
-      data-spec="20,000+ m² Production Facility"
-      role="button"
-      tabindex="0"
-      aria-label={`View full image: ${hero.title}`}
-    >
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
-      </svg>
-      <span>{hero.badge_text || (lang === 'id' ? 'Lihat Foto Pabrik' : lang === 'ko' ? '공장 전경 보기' : 'View Campus Photo')}</span>
-    </div>
-  </section>
+      <div
+        class="about-hero-media frame js-lightbox-trigger"
+        data-full-img={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
+        data-title="Zhongliang Suzhou Manufacturing Campus"
+        data-spec="20,000+ m² Production Facility"
+        role="button"
+        tabindex="0"
+        aria-label={`View full image: ${hero.title}`}
+      >
+        <img
+          src={hero.image || '/images/Fiber-raceway-factory-oustide-1024x683.webp'}
+          alt={hero.image_alt || hero.title}
+          loading="eager"
+          decoding="async"
+        />
+        <div class="about-hero-image-caption">
+          <span>{hero.badge_text || (lang === 'id' ? 'Lihat Foto Pabrik' : lang === 'ko' ? '공장 전경 보기' : 'View Campus Photo')}</span>
+          <span>↗</span>
+        </div>
+      </div>
 
-  <!-- Key Manufacturing Stats -->
-  {stats && (
-    <section class="about-stats-section">
+    </div>
+  </div>
+</section>
+
+
+<!-- MANUFACTURING STATS -->
+{stats && (
+  <section class="about-stats-section band-featured">
+    <div class="container">
       <div class="about-stats-grid">
         {stats.map((stat: any) => (
           <div class="about-stat-card">
@@ -88,35 +92,41 @@ const caseStudies = home.cases?.items || [];
           </div>
         ))}
       </div>
-    </section>
-  )}
+    </div>
+  </section>
+)}
 
-  <!-- History Section -->
-  {history && (
-    <section class="section about-history-section" id="company-history">
-      <div class="section-heading section-heading-center">
+
+<!-- COMPANY HISTORY -->
+{history && (
+  <section class="section about-history-section" id="company-history">
+    <div class="container">
+
+      <div class="section-heading">
         <p class="eyebrow">{history.eyebrow}</p>
         <h2>{history.title}</h2>
       </div>
 
-      <div class="history-module">
+      <div class="history-module provenance-list">
         <div class="timeline-grid">
           {history.items.map((item: any, idx: number) => {
             const isLast = idx === history.items.length - 1;
+
             return (
               <div class="timeline-item">
                 <div class="timeline-left">
                   <span class="timeline-year">{item.year}</span>
                 </div>
+
                 <div class="timeline-dot-wrapper">
                   <div class="timeline-dot"></div>
                   {!isLast && <div class="timeline-line"></div>}
                 </div>
+
                 <div class="timeline-right">
                   <h3>{item.title}</h3>
                   <p>
                     <span class="key-stat">{item.key_stat}</span>
-                    <br />
                     <span class="achievement">{item.description}</span>
                   </p>
                 </div>
@@ -125,17 +135,23 @@ const caseStudies = home.cases?.items || [];
           })}
         </div>
       </div>
-    </section>
-  )}
 
-  <!-- Manufacturing Support for Project and Repeat Orders -->
-  {manufacturing_support && (
-    <section class="section about-mfg-support-section" id="manufacturing-support">
-      <div class="mfg-support-grid">
+    </div>
+  </section>
+)}
+
+
+<!-- MANUFACTURING SUPPORT -->
+{manufacturing_support && (
+  <section class="section about-mfg-support-section" id="manufacturing-support">
+    <div class="container">
+      <div class="split mfg-support-grid">
+
         <div class="mfg-support-content">
           <p class="eyebrow">{manufacturing_support.eyebrow}</p>
           <h2>{manufacturing_support.title}</h2>
           <p class="mfg-support-desc">{manufacturing_support.description}</p>
+
           <div class="mfg-support-actions">
             <a class="button button-primary" href={getLocalizedPath('/contact/', lang)}>
               {manufacturing_support.button_text || (lang === 'id' ? 'Minta Dukungan Pengadaan ↗' : lang === 'ko' ? '프로젝트 주문 문의 ↗' : 'Request Project Support ↗')}
@@ -144,7 +160,7 @@ const caseStudies = home.cases?.items || [];
         </div>
 
         <div
-          class="mfg-support-media js-lightbox-trigger"
+          class="mfg-support-media frame js-lightbox-trigger"
           data-full-img={manufacturing_support.image}
           data-title={manufacturing_support.title}
           data-spec="Annual Production & Distribution Growth"
@@ -159,16 +175,21 @@ const caseStudies = home.cases?.items || [];
             decoding="async"
           />
         </div>
-      </div>
-    </section>
-  )}
 
-  <!-- Polymer Material Specialization (NO PVC) -->
-  {materials && (
-    <section class="section about-materials-section" id="materials">
-      <div class="materials-module-grid">
+      </div>
+    </div>
+  </section>
+)}
+
+
+<!-- MATERIAL SPECIALIZATION -->
+{materials && (
+  <section class="section about-materials-section" id="materials">
+    <div class="container">
+      <div class="materials-grid">
+
         <div
-          class="materials-media js-lightbox-trigger"
+          class="materials-media frame js-lightbox-trigger"
           data-full-img={materials.image}
           data-title={materials.title}
           data-spec="PPO & PC+ABS Engineered Polymer Profiles"
@@ -203,22 +224,28 @@ const caseStudies = home.cases?.items || [];
             ))}
           </div>
         </div>
-      </div>
-    </section>
-  )}
 
-  <!-- Professional Team -->
-  {team && (
-    <section class="section about-team-section" id="team">
-      <div class="section-heading section-heading-center">
+      </div>
+    </div>
+  </section>
+)}
+
+
+<!-- PROFESSIONAL TEAM -->
+{team && (
+  <section class="section about-team-section" id="team">
+    <div class="container">
+
+      <div class="section-heading">
         <p class="eyebrow">{team.eyebrow}</p>
         <h2>{team.title}</h2>
       </div>
 
       <div class="team-module">
-        <div class="team-grid">
+        <div class="team-grid product-grid">
           {team.items.map((member: any) => (
             <article class="team-item">
+
               <div class="team-icon">
                 {member.icon === 'chip' && (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -227,6 +254,7 @@ const caseStudies = home.cases?.items || [];
                     <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
                   </svg>
                 )}
+
                 {member.icon === 'support' && (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
@@ -235,6 +263,7 @@ const caseStudies = home.cases?.items || [];
                     <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                   </svg>
                 )}
+
                 {member.icon === 'leadership' && (
                   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M3 3v18h18" />
@@ -243,39 +272,54 @@ const caseStudies = home.cases?.items || [];
                   </svg>
                 )}
               </div>
+
               <span class="role">{member.role}</span>
               <h3>{member.title}</h3>
               <p>{member.description}</p>
+
             </article>
           ))}
         </div>
       </div>
-    </section>
-  )}
 
-  <!-- Where our fiber raceway systems are used (Global Project Deployments) -->
-  {caseStudies.length > 0 && (
-    <section class="section about-cases-section" id="projects">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{cases?.eyebrow || (lang === 'id' ? 'PENYEBARAN PROYEK GLOBAL' : lang === 'ko' ? '글로벌 프로젝트 구축 실적' : 'GLOBAL PROJECT DEPLOYMENTS')}</p>
-        <h2>{cases?.title || (lang === 'id' ? 'Dipercaya oleh Operator Telekomunikasi & Data Center Dunia' : lang === 'ko' ? '세계 유수 통신사 및 데이터센터 공급 실적' : 'Trusted by Global Telecom Operators & Data Centers')}</h2>
+    </div>
+  </section>
+)}
+
+
+<!-- GLOBAL PROJECT DEPLOYMENTS -->
+{caseStudies.length > 0 && (
+  <section class="section about-cases-section" id="projects">
+    <div class="container">
+
+      <div class="section-heading">
+        <p class="eyebrow">
+          {cases?.eyebrow || (lang === 'id' ? 'PENYEBARAN PROYEK GLOBAL' : lang === 'ko' ? '글로벌 프로젝트 구축 실적' : 'GLOBAL PROJECT DEPLOYMENTS')}
+        </p>
+
+        <h2>
+          {cases?.title || (lang === 'id' ? 'Dipercaya oleh Operator Telekomunikasi & Data Center Dunia' : lang === 'ko' ? '세계 유수 통신사 및 데이터센터 공급 실적' : 'Trusted by Global Telecom Operators & Data Centers')}
+        </h2>
+
         {cases?.description && (
           <p class="about-section-desc">{cases.description}</p>
         )}
       </div>
 
-      <div class="about-cases-grid">
+      <div class="about-cases-grid product-grid">
         {caseStudies.map((item: any) => (
           <article
-            class="case-card js-lightbox-trigger"
+            class="case-card"
             data-full-img={item.image}
             data-title={item.title}
             data-spec={`${item.location} • ${item.category}`}
-            role="button"
-            tabindex="0"
-            aria-label={`View project: ${item.title}`}
           >
-            <div class="case-card-media">
+            <div
+              class="case-card-media frame js-lightbox-trigger"
+              role="button"
+              tabindex="0"
+              aria-label={`View project: ${item.title}`}
+            >
               <img
                 src={item.image}
                 alt={item.title}
@@ -284,6 +328,7 @@ const caseStudies = home.cases?.items || [];
               />
               <span class="case-location-badge">{item.location}</span>
             </div>
+
             <div class="case-card-body">
               <p class="case-category">{item.category}</p>
               <h3>{item.title}</h3>
@@ -292,32 +337,40 @@ const caseStudies = home.cases?.items || [];
           </article>
         ))}
       </div>
-    </section>
-  )}
 
-  <!-- Our Manufacturing Capabilities (Swapped Title and Eyebrow) -->
-  {factoryStages.length > 0 && (
-    <section class="section about-facilities-section" id="facilities">
-      <div class="section-heading section-heading-center">
+    </div>
+  </section>
+)}
+
+
+<!-- MANUFACTURING CAPABILITIES -->
+{factoryStages.length > 0 && (
+  <section class="section about-facilities-section" id="facilities">
+    <div class="container">
+
+      <div class="section-heading">
         <p class="eyebrow">{facilities.eyebrow || 'TOUR OUR SUZHOU MANUFACTURING CAMPUS'}</p>
         <h2>{facilities.title || 'Our Manufacturing Capabilities'}</h2>
+
         {facilities.description && (
           <p class="about-section-desc">{facilities.description}</p>
         )}
       </div>
 
-      <div class="about-stages-grid">
+      <div class="about-stages-grid product-grid">
         {factoryStages.map((stage: any) => (
           <div
-            class="stage-card js-lightbox-trigger"
+            class="stage-card"
             data-full-img={stage.image}
             data-title={stage.title}
             data-spec={stage.desc}
-            role="button"
-            tabindex="0"
-            aria-label={`View stage: ${stage.title}`}
           >
-            <div class="stage-card-media">
+            <div
+              class="stage-card-media frame js-lightbox-trigger"
+              role="button"
+              tabindex="0"
+              aria-label={`View stage: ${stage.title}`}
+            >
               <img
                 src={stage.image}
                 alt={stage.title}
@@ -325,6 +378,7 @@ const caseStudies = home.cases?.items || [];
                 decoding="async"
               />
             </div>
+
             <div class="stage-card-body">
               <h4>{stage.title}</h4>
               <p>{stage.desc}</p>
@@ -332,13 +386,18 @@ const caseStudies = home.cases?.items || [];
           </div>
         ))}
       </div>
-    </section>
-  )}
 
-  <!-- Comprehensive Engineering Support -->
-  {engineering_support && (
-    <section class="section about-eng-support-section" id="engineering-support">
-      <div class="eng-support-grid">
+    </div>
+  </section>
+)}
+
+
+<!-- ENGINEERING SUPPORT -->
+{engineering_support && (
+  <section class="section about-eng-support-section" id="engineering-support">
+    <div class="container">
+      <div class="split eng-support-grid">
+
         <div class="eng-support-content">
           <p class="eyebrow">{engineering_support.eyebrow}</p>
           <h2>{engineering_support.title}</h2>
@@ -356,8 +415,10 @@ const caseStudies = home.cases?.items || [];
                     <polyline points="10 9 9 9 8 9"/>
                   </svg>
                 </div>
+
                 <div>
-                  <strong>{doc.title}:</strong> <span>{doc.desc}</span>
+                  <strong>{doc.title}:</strong>
+                  <span>{doc.desc}</span>
                 </div>
               </div>
             ))}
@@ -373,7 +434,7 @@ const caseStudies = home.cases?.items || [];
         </div>
 
         <div
-          class="eng-drawing-media js-lightbox-trigger"
+          class="eng-drawing-media frame js-lightbox-trigger"
           data-full-img={engineering_support.image}
           data-title={engineering_support.title}
           data-spec="2D / 3D Technical CAD Specifications"
@@ -388,26 +449,37 @@ const caseStudies = home.cases?.items || [];
             decoding="async"
           />
         </div>
-      </div>
-    </section>
-  )}
 
-  <!-- Quality Assurance & Industry Certifications -->
-  {certifications && (
-    <section class="section about-cert-section" id="certifications">
-      <div class="section-heading section-heading-center">
+      </div>
+    </div>
+  </section>
+)}
+
+
+<!-- CERTIFICATIONS -->
+{certifications && (
+  <section class="section about-cert-section" id="certifications">
+    <div class="container">
+
+      <div class="section-heading">
         <p class="eyebrow">{certifications.eyebrow}</p>
         <h2>{certifications.title}</h2>
+
         {certifications.subtitle && (
           <p class="about-cert-subtitle">{certifications.subtitle}</p>
         )}
+
         {certifications.description && (
           <p class="about-section-desc">{certifications.description}</p>
         )}
       </div>
 
       <CertificatesGrid lang={lang} />
-    </section>
-  )}
-  <QuoteSection lang={lang} />
+
+    </div>
+  </section>
+)}
+
+<QuoteSection lang={lang} />
+
 </MainLayout>

@@ -135,95 +135,73 @@ const openingHoursLines: string[] | undefined = openingHoursText
         );
       })}
 
-      <!-- Search -->
-      <a
-        href={searchUrl}
-        class="flex items-center gap-2 transition hover:text-navy"
-        aria-label={topbar.search_label || "Search"}
+      
+<!-- Right Header Actions -->
+<div class="hidden items-center gap-5 xl:flex">
+
+  <!-- Search -->
+  <a
+    href={searchUrl}
+    class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
+    aria-label={topbar.search_label || "Search"}
+  >
+    <span aria-hidden="true">⌕</span>
+    <span>{topbar.search_label || "Search"}</span>
+  </a>
+
+  <!-- Language Dropdown -->
+  <div class="relative" id="languageMenu">
+    <button
+      type="button"
+      id="lang-menu-button"
+      class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
+      aria-label="Change language"
+      aria-expanded="false"
+      aria-haspopup="true"
+    >
+      <svg
+        width="15"
+        height="15"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
       >
-        <span aria-hidden="true">⌕</span>
-        <span>{topbar.search_label || "Search"}</span>
-      </a>
+        <circle cx="12" cy="12" r="10" />
+        <line x1="2" y1="12" x2="22" y2="12" />
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
+      </svg>
 
-      <!-- Language Dropdown -->
-      <div class="relative" id="languageMenu">
-        <button
-          type="button"
-          id="lang-menu-button"
-          class="flex items-center gap-2 transition hover:text-navy"
-          aria-label="Change language"
-          aria-expanded="false"
-          aria-haspopup="true"
-        >
-          <svg
-            width="15"
-            height="15"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="12" cy="12" r="10" />
-            <line x1="2" y1="12" x2="22" y2="12" />
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
-          </svg>
+      <span>{lang.toUpperCase()}</span>
+      <span class="text-[10px]">▼</span>
+    </button>
 
-          <span>{lang.toUpperCase()}</span>
-          <span class="text-[10px]">▼</span>
-        </button>
-
-        <ul
-          id="languageDropdown"
-          class="absolute right-0 top-full mt-4 hidden min-w-[180px] border border-line bg-white py-2 shadow-lg"
-          role="menu"
-          aria-labelledby="lang-menu-button"
-        >
-          <li>
-            <a
-              href={getLocalizedPath(currentPath, "en")}
-              class:list={[
-                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
-                { "bg-ice text-navy": lang === "en" }
-              ]}
-              role="menuitem"
-              data-lang="en"
-            >
-              English
-            </a>
-          </li>
-
-          <li>
-            <a
-              href={getLocalizedPath(currentPath, "id")}
-              class:list={[
-                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
-                { "bg-ice text-navy": lang === "id" }
-              ]}
-              role="menuitem"
-              data-lang="id"
-            >
-              Bahasa Indonesia
-            </a>
-          </li>
-
-          <li>
-            <a
-              href={getLocalizedPath(currentPath, "ko")}
-              class:list={[
-                "block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy",
-                { "bg-ice text-navy": lang === "ko" }
-              ]}
-              role="menuitem"
-              data-lang="ko"
-            >
-              한국어
-            </a>
-          </li>
-        </ul>
-      </div>
+    <ul
+      id="languageDropdown"
+      class="absolute right-0 top-full mt-4 hidden min-w-[180px] border border-line bg-white py-2 shadow-lg"
+      role="menu"
+      aria-labelledby="lang-menu-button"
+    >
+      <li>
+        <a href={getLocalizedPath(currentPath, "en")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
+          English
+        </a>
+      </li>
+      <li>
+        <a href={getLocalizedPath(currentPath, "id")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
+          Bahasa Indonesia
+        </a>
+      </li>
+      <li>
+        <a href={getLocalizedPath(currentPath, "ko")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
+          한국어
+        </a>
+      </li>
+    </ul>
+  </div>
     </nav>
 
     <!-- Desktop CTA -->

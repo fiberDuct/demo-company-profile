@@ -139,49 +139,70 @@ const caseStudies = home.cases?.items || [];
   </section>
 )}
 
-  <!-- Polymer Material Specialization (NO PVC) -->
-  {materials && (
-    <section class="section about-materials-section" id="materials">
-      <div class="materials-module-grid">
-        <div
-          class="materials-media js-lightbox-trigger"
-          data-full-img={materials.image}
-          data-title={materials.title}
-          data-spec="PPO & PC+ABS Engineered Polymer Profiles"
-          role="button"
-          tabindex="0"
-          aria-label={`View materials: ${materials.title}`}
-        >
-          <img
-            src={materials.image}
-            alt={materials.image_alt || materials.title}
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
+ 
+{/* MATERIALS */}
+{materials && (
+  <section class="py-16 lg:py-20" id="materials">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-2 lg:gap-14 lg:px-10">
 
-        <div class="materials-content">
-          <p class="eyebrow">{materials.eyebrow}</p>
-          <h2>{materials.title}</h2>
-          <p class="materials-intro">{materials.intro}</p>
+      {/* MATERIAL IMAGE */}
+      <div
+        class="js-lightbox-trigger grid aspect-[4/3] cursor-pointer grid-cols-2 gap-3 overflow-hidden border border-line bg-slate-50 p-4 sm:p-6"
+        data-full-img={materials.image}
+        data-title={materials.title}
+        data-spec="PPO & PC+ABS Engineered Polymer Profiles"
+        role="button"
+        tabindex="0"
+        aria-label={`View materials: ${materials.title}`}
+      >
+        <img
+          src={materials.image}
+          alt={materials.image_alt || materials.title}
+          class="h-full w-full object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
 
-          <div class="materials-callouts">
-            {materials.items.map((mat: any) => (
-              <div class="material-callout-card">
-                <h3>{mat.title}</h3>
-                <blockquote>
-                  <p>{mat.description}</p>
-                </blockquote>
-                <a class="text-link" href={getLocalizedPath(mat.link, lang)}>
-                  {lang === 'id' ? 'Jelajahi Spesifikasi Sistem ↗' : lang === 'ko' ? '시스템 사양 보기 ↗' : 'Explore System Specs ↗'}
-                </a>
-              </div>
-            ))}
-          </div>
+      {/* MATERIAL CONTENT */}
+      <div>
+        <p class="eyebrow text-[10px] font-bold uppercase text-navy">
+          {materials.eyebrow}
+        </p>
+
+        <h2 class="editorial mt-3 text-4xl font-semibold leading-[1.02] sm:text-5xl">
+          {materials.title}
+        </h2>
+
+        <p class="mt-5 text-sm leading-7 text-muted">
+          {materials.intro}
+        </p>
+
+        {/* MATERIAL CARDS */}
+        <div class="mt-6 space-y-3">
+          {materials.items.map((mat: any) => (
+            <a
+              href={getLocalizedPath(mat.link, lang)}
+              class="flex items-center justify-between gap-4 border border-line p-4 transition hover:border-navy"
+            >
+              <span>
+                <b class="block text-sm">{mat.title}</b>
+                <small class="mt-1 block max-w-md text-xs leading-5 text-muted">
+                  {mat.description}
+                </small>
+              </span>
+
+              <span class="shrink-0 border-l border-line pl-4 text-[11px] font-bold text-navy">
+                {lang === 'id' ? 'Pelajari ↗' : lang === 'ko' ? '자세히 보기 ↗' : 'Learn More →'}
+              </span>
+            </a>
+          ))}
         </div>
       </div>
-    </section>
-  )}
+
+    </div>
+  </section>
+)}
 
   <!-- Professional Team -->
   {team && (

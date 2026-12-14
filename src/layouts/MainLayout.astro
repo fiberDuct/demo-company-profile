@@ -71,15 +71,12 @@ const openingHoursLines: string[] | undefined = openingHoursText
   </head>
 
 <body class="bg-white text-ink antialiased">
+
 <header class="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
   <div class="mx-auto flex h-[82px] max-w-7xl items-center justify-between px-5 sm:px-6 lg:px-10">
 
     <!-- Logo -->
-    <a
-      href={homeUrl}
-      class="flex items-center"
-      aria-label="FIBER DUCT home"
-    >
+    <a href={homeUrl} class="flex items-center" aria-label="FIBER DUCT home">
       {header.logo_image ? (
         <img
           src={header.logo_image}
@@ -134,84 +131,97 @@ const openingHoursLines: string[] | undefined = openingHoursText
           </a>
         );
       })}
-
-      
-<!-- Right Header Actions -->
-<div class="hidden items-center gap-5 xl:flex">
-
-  <!-- Search -->
-  <a
-    href={searchUrl}
-    class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
-    aria-label={topbar.search_label || "Search"}
-  >
-    <span aria-hidden="true">⌕</span>
-    <span>{topbar.search_label || "Search"}</span>
-  </a>
-
-  <!-- Language Dropdown -->
-  <div class="relative" id="languageMenu">
-    <button
-      type="button"
-      id="lang-menu-button"
-      class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
-      aria-label="Change language"
-      aria-expanded="false"
-      aria-haspopup="true"
-    >
-      <svg
-        width="15"
-        height="15"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <circle cx="12" cy="12" r="10" />
-        <line x1="2" y1="12" x2="22" y2="12" />
-        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
-      </svg>
-
-      <span>{lang.toUpperCase()}</span>
-      <span class="text-[10px]">▼</span>
-    </button>
-
-    <ul
-      id="languageDropdown"
-      class="absolute right-0 top-full mt-4 hidden min-w-[180px] border border-line bg-white py-2 shadow-lg"
-      role="menu"
-      aria-labelledby="lang-menu-button"
-    >
-      <li>
-        <a href={getLocalizedPath(currentPath, "en")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
-          English
-        </a>
-      </li>
-      <li>
-        <a href={getLocalizedPath(currentPath, "id")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
-          Bahasa Indonesia
-        </a>
-      </li>
-      <li>
-        <a href={getLocalizedPath(currentPath, "ko")} class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy" role="menuitem">
-          한국어
-        </a>
-      </li>
-    </ul>
-  </div>
     </nav>
 
-    <!-- Desktop CTA -->
-    <a
-      href={contactUrl}
-      class="hidden items-center gap-3 bg-navy px-5 py-3.5 text-xs font-bold text-white transition hover:bg-ink xl:inline-flex"
-    >
-      {contactTextDesktop}
-      <span aria-hidden="true">↗</span>
-    </a>
+    <!-- Right Header Actions: Search + Language + Quote -->
+    <div class="hidden items-center gap-5 xl:flex">
+
+      <!-- Search -->
+      <a
+        href={searchUrl}
+        class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
+        aria-label={topbar.search_label || "Search"}
+      >
+        <span aria-hidden="true">⌕</span>
+        <span>{topbar.search_label || "Search"}</span>
+      </a>
+
+      <!-- Language Dropdown -->
+      <div class="relative" id="languageMenu">
+        <button
+          type="button"
+          id="lang-menu-button"
+          class="flex items-center gap-2 text-[13px] font-semibold text-ink transition hover:text-navy"
+          aria-label="Change language"
+          aria-expanded="false"
+          aria-haspopup="true"
+        >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10" />
+          </svg>
+
+          <span>{lang.toUpperCase()}</span>
+          <span class="text-[10px]">▼</span>
+        </button>
+
+        <ul
+          id="languageDropdown"
+          class="absolute right-0 top-full mt-4 hidden min-w-[180px] border border-line bg-white py-2 shadow-lg"
+          role="menu"
+          aria-labelledby="lang-menu-button"
+        >
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "en")}
+              class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy"
+              role="menuitem"
+            >
+              English
+            </a>
+          </li>
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "id")}
+              class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy"
+              role="menuitem"
+            >
+              Bahasa Indonesia
+            </a>
+          </li>
+          <li>
+            <a
+              href={getLocalizedPath(currentPath, "ko")}
+              class="block px-4 py-2.5 text-sm hover:bg-ice hover:text-navy"
+              role="menuitem"
+            >
+              한국어
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Quote Button -->
+      <a
+        href={contactUrl}
+        class="inline-flex items-center gap-3 bg-navy px-5 py-3.5 text-xs font-bold text-white transition hover:bg-ink"
+      >
+        {contactTextDesktop}
+        <span aria-hidden="true">↗</span>
+      </a>
+
+    </div>
 
     <!-- Mobile Menu Button -->
     <button
@@ -230,10 +240,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
         stroke-width="1.8"
         aria-hidden="true"
       >
-        <path
-          stroke-linecap="round"
-          d="M4 7h16M4 12h16M4 17h16"
-        />
+        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
       </svg>
     </button>
 
@@ -251,31 +258,25 @@ const openingHoursLines: string[] | undefined = openingHoursText
         const itemPath = getLocalizedPath(item.url, lang);
 
         return (
-          <a
-            href={itemPath}
-            class="transition hover:text-navy"
-          >
+          <a href={itemPath} class="transition hover:text-navy">
             {item.label}
           </a>
         );
       })}
 
-      <a
-        href={searchUrl}
-        class="transition hover:text-navy"
-      >
+      <a href={searchUrl} class="transition hover:text-navy">
         {topbar.search_label || "Search"}
       </a>
 
       <!-- Mobile Language -->
       <div class="flex gap-5 border-t border-line pt-4 text-xs">
-        <a href={getLocalizedPath(currentPath, "en")} class={lang === "en" ? "text-navy font-bold" : "text-muted"}>
+        <a href={getLocalizedPath(currentPath, "en")} class={lang === "en" ? "font-bold text-navy" : "text-muted"}>
           EN
         </a>
-        <a href={getLocalizedPath(currentPath, "id")} class={lang === "id" ? "text-navy font-bold" : "text-muted"}>
+        <a href={getLocalizedPath(currentPath, "id")} class={lang === "id" ? "font-bold text-navy" : "text-muted"}>
           ID
         </a>
-        <a href={getLocalizedPath(currentPath, "ko")} class={lang === "ko" ? "text-navy font-bold" : "text-muted"}>
+        <a href={getLocalizedPath(currentPath, "ko")} class={lang === "ko" ? "font-bold text-navy" : "text-muted"}>
           KO
         </a>
       </div>
@@ -287,6 +288,7 @@ const openingHoursLines: string[] | undefined = openingHoursText
         {contactTextMobile}
         <span aria-hidden="true">↗</span>
       </a>
+
     </div>
   </nav>
 </header>
@@ -435,10 +437,6 @@ const openingHoursLines: string[] | undefined = openingHoursText
 
     mobileMenu?.classList.toggle("hidden");
     menuBtn.setAttribute("aria-expanded", String(!isOpen));
-    menuBtn.setAttribute(
-      "aria-label",
-      isOpen ? "Open navigation" : "Close navigation"
-    );
   });
 
   const languageButton = document.getElementById("lang-menu-button");

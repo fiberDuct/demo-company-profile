@@ -25,8 +25,8 @@ const currentPath = Astro.url.pathname;
 const searchUrl = getLocalizedPath("/search/", lang);
 const homeUrl = getLocalizedPath("/", lang);
 const contactUrl = getLocalizedPath(header.contact_link || "/contact/", lang);
-const contactTextDesktop = header.contact_text || "QUOTE →";
-const contactTextMobile = (header as any).contact_text_mobile || header.contact_text || "QUOTE →";
+const contactTextDesktop = header.contact_text || "Request a Quote";
+const contactTextMobile = (header as any).contact_text_mobile || header.contact_text || "Request a Quot";
 const addressText = (footer as any).address || (footer as any).address_text;
 const addressLines: string[] = addressText
   ? addressText.split("\n")

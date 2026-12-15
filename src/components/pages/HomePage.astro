@@ -155,23 +155,24 @@ const faqItems = home.faq?.items || [];
 </section>
 
 
+
 <!-- PPO SNAP-FIT FIBER RACEWAY (LSZH) -->
 {ppoSection && (
   <section
     id="ppo-products"
-    class="relative isolate my-10 py-16 sm:py-20 lg:my-10 lg:py-24"
+    class="band-featured relative isolate my-10 py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
   >
 
     <!-- LUMEN80 DIAGONAL BACKGROUND -->
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute inset-x-[-10%] top-[-8%] bottom-[-8%] -z-10 -skew-y-[8deg] bg-[#E0F2FE]"
+      class="pointer-events-none absolute inset-0 -z-10 bg-[#E0F2FE] skew-y-[-8deg]"
     ></div>
 
     <div class="relative mx-auto w-[92%] max-w-[1240px]">
 
       <!-- SECTION HEADING -->
-      <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-12">
+      <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-[60px]">
 
         <div class="max-w-2xl">
           <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
@@ -188,7 +189,10 @@ const faqItems = home.faq?.items || [];
           class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
         >
           {ppoSection.viewAllText}
-          <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">
+          <span
+            aria-hidden="true"
+            class="transition-transform duration-300 group-hover:translate-x-1"
+          >
             →
           </span>
         </a>
@@ -196,13 +200,20 @@ const faqItems = home.faq?.items || [];
       </div>
 
       <!-- PRODUCT GRID -->
-      <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-[34px] lg:gap-y-9">
+      <div class="grid grid-cols-3 gap-x-[34px] gap-y-9 max-[1080px]:grid-cols-2 max-[620px]:grid-cols-1 max-[620px]:gap-y-8">
 
         {ppoSection.items.slice(0, 6).map((product) => (
           <article class="group min-w-0">
-            <a href={ppoUrl} class="block text-ink" aria-label={product.title}>
 
+            <a
+              href={ppoUrl}
+              class="block text-ink"
+              aria-label={product.title}
+            >
+
+              <!-- PRODUCT IMAGE -->
               <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
+
                 {product.image ? (
                   <img
                     src={product.image}
@@ -222,9 +233,12 @@ const faqItems = home.faq?.items || [];
                 <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
                   ↗
                 </span>
+
               </div>
 
+              <!-- PRODUCT INFORMATION -->
               <div class="flex items-baseline justify-between gap-3 pt-[18px]">
+
                 <div class="min-w-0">
                   <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
                     {product.title}
@@ -240,6 +254,7 @@ const faqItems = home.faq?.items || [];
                 <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
                   →
                 </span>
+
               </div>
 
             </a>
@@ -247,10 +262,10 @@ const faqItems = home.faq?.items || [];
         ))}
 
       </div>
+
     </div>
   </section>
 )}
-
 
 <!-- PC+ABS FIBER RUNNER (LSZH) -->
 {pcAbsSection && (

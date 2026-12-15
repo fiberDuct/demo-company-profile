@@ -17,15 +17,15 @@
   "header": {
     "logo_image": "/images/logo-fiber-duct.webp",
     "logo_text": "FIBER DUCT",
-    "contact_text": "QUOTE →",
+    "contact_text": "Request a Quote",
     "contact_link": "/contact/",
     "navigation": [
       {
-        "label": "HOME",
+        "label": "Home",
         "url": "/"
       },
       {
-        "label": "ABOUT",
+        "label": "About",
         "url": "/about/"
       },
       {
@@ -37,7 +37,7 @@
         "url": "/pc-abs/"
       },
       {
-        "label": "BLOG",
+        "label": "Blog",
         "url": "/blog/"
       }
     ]

@@ -156,237 +156,213 @@ const faqItems = home.faq?.items || [];
 
 
 
-<!-- PPO SNAP-FIT FIBER RACEWAY (LSZH) -->
-{ppoSection && (
-  <section
-    id="ppo-products"
-    class="band-featured relative isolate my-10 py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
-  >
 
-    <!-- LUMEN80 DIAGONAL BACKGROUND -->
-    <div
-      aria-hidden="true"
-      class="pointer-events-none absolute inset-0 -z-10 bg-[#E0F2FE] skew-y-[-8deg]"
-    ></div>
+<!-- SHARED PRODUCT SHOWCASE -->
+<div class="relative isolate overflow-hidden bg-white">
 
-    <div class="relative mx-auto w-[92%] max-w-[1240px]">
+  <!-- ONE CONTINUOUS LUMEN80 BLUE BACKGROUND -->
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute inset-0 -z-10 bg-[#E0F2FE]"
+    style="clip-path: polygon(0 5%, 100% 0, 100% 94%, 0 100%);"
+  ></div>
 
-      <!-- SECTION HEADING -->
-      <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-[60px]">
+  <!-- PPO SNAP-FIT FIBER RACEWAY (LSZH) -->
+  {ppoSection && (
+    <section
+      id="ppo-products"
+      class="relative py-16 sm:py-20 lg:py-24"
+    >
+      <div class="mx-auto w-[92%] max-w-[1240px]">
 
-        <div class="max-w-2xl">
-          <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
-            {ppoSection.eyebrow}
-          </span>
+        <!-- SECTION HEADING -->
+        <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-12">
 
-          <h2 class="editorial mt-4 text-[36px] font-medium leading-[1.05] tracking-[-.01em] text-ink sm:text-4xl lg:text-[58px]">
-            {ppoSection.title}
-          </h2>
+          <div class="max-w-2xl">
+            <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
+              {ppoSection.eyebrow}
+            </span>
+
+            <h2 class="editorial mt-4 text-[36px] font-medium leading-[1.05] tracking-[-.01em] text-ink sm:text-4xl lg:text-[58px]">
+              {ppoSection.title}
+            </h2>
+          </div>
+
+          <a
+            href={ppoUrl}
+            class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
+          >
+            {ppoSection.viewAllText}
+            <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </a>
+
         </div>
 
-        <a
-          href={ppoUrl}
-          class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
-        >
-          {ppoSection.viewAllText}
-          <span
-            aria-hidden="true"
-            class="transition-transform duration-300 group-hover:translate-x-1"
-          >
-            →
-          </span>
-        </a>
+        <!-- PPO PRODUCT GRID -->
+        <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-[34px] lg:gap-y-9">
 
-      </div>
+          {ppoSection.items.slice(0, 6).map((product) => (
+            <article class="group min-w-0">
 
-      <!-- PRODUCT GRID -->
-      <div class="grid grid-cols-3 gap-x-[34px] gap-y-9 max-[1080px]:grid-cols-2 max-[620px]:grid-cols-1 max-[620px]:gap-y-8">
+              <a href={ppoUrl} class="block text-ink" aria-label={product.title}>
 
-        {ppoSection.items.slice(0, 6).map((product) => (
-          <article class="group min-w-0">
+                <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
 
-            <a
-              href={ppoUrl}
-              class="block text-ink"
-              aria-label={product.title}
-            >
-
-              <!-- PRODUCT IMAGE -->
-              <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
-
-                {product.image ? (
-                  <img
-                    src={product.image}
-                    alt={product.title}
-                    class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : (
-                  <div class="flex h-full w-full items-center justify-center p-6">
-                    <span class="editorial text-2xl text-muted">
-                      {product.title}
-                    </span>
-                  </div>
-                )}
-
-                <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
-                  ↗
-                </span>
-
-              </div>
-
-              <!-- PRODUCT INFORMATION -->
-              <div class="flex items-baseline justify-between gap-3 pt-[18px]">
-
-                <div class="min-w-0">
-                  <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
-                    {product.title}
-                  </h3>
-
-                  {(product.tag || product.description) && (
-                    <p class="mt-1 text-[10px] uppercase tracking-[.18em] leading-relaxed text-muted">
-                      {product.tag || product.description}
-                    </p>
-                  )}
-                </div>
-
-                <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
-
-              </div>
-
-            </a>
-          </article>
-        ))}
-
-      </div>
-
-    </div>
-  </section>
-)}
-
-  
-
-<!-- PC+ABS FIBER RUNNER (LSZH) -->
-{pcAbsSection && (
-  <section
-    id="pc-abs-products"
-    class="relative isolate my-10 bg-white py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
-  >
-
-    <!-- LUMEN80 DIAGONAL BLUE BACKGROUND -->
-    <div
-      aria-hidden="true"
-      class="pointer-events-none absolute inset-0 -z-10 skew-y-[-8deg] bg-[#E0F2FE]"
-    ></div>
-
-    <div class="relative mx-auto w-[92%] max-w-[1240px]">
-
-      <!-- SECTION HEADING -->
-      <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-[60px]">
-
-        <div class="max-w-2xl">
-          <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
-            {pcAbsSection.eyebrow}
-          </span>
-
-          <h2 class="editorial mt-4 text-[36px] font-medium leading-[1.05] tracking-[-.01em] text-ink sm:text-4xl lg:text-[58px]">
-            {pcAbsSection.title}
-          </h2>
-        </div>
-
-        <a
-          href={pcAbsUrl}
-          class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
-        >
-          {pcAbsSection.viewAllText}
-          <span
-            aria-hidden="true"
-            class="transition-transform duration-300 group-hover:translate-x-1"
-          >
-            →
-          </span>
-        </a>
-
-      </div>
-
-      <!-- PRODUCT GRID -->
-      <div class="grid grid-cols-3 gap-x-[34px] gap-y-9 max-[1080px]:grid-cols-2 max-[620px]:grid-cols-1 max-[620px]:gap-y-8">
-
-        {pcAbsSection.items.slice(0, 6).map((product) => (
-          <article class="group min-w-0">
-
-            <a
-              href={pcAbsUrl}
-              class="block text-ink"
-              aria-label={product.title}
-            >
-
-              <!-- PRODUCT IMAGE -->
-              <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
-
-                {product.image ? (
-                  <img
-                    src={product.image}
-                    alt={product.title}
-                    class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                ) : (
-                  <div class="flex h-full w-full items-center justify-center p-6">
-                    <span class="editorial text-2xl text-muted">
-                      {product.title}
-                    </span>
-                  </div>
-                )}
-
-                <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
-                  ↗
-                </span>
-
-              </div>
-
-              <!-- PRODUCT INFORMATION -->
-              <div class="flex items-baseline justify-between gap-3 pt-[18px]">
-
-                <div class="min-w-0">
-
-                  {product.tag && (
-                    <p class="mb-2 text-[10px] font-semibold uppercase tracking-[.16em] text-navy">
-                      {product.tag}
-                    </p>
+                  {product.image ? (
+                    <img
+                      src={product.image}
+                      alt={product.title}
+                      class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : (
+                    <div class="flex h-full w-full items-center justify-center p-6">
+                      <span class="editorial text-2xl text-muted">
+                        {product.title}
+                      </span>
+                    </div>
                   )}
 
-                  <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
-                    {product.title}
-                  </h3>
-
-                  {product.description && (
-                    <p class="mt-1 text-[10px] leading-relaxed text-muted">
-                      {product.description}
-                    </p>
-                  )}
+                  <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
+                    ↗
+                  </span>
 
                 </div>
 
-                <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
+                <div class="flex items-baseline justify-between gap-3 pt-[18px]">
+                  <div class="min-w-0">
 
-              </div>
+                    <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
+                      {product.title}
+                    </h3>
 
-            </a>
-          </article>
-        ))}
+                    {(product.tag || product.description) && (
+                      <p class="mt-1 text-[10px] uppercase tracking-[.18em] leading-relaxed text-muted">
+                        {product.tag || product.description}
+                      </p>
+                    )}
 
+                  </div>
+
+                  <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
+                </div>
+
+              </a>
+            </article>
+          ))}
+
+        </div>
       </div>
+    </section>
+  )}
 
-    </div>
-  </section>
-)}
+  <!-- PC+ABS FIBER RUNNER (LSZH) -->
+  {pcAbsSection && (
+    <section
+      id="pc-abs-products"
+      class="relative pt-12 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24"
+    >
+      <div class="mx-auto w-[92%] max-w-[1240px]">
+
+        <!-- SECTION HEADING -->
+        <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-12">
+
+          <div class="max-w-2xl">
+            <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
+              {pcAbsSection.eyebrow}
+            </span>
+
+            <h2 class="editorial mt-4 text-[36px] font-medium leading-[1.05] tracking-[-.01em] text-ink sm:text-4xl lg:text-[58px]">
+              {pcAbsSection.title}
+            </h2>
+          </div>
+
+          <a
+            href={pcAbsUrl}
+            class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
+          >
+            {pcAbsSection.viewAllText}
+            <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
+          </a>
+
+        </div>
+
+        <!-- PC+ABS PRODUCT GRID -->
+        <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-[34px] lg:gap-y-9">
+
+          {pcAbsSection.items.slice(0, 6).map((product) => (
+            <article class="group min-w-0">
+
+              <a href={pcAbsUrl} class="block text-ink" aria-label={product.title}>
+
+                <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
+
+                  {product.image ? (
+                    <img
+                      src={product.image}
+                      alt={product.title}
+                      class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : (
+                    <div class="flex h-full w-full items-center justify-center p-6">
+                      <span class="editorial text-2xl text-muted">
+                        {product.title}
+                      </span>
+                    </div>
+                  )}
+
+                  <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
+                    ↗
+                  </span>
+
+                </div>
+
+                <div class="flex items-baseline justify-between gap-3 pt-[18px]">
+                  <div class="min-w-0">
+
+                    {product.tag && (
+                      <p class="mb-2 text-[10px] font-semibold uppercase tracking-[.16em] text-navy">
+                        {product.tag}
+                      </p>
+                    )}
+
+                    <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
+                      {product.title}
+                    </h3>
+
+                    {product.description && (
+                      <p class="mt-1 text-[10px] leading-relaxed text-muted">
+                        {product.description}
+                      </p>
+                    )}
+
+                  </div>
+
+                  <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
+                </div>
+
+              </a>
+            </article>
+          ))}
+
+        </div>
+      </div>
+    </section>
+  )}
+
+</div>
+
  
 {/* ENGINEERING & CAD SPECS */}
 {cadItems.length > 0 && (

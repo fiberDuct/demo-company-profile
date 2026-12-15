@@ -16,7 +16,7 @@
     "image": "/images/banner-T2-scaled.webp",
     "primaryButtonText": "Explore Products",
     "primaryButtonLink": "#ppo-products",
-    "secondaryButtonText": "REQUEST QUOTE →",
+    "secondaryButtonText": "Request Quote",
     "secondaryButtonLink": "/contact/",
     "features": [
       {

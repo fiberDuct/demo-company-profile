@@ -268,31 +268,44 @@ const faqItems = home.faq?.items || [];
 )}
 
   
+
 <!-- PC+ABS FIBER RUNNER (LSZH) -->
 {pcAbsSection && (
-  <section id="pc-abs-products" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
-    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
+  <section
+    id="pc-abs-products"
+    class="relative isolate my-10 bg-white py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
+  >
+
+    <!-- LUMEN80 DIAGONAL BLUE BACKGROUND -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 -z-10 skew-y-[-8deg] bg-[#E0F2FE]"
+    ></div>
+
+    <div class="relative mx-auto w-[92%] max-w-[1240px]">
 
       <!-- SECTION HEADING -->
-      <div class="mb-10 flex flex-col gap-6 sm:mb-12 sm:flex-row sm:items-end sm:justify-between">
+      <div class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between lg:mb-[60px]">
 
         <div class="max-w-2xl">
-          <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
-            <span class="h-px w-9 bg-navy"></span>
+          <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy">
             {pcAbsSection.eyebrow}
           </span>
 
-          <h2 class="editorial mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+          <h2 class="editorial mt-4 text-[36px] font-medium leading-[1.05] tracking-[-.01em] text-ink sm:text-4xl lg:text-[58px]">
             {pcAbsSection.title}
           </h2>
         </div>
 
         <a
           href={pcAbsUrl}
-          class="group inline-flex w-fit shrink-0 items-center gap-3 border-b border-ink/30 pb-2 text-xs font-bold text-ink transition hover:border-navy hover:text-navy"
+          class="group inline-flex w-fit shrink-0 items-center gap-2 pb-1 text-[10px] font-semibold uppercase tracking-[.14em] text-navy transition-colors hover:text-ink"
         >
           {pcAbsSection.viewAllText}
-          <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">
+          <span
+            aria-hidden="true"
+            class="transition-transform duration-300 group-hover:translate-x-1"
+          >
             →
           </span>
         </a>
@@ -300,68 +313,69 @@ const faqItems = home.faq?.items || [];
       </div>
 
       <!-- PRODUCT GRID -->
-      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+      <div class="grid grid-cols-3 gap-x-[34px] gap-y-9 max-[1080px]:grid-cols-2 max-[620px]:grid-cols-1 max-[620px]:gap-y-8">
 
         {pcAbsSection.items.slice(0, 6).map((product) => (
           <article class="group min-w-0">
 
             <a
               href={pcAbsUrl}
-              class="block"
+              class="block text-ink"
               aria-label={product.title}
             >
 
               <!-- PRODUCT IMAGE -->
-              <div class="relative overflow-hidden border border-line bg-white">
+              <div class="relative aspect-[3/4] w-full overflow-hidden border border-line bg-white">
 
                 {product.image ? (
                   <img
                     src={product.image}
                     alt={product.title}
-                    class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.04]"
+                    class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                     loading="lazy"
                     decoding="async"
                   />
                 ) : (
-                  <div class="flex aspect-[4/3] items-center justify-center p-6">
+                  <div class="flex h-full w-full items-center justify-center p-6">
                     <span class="editorial text-2xl text-muted">
                       {product.title}
                     </span>
                   </div>
                 )}
 
-                <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-all duration-300 group-hover:opacity-100">
+                <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-lg text-navy opacity-0 shadow-sm transition-opacity duration-300 group-hover:opacity-100">
                   ↗
                 </span>
 
               </div>
 
-              <!-- PRODUCT INFO -->
-              <div class="border-b border-line py-5">
+              <!-- PRODUCT INFORMATION -->
+              <div class="flex items-baseline justify-between gap-3 pt-[18px]">
 
-                {product.tag && (
-                  <p class="mb-2 text-[10px] font-bold uppercase tracking-[.16em] text-navy">
-                    {product.tag}
-                  </p>
-                )}
+                <div class="min-w-0">
 
-                <div class="flex items-start justify-between gap-4">
+                  {product.tag && (
+                    <p class="mb-2 text-[10px] font-semibold uppercase tracking-[.16em] text-navy">
+                      {product.tag}
+                    </p>
+                  )}
 
-                  <div class="min-w-0">
-                    <h3 class="text-base font-bold leading-snug text-ink transition-colors group-hover:text-navy sm:text-lg">
-                      {product.title}
-                    </h3>
+                  <h3 class="editorial text-xl font-medium leading-tight text-ink transition-colors group-hover:text-navy sm:text-2xl">
+                    {product.title}
+                  </h3>
 
-                    <p class="mt-2 text-sm leading-6 text-muted">
+                  {product.description && (
+                    <p class="mt-1 text-[10px] leading-relaxed text-muted">
                       {product.description}
                     </p>
-                  </div>
-
-                  <span class="mt-1 shrink-0 text-lg text-muted transition-transform group-hover:translate-x-1 group-hover:text-navy">
-                    →
-                  </span>
+                  )}
 
                 </div>
+
+                <span class="shrink-0 text-sm text-navy transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
+
               </div>
 
             </a>
@@ -373,7 +387,6 @@ const faqItems = home.faq?.items || [];
     </div>
   </section>
 )}
-
  
 {/* ENGINEERING & CAD SPECS */}
 {cadItems.length > 0 && (

@@ -478,11 +478,19 @@ const faqItems = home.faq?.items || [];
 )}
 
  
-{/* APPLICATIONS & SECTORS */}
-<section id="solutions" class="bg-[#F5FAFD] py-16 md:py-20 lg:py-24">
-  <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-6 md:gap-12 lg:grid-cols-2 lg:gap-16 lg:px-10">
 
-    {/* SOLUTIONS IMAGE */}
+<!-- APPLICATIONS & SECTORS -->
+<section id="solutions" class="relative isolate my-8 py-16 md:py-20 lg:py-24">
+
+  <!-- LUMEN80 DIAGONAL BACKGROUND -->
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute -inset-y-[45px] inset-x-0 -z-10 bg-[#E0F2FE] skew-y-[-8deg]"
+  ></div>
+
+  <div class="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-6 md:gap-12 lg:grid-cols-2 lg:gap-16 lg:px-10">
+
+    <!-- SOLUTIONS IMAGE -->
     <div
       class="js-lightbox-trigger group relative min-w-0 cursor-pointer overflow-hidden border border-line bg-white"
       data-full-img={home.solutions.image}
@@ -514,19 +522,6 @@ const faqItems = home.faq?.items || [];
       </span>
     </div>
 
-   
-
-<!-- SOLUTIONS SECTION -->
-<section class="relative isolate my-8 py-14 lg:py-20">
-
-  <!-- LUMEN80 DIAGONAL BACKGROUND -->
-  <div
-    aria-hidden="true"
-    class="pointer-events-none absolute -inset-y-[35px] inset-x-0 -z-10 bg-[#E0F2FE] skew-y-[-8deg]"
-  ></div>
-
-  <div class="relative z-10 mx-auto w-[92%] max-w-[1240px]">
-
     <!-- SOLUTIONS CONTENT -->
     <div class="max-w-xl lg:py-8">
       <span class="eyebrow inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.2em] text-navy sm:text-xs">
@@ -555,6 +550,7 @@ const faqItems = home.faq?.items || [];
 
   </div>
 </section>
+
 
 {/* CAPABILITIES - LUMEN MATERIALS STRIP */}
 <section id="capabilities" class="bg-white py-16 md:py-20 lg:py-24">

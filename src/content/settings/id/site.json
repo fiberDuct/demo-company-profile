@@ -17,16 +17,16 @@
   "header": {
     "logo_image": "/images/logo-fiber-duct.webp",
     "logo_text": "FIBER DUCT",
-    "contact_text": "MINTA PENAWARAN →",
-    "contact_text_mobile": "AJUKAN →",
+    "contact_text": "Minta Penawaran",
+    "contact_text_mobile": "Ajukan",
     "contact_link": "/id/contact/",
     "navigation": [
       {
-        "label": "BERANDA",
+        "label": "Beranda",
         "url": "/id/"
       },
       {
-        "label": "TENTANG KAMI",
+        "label": "Tentang Kami",
         "url": "/id/about/"
       },
       {
@@ -38,7 +38,7 @@
         "url": "/id/pc-abs/"
       },
       {
-        "label": "BLOG",
+        "label": "Blog",
         "url": "/id/blog/"
       }
     ]

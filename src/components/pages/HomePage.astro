@@ -155,34 +155,121 @@ const faqItems = home.faq?.items || [];
 </section>
 
 <!-- APPLICATIONS -->
-  <section class="border-b border-line bg-white py-14 lg:py-16">
-    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
-      <div class="grid gap-8 lg:grid-cols-[.8fr_1.5fr] lg:items-end">
-        <div>
-          <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">Where We Connect</p>
-          <h2 class="editorial mt-3 text-4xl leading-tight sm:text-5xl">Infrastructure for a Connected World</h2>
-        </div>
-        <p class="max-w-2xl text-sm leading-7 text-muted">From high-density computing environments to communication networks, FIBER DUCT supports organized optical fiber routing for facilities where reliability, accessibility, and scalability matter.</p>
+  
+<section class="border-b border-line bg-white py-14 lg:py-16">
+  <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
+
+    <div class="grid gap-8 lg:grid-cols-[.8fr_1.5fr] lg:items-end">
+      <div>
+        <p class="eyebrow text-[10px] font-extrabold uppercase !text-navy">
+          Where We Connect
+        </p>
+
+        <h2 class="editorial mt-3 text-4xl leading-tight !text-ink sm:text-5xl">
+          Infrastructure for a Connected World
+        </h2>
       </div>
-      <div class="mt-9 grid gap-4 md:grid-cols-3">
-        <a href="/solutions/data-center/" class="group relative min-h-[245px] overflow-hidden bg-navy">
-          <img src="/images/data-center-editorial.webp" alt="Hyperscale data center server racks" class="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-500 group-hover:scale-105" onerror="this.style.display='none'">
-          <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/25 to-transparent"></div>
-          <div class="relative flex min-h-[245px] flex-col justify-end p-6 text-white"><p class="eyebrow text-[9px] font-bold uppercase text-blue-200">01 / Application</p><h3 class="editorial mt-2 text-3xl">Data Centers</h3><p class="mt-2 max-w-xs text-xs leading-5 text-blue-100">Structured fiber routing for high-density and hyperscale environments.</p><span class="mt-4 text-xs font-bold">Explore Solution ↗</span></div>
-        </a>
-        <a href="/solutions/telecommunication/" class="group relative min-h-[245px] overflow-hidden bg-[#173A68]">
-          <img src="/images/telecom-cable-management-editorial.webp" alt="Telecommunication network infrastructure" class="absolute inset-0 h-full w-full object-cover opacity-50 transition duration-500 group-hover:scale-105" onerror="this.style.display='none'">
-          <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/20 to-transparent"></div>
-          <div class="relative flex min-h-[245px] flex-col justify-end p-6 text-white"><p class="eyebrow text-[9px] font-bold uppercase text-blue-200">02 / Application</p><h3 class="editorial mt-2 text-3xl">Telecommunication</h3><p class="mt-2 max-w-xs text-xs leading-5 text-blue-100">Cable management support for telecom central offices and network facilities.</p><span class="mt-4 text-xs font-bold">Explore Solution ↗</span></div>
-        </a>
-        <a href="/solutions/enterprise-network/" class="group relative min-h-[245px] overflow-hidden bg-[#34516F]">
-          <img src="/images/enterprise-network-editorial.webp" alt="Enterprise network infrastructure" class="absolute inset-0 h-full w-full object-cover opacity-50 transition duration-500 group-hover:scale-105" onerror="this.style.display='none'">
-          <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/20 to-transparent"></div>
-          <div class="relative flex min-h-[245px] flex-col justify-end p-6 text-white"><p class="eyebrow text-[9px] font-bold uppercase text-blue-200">03 / Application</p><h3 class="editorial mt-2 text-3xl">Enterprise Network</h3><p class="mt-2 max-w-xs text-xs leading-5 text-blue-100">Organized optical routing for business-critical network infrastructure.</p><span class="mt-4 text-xs font-bold">Explore Solution ↗</span></div>
-        </a>
-      </div>
+
+      <p class="max-w-2xl text-sm leading-7 !text-muted">
+        From high-density computing environments to communication networks, FIBER DUCT supports organized optical fiber routing for facilities where reliability, accessibility, and scalability matter.
+      </p>
     </div>
-  </section>
+
+    <div class="mt-9 grid gap-4 md:grid-cols-3">
+
+      <!-- DATA CENTERS -->
+      <a href="/solutions/data-center/" class="group relative min-h-[245px] overflow-hidden bg-navy">
+        <img
+          src="/images/data-center-editorial.webp"
+          alt="Hyperscale data center server racks"
+          class="absolute inset-0 h-full w-full object-cover opacity-55 transition duration-500 group-hover:scale-105"
+          onerror="this.style.display='none'"
+        />
+
+        <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/25 to-transparent"></div>
+
+        <div class="relative flex min-h-[245px] flex-col justify-end p-6 !text-white">
+          <p class="eyebrow text-[9px] font-bold uppercase !text-blue-200">
+            01 / Application
+          </p>
+
+          <h3 class="editorial mt-2 text-3xl !text-white">
+            Data Centers
+          </h3>
+
+          <p class="mt-2 max-w-xs text-xs leading-5 !text-blue-100">
+            Structured fiber routing for high-density and hyperscale environments.
+          </p>
+
+          <span class="mt-4 text-xs font-bold !text-white">
+            Explore Solution ↗
+          </span>
+        </div>
+      </a>
+
+      <!-- TELECOMMUNICATION -->
+      <a href="/solutions/telecommunication/" class="group relative min-h-[245px] overflow-hidden bg-[#173A68]">
+        <img
+          src="/images/telecom-cable-management-editorial.webp"
+          alt="Telecommunication network infrastructure"
+          class="absolute inset-0 h-full w-full object-cover opacity-50 transition duration-500 group-hover:scale-105"
+          onerror="this.style.display='none'"
+        />
+
+        <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/20 to-transparent"></div>
+
+        <div class="relative flex min-h-[245px] flex-col justify-end p-6 !text-white">
+          <p class="eyebrow text-[9px] font-bold uppercase !text-blue-200">
+            02 / Application
+          </p>
+
+          <h3 class="editorial mt-2 text-3xl !text-white">
+            Telecommunication
+          </h3>
+
+          <p class="mt-2 max-w-xs text-xs leading-5 !text-blue-100">
+            Cable management support for telecom central offices and network facilities.
+          </p>
+
+          <span class="mt-4 text-xs font-bold !text-white">
+            Explore Solution ↗
+          </span>
+        </div>
+      </a>
+
+      <!-- ENTERPRISE NETWORK -->
+      <a href="/solutions/enterprise-network/" class="group relative min-h-[245px] overflow-hidden bg-[#34516F]">
+        <img
+          src="/images/enterprise-network-editorial.webp"
+          alt="Enterprise network infrastructure"
+          class="absolute inset-0 h-full w-full object-cover opacity-50 transition duration-500 group-hover:scale-105"
+          onerror="this.style.display='none'"
+        />
+
+        <div class="absolute inset-0 bg-gradient-to-t from-[#00183F] via-[#00183F]/20 to-transparent"></div>
+
+        <div class="relative flex min-h-[245px] flex-col justify-end p-6 !text-white">
+          <p class="eyebrow text-[9px] font-bold uppercase !text-blue-200">
+            03 / Application
+          </p>
+
+          <h3 class="editorial mt-2 text-3xl !text-white">
+            Enterprise Network
+          </h3>
+
+          <p class="mt-2 max-w-xs text-xs leading-5 !text-blue-100">
+            Organized optical routing for business-critical network infrastructure.
+          </p>
+
+          <span class="mt-4 text-xs font-bold !text-white">
+            Explore Solution ↗
+          </span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
 
 <!-- PRODUCTS -->
   <section class="bg-[#F7FAFC] py-16 lg:py-20">

@@ -1,5 +1,4 @@
 ---
-import "../../styles/ppo.css";
 import MainLayout from "../../layouts/MainLayout.astro";
 import QuoteSection from "../QuoteSection.astro";
 import CertificatesGrid from "../CertificatesGrid.astro";
@@ -31,429 +30,498 @@ const recentCases = home.cases?.items || [];
 ---
 
 <MainLayout title={meta.title} description={meta.description} lang={lang}>
-  
-{/* Product Hero */}
-<section class="py-14 lg:py-20">
-  <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16 lg:px-10">
+  <!-- PRODUCT HERO -->
+  <section class="bg-white py-16 sm:py-20 lg:py-28">
+    <div class="mx-auto grid w-[92%] max-w-7xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
+      <!-- HERO CONTENT -->
+      <div>
+        <p class="eyebrow mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+          <span class="h-px w-9 bg-navy"></span>
+          {hero.eyebrow}
+        </p>
 
-    {/* Hero Content */}
-    <div>
-      <p class="eyebrow mb-5 flex items-center gap-3 text-xs font-bold uppercase text-navy">
-        <span class="h-px w-8 bg-navy"></span>
-        {hero.eyebrow}
-      </p>
+        <h1 class="editorial max-w-3xl text-5xl font-medium leading-[.98] tracking-[-.025em] text-ink sm:text-6xl lg:text-7xl">
+          {hero.title}
+        </h1>
 
-      <h1 class="editorial text-5xl leading-[.98] text-ink sm:text-6xl lg:text-7xl">
-        {hero.title}
-      </h1>
+        <p class="mt-6 max-w-xl text-sm leading-7 text-muted sm:text-base sm:leading-8">
+          {hero.description}
+        </p>
 
-      <p class="mt-6 max-w-xl text-sm leading-7 text-muted sm:text-base">
-        {hero.description}
-      </p>
-
-      {/* Highlights */}
-      {hero.highlights && hero.highlights.length > 0 && (
-        <ul class="mt-6 flex flex-col gap-3">
-          {hero.highlights.map((item: string) => (
-            <li class="flex items-start gap-3 text-sm leading-6 text-ink">
-              <svg
-                class="mt-1 h-[18px] w-[18px] shrink-0 text-navy"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-
-      {/* Hero Actions */}
-      
-<div class="mt-8 grid w-full max-w-xl grid-cols-2 gap-4">
-  <a
-    href={getLocalizedPath('/contact/', lang)}
-    class="flex min-h-12 w-full items-center justify-center whitespace-nowrap bg-navy px-3 py-3 text-center text-sm font-semibold leading-5 !text-white transition hover:bg-ink"
-  >
-    {hero.button_quote_text || (
-      lang === 'id'
-        ? 'Minta Penawaran'
-        : lang === 'ko'
-          ? '견적 문의하기'
-          : 'Get a Quote'
-    )}
-  </a>
-
-  <a
-    href={hero.catalog_pdf || '/documents/PPO-Fiber-Raceway-Catalog.pdf'}
-    target="_blank"
-    rel="noopener noreferrer"
-    class="flex min-h-12 w-full items-center justify-center gap-2 whitespace-nowrap border border-navy px-3 py-3 text-center text-sm font-semibold leading-5 text-navy transition hover:bg-navy hover:!text-white"
-  >
-    <svg
-      class="h-4 w-4 shrink-0"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-      <polyline points="7 10 12 15 17 10" />
-      <line x1="12" y1="15" x2="12" y2="3" />
-    </svg>
-
-    <span>
-      {hero.button_catalog_text || (
-        lang === 'id'
-          ? 'Unduh Katalog'
-          : lang === 'ko'
-            ? '카탈로그 다운로드'
-            : 'Download Catalog'
-      )}
-    </span>
-  </a>
-</div>
-</div>
-
-{/* Hero Image */}
-<div class="relative flex items-center justify-center">
-  <div class="image-placeholder flex aspect-[4/3] w-full items-center justify-center overflow-hidden border border-line bg-white">
-  <img
-    src={hero.image || "/images/Banner-T7.webp"}
-    alt={hero.image_alt || hero.title}
-    loading="eager"
-    decoding="async"
-    class="h-full w-full object-contain object-center"
-  />
-</div>
-
-  {/* Image Lightbox Trigger */}
-  <div
-    class="js-lightbox-trigger absolute bottom-4 right-4 flex h-10 w-10 cursor-pointer items-center justify-center border border-line bg-white text-navy shadow-sm transition hover:bg-navy hover:text-white"
-    data-full-img={hero.image || "/images/Banner-T7.webp"}
-    data-title={hero.title}
-    data-spec={hero.eyebrow}
-    role="button"
-    tabindex="0"
-    aria-label={`View full image: ${hero.title}`}
-  >
-    <svg
-      class="h-4 w-4"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    >
-      <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
-    </svg>
-  </div>
-</div>
-
-  </div>
-</section>
-
-
-  <!-- Product Overview (2-Column: Swiper Carousel + Content) -->
-  {overview && (
-    <section class="section ppo-overview" id="overview">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{overview.eyebrow}</p>
-        <h2>{overview.title}</h2>
-      </div>
-
-      <div class="ppo-overview-container">
-        <!-- Left: Image Slider -->
-        <div class="ppo-overview-slider-wrap">
-          <div class="ppo-overview-slider" id="ppo-overview-slider">
-            {overview.images && overview.images.map((img: any, i: number) => (
-              <div class={`ppo-overview-slide js-lightbox-trigger ${i === 0 ? 'is-active' : ''}`} data-index={i} data-full-img={img.src} data-title={overview.title} data-spec={img.alt} role="button" tabindex="0" aria-label={`View full image: ${img.alt}`}>
-                <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
-              </div>
-            ))}
-            {overview.images && overview.images.length > 1 && (
-              <>
-                <button type="button" class="ppo-slider-arrow ppo-slider-prev" id="ppo-slider-prev" aria-label="Previous slide">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="15 18 9 12 15 6"></polyline>
-                  </svg>
-                </button>
-                <button type="button" class="ppo-slider-arrow ppo-slider-next" id="ppo-slider-next" aria-label="Next slide">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="9 18 15 12 9 6"></polyline>
-                  </svg>
-                </button>
-                <div class="ppo-slider-dots" id="ppo-slider-dots">
-                  {overview.images.map((_: any, i: number) => (
-                    <button type="button" class={`ppo-slider-dot ${i === 0 ? 'is-active' : ''}`} data-slide-to={i} aria-label={`Go to slide ${i + 1}`}></button>
-                  ))}
-                </div>
-              </>
-            )}
-          </div>
-        </div>
-
-        <!-- Right: Text Content -->
-        <div class="ppo-overview-content">
-          <div class="ppo-overview-paragraphs">
-            {overview.paragraphs ? (
-              overview.paragraphs.map((para: string) => (
-                <p>{para}</p>
-              ))
-            ) : (
-              <p>{overview.description}</p>
-            )}
-          </div>
-          {overview.badge_text && (
-            <div class="ppo-overview-badge-wrap">
-              <span class="ppo-overview-pill-badge">{overview.badge_text}</span>
-            </div>
-          )}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- Material Advantages Comparison Table -->
-  {material_table && (
-    <section class="section ppo-spec-section" id="specifications">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{material_table.eyebrow}</p>
-        <h2>{material_table.title}</h2>
-        {material_table.description && (
-          <p class="ppo-section-subtitle">{material_table.description}</p>
-        )}
-      </div>
-
-      <div class="table-container">
-        <table class="spec-table material-comparison-table">
-          <thead>
-            <tr>
-              {material_table.headers.map((h: string, idx: number) => (
-                <th class={idx === 3 ? "th-highlight" : ""}>{h}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {material_table.rows.map((row: string[]) => (
-              <tr>
-                <td class="prop-name"><strong>{row[0]}</strong></td>
-                <td>{row[1]}</td>
-                <td>{row[2]}</td>
-                <td class="prop-highlight"><strong>{row[3]}</strong></td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
-  )}
-
-  <!-- Main Duct Specifications & Cable Capacity -->
-  {capacity_table && (
-    <section class="section ppo-capacity-section" id="capacity">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{capacity_table.eyebrow}</p>
-        <h2>{capacity_table.title}</h2>
-        {capacity_table.description && (
-          <p class="ppo-section-subtitle">{capacity_table.description}</p>
-        )}
-      </div>
-
-      <div class="table-container">
-        <table class="spec-table capacity-matrix-table">
-          <thead>
-            <tr>
-              {capacity_table.headers.map((h: string) => (
-                <th>{h}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {capacity_table.rows.map((row: string[]) => (
-              <tr>
-                <td class="prop-name">{row[0]}</td>
-                <td>{row[1]}</td>
-                <td class="prop-val">{row[2]}</td>
-                <td class="prop-val">{row[3]}</td>
-                <td class="prop-val">{row[4]}</td>
-                <td class="prop-val">{row[5]}</td>
-                <td class="prop-val">{row[6]}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
-  )}
-
-  
-<!-- SYSTEM ACCESSORIES (ICE BLUE DIAGONAL BACKGROUND) -->
-{accessories && (
-  <div class="ppo-accessories-wrap">
-    <section
-      id="accessories"
-      class="section ppo-accessories-section band relative my-10 bg-transparent py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
-      style="--surface-diagonal: #E0F2FE;"
-    >
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{accessories.eyebrow}</p>
-        <h2>{accessories.title}</h2>
-        {accessories.description && (
-          <p class="ppo-section-subtitle">{accessories.description}</p>
-        )}
-      </div>
-
-      <div class="accessory-grid">
-        {accessories.items.map((item: any, idx: number) => (
-          <article
-            class="accessory-card js-lightbox-trigger"
-            data-full-img={item.image}
-            data-title={item.title}
-            data-spec={`${item.category} • ${item.spec}`}
-            role="button"
-            tabindex="0"
-            aria-label={`View accessory: ${item.title}`}
-          >
-            <div class="accessory-card-media">
-              <img
-                src={item.image}
-                alt={item.title}
-                loading="lazy"
-                decoding="async"
-              />
-
-              {item.video && idx < 8 && (
-                <button
-                  type="button"
-                  class="accessory-video-btn js-accessory-video-trigger"
-                  data-video-src={item.video}
-                  data-video-title={item.title}
-                  data-video-category={item.category}
-                  data-video-spec={item.spec}
-                  title={`Watch installation video: ${item.title}`}
-                  aria-label={`Watch installation video: ${item.title}`}
+        {hero.highlights && hero.highlights.length > 0 && (
+          <ul class="mt-7 flex flex-col gap-3">
+            {hero.highlights.map((item: string) => (
+              <li class="flex items-start gap-3 text-sm leading-6 text-ink">
+                <svg
+                  class="mt-1 h-[18px] w-[18px] shrink-0 text-navy"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
                 >
-                  <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" width="22" height="22">
-                    <rect x="2" y="5" width="24" height="18" rx="5" fill="#ffffff" stroke="currentColor" stroke-width="1.8" />
-                    <path d="M11.5 9.5v9l7-4.5z" fill="currentColor" />
-                  </svg>
-                </button>
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <!-- HERO ACTIONS -->
+        <div class="mt-8 grid w-full max-w-xl grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+          <a
+            href={getLocalizedPath('/contact/', lang)}
+            class="flex min-h-12 w-full items-center justify-center bg-navy px-5 py-3 text-center text-sm font-semibold leading-5 !text-white transition-colors duration-300 hover:bg-ink"
+          >
+            {hero.button_quote_text || (
+              lang === 'id'
+                ? 'Minta Penawaran'
+                : lang === 'ko'
+                  ? '견적 문의하기'
+                  : 'Get a Quote'
+            )}
+          </a>
+
+          <a
+            href={hero.catalog_pdf || '/documents/PPO-Fiber-Raceway-Catalog.pdf'}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex min-h-12 w-full items-center justify-center gap-2 border border-navy px-5 py-3 text-center text-sm font-semibold leading-5 text-navy transition-colors duration-300 hover:bg-navy hover:!text-white"
+          >
+            <svg
+              class="h-4 w-4 shrink-0"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>
+              {hero.button_catalog_text || (
+                lang === 'id'
+                  ? 'Unduh Katalog'
+                  : lang === 'ko'
+                    ? '카탈로그 다운로드'
+                    : 'Download Catalog'
+              )}
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- HERO IMAGE -->
+      <div class="relative flex items-center justify-center">
+        <div class="image-placeholder flex aspect-[4/3] w-full items-center justify-center overflow-hidden border border-line bg-[#F7FAFC]">
+          <img
+            src={hero.image || "/images/Banner-T7.webp"}
+            alt={hero.image_alt || hero.title}
+            loading="eager"
+            decoding="async"
+            class="h-full w-full object-contain object-center"
+          />
+        </div>
+
+        <!-- IMAGE LIGHTBOX TRIGGER -->
+        <div
+          class="js-lightbox-trigger absolute bottom-4 right-4 flex h-10 w-10 cursor-pointer items-center justify-center border border-line bg-white text-navy shadow-sm transition-colors duration-300 hover:bg-navy hover:text-white"
+          data-full-img={hero.image || "/images/Banner-T7.webp"}
+          data-title={hero.title}
+          data-spec={hero.eyebrow}
+          role="button"
+          tabindex="0"
+          aria-label={`View full image: ${hero.title}`}
+        >
+          <svg
+            class="h-4 w-4"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT OVERVIEW -->
+  {overview && (
+    <section class="bg-[#F7FAFC] py-20 sm:py-24 lg:py-28" id="overview">
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mb-10 max-w-3xl sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {overview.eyebrow}
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">
+            {overview.title}
+          </h2>
+        </div>
+
+        <div class="grid items-center gap-10 lg:grid-cols-[1.08fr_.92fr] lg:gap-16">
+          <!-- LEFT: IMAGE SLIDER -->
+          <div class="ppo-overview-slider-wrap min-w-0">
+            <div class="ppo-overview-slider relative aspect-[4/3] overflow-hidden border border-line bg-white" id="ppo-overview-slider">
+              {overview.images && overview.images.map((img: any, i: number) => (
+                <div
+                  class={`ppo-overview-slide js-lightbox-trigger absolute inset-0 cursor-pointer opacity-0 pointer-events-none transition-opacity duration-500 [&.is-active]:z-10 [&.is-active]:opacity-100 [&.is-active]:pointer-events-auto ${i === 0 ? 'is-active' : ''}`}
+                  data-index={i}
+                  data-full-img={img.src}
+                  data-title={overview.title}
+                  data-spec={img.alt}
+                  role="button"
+                  tabindex="0"
+                  aria-label={`View full image: ${img.alt}`}
+                >
+                  <img src={img.src} alt={img.alt} loading="lazy" decoding="async" class="h-full w-full object-contain p-5 sm:p-8" />
+                </div>
+              ))}
+
+              {overview.images && overview.images.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    class="ppo-slider-arrow ppo-slider-prev absolute left-4 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-line bg-white/95 text-navy shadow-sm transition-colors hover:bg-navy hover:text-white"
+                    id="ppo-slider-prev"
+                    aria-label="Previous slide"
+                  >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="ppo-slider-arrow ppo-slider-next absolute right-4 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center border border-line bg-white/95 text-navy shadow-sm transition-colors hover:bg-navy hover:text-white"
+                    id="ppo-slider-next"
+                    aria-label="Next slide"
+                  >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </button>
+                  <div class="ppo-slider-dots absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2" id="ppo-slider-dots">
+                    {overview.images.map((_: any, i: number) => (
+                      <button
+                        type="button"
+                        class={`ppo-slider-dot h-2 w-2 rounded-full bg-slate-300 transition-all duration-300 [&.is-active]:w-7 [&.is-active]:bg-navy ${i === 0 ? 'is-active' : ''}`}
+                        data-slide-to={i}
+                        aria-label={`Go to slide ${i + 1}`}
+                      ></button>
+                    ))}
+                  </div>
+                </>
               )}
             </div>
-
-            <div class="accessory-card-info">
-              <span class="accessory-category">{item.category}</span>
-              <h4>{item.title}</h4>
-              <span class="accessory-spec-badge">{item.spec}</span>
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  </div>
-)}
-
-
-  <!-- Installation System (2-Column Side-by-Side with Video Embed) -->
-  {installation_system && (
-    <section class="section ppo-installation-section" id="installation-system">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{installation_system.eyebrow}</p>
-        <h2>{installation_system.title}</h2>
-        {installation_system.description && (
-          <p class="ppo-section-subtitle">{installation_system.description}</p>
-        )}
-      </div>
-
-      <div class="ppo-media-cards-layout">
-        <div class="ppo-media-wrap">
-          <div class="ppo-video-responsive">
-            <video
-              src="/videos/Fiber_Raceway_System_Installation.mp4"
-              controls
-              preload="metadata"
-              playsinline
-              class="ppo-local-video"
-            ></video>
           </div>
-        </div>
 
-        <div class="ppo-side-cards">
-          {installation_system.items.map((card: any) => (
-            <div class="strength-card">
-              <h3 class="strength-title">{card.title}</h3>
-              <p class="strength-text">{card.description}</p>
+          <!-- RIGHT: TEXT CONTENT -->
+          <div class="ppo-overview-content">
+            <div class="ppo-overview-paragraphs space-y-5 text-sm leading-8 text-muted sm:text-base">
+              {overview.paragraphs ? (
+                overview.paragraphs.map((para: string) => (
+                  <p>{para}</p>
+                ))
+              ) : (
+                <p>{overview.description}</p>
+              )}
             </div>
-          ))}
+            {overview.badge_text && (
+              <div class="ppo-overview-badge-wrap mt-7">
+                <span class="ppo-overview-pill-badge inline-flex border border-navy/20 bg-white px-4 py-2 text-[10px] font-bold uppercase tracking-[.16em] text-navy">
+                  {overview.badge_text}
+                </span>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </section>
   )}
 
-  <!-- Structural Strength Verification (2-Column Side-by-Side with YouTube Embed) -->
-  {structural_strength && (
-    <section class="section ppo-strength-section" id="structural-strength">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{structural_strength.eyebrow}</p>
-        <h2>{structural_strength.title}</h2>
-        {structural_strength.description && (
-          <p class="ppo-section-subtitle">{structural_strength.description}</p>
-        )}
-      </div>
-
-      <div class="ppo-media-cards-layout">
-        <div class="ppo-media-wrap">
-          <div class="ppo-video-responsive">
-            <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2"
-              title="YouTube video player"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>
-        </div>
-
-        <div class="ppo-side-cards">
-          {structural_strength.items.map((card: any) => (
-            <div class="strength-card">
-              <h3 class="strength-title">{card.title}</h3>
-              <p class="strength-text">{card.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )}
-
-  <!-- OEM Customization (Full-width light blue section) -->
-  {customization && (
-    <div class="ppo-customization-wrap" id="customization">
-      <section class="section ppo-customization-section">
-        <div class="section-heading section-heading-center">
-          <p class="eyebrow">{customization.eyebrow}</p>
-          <h2>{customization.title}</h2>
-          {customization.description && (
-            <p class="ppo-section-subtitle">{customization.description}</p>
+  <!-- MATERIAL ADVANTAGES COMPARISON TABLE -->
+  {material_table && (
+    <section
+      class="relative isolate bg-transparent py-20 sm:py-24 lg:py-28 before:content-[''] before:absolute before:inset-0 before:z-[-1] before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:pointer-events-none"
+      id="specifications"
+      style="--surface-diagonal: #E0F2FE;"
+    >
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mb-10 max-w-3xl sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {material_table.eyebrow}
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">
+            {material_table.title}
+          </h2>
+          {material_table.description && (
+            <p class="mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{material_table.description}</p>
           )}
         </div>
 
-        <div class="customization-grid">
+        <div class="table-container overflow-x-auto border border-line bg-white shadow-[0_12px_40px_rgba(1,38,105,0.05)]">
+          <table class="spec-table material-comparison-table w-full min-w-[680px] border-collapse text-left text-sm">
+            <thead>
+              <tr>
+                {material_table.headers.map((h: string, idx: number) => (
+                  <th class={`border-b border-line px-5 py-4 text-[10px] font-bold uppercase tracking-[.14em] ${idx === 3 ? 'th-highlight bg-navy text-white' : 'bg-white text-ink'}`}>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {material_table.rows.map((row: string[]) => (
+                <tr class="transition-colors hover:bg-[#F7FAFC]">
+                  <td class="prop-name border-b border-line px-5 py-4 text-sm font-semibold text-ink"><strong>{row[0]}</strong></td>
+                  <td class="border-b border-line px-5 py-4 leading-6 text-muted">{row[1]}</td>
+                  <td class="border-b border-line px-5 py-4 leading-6 text-muted">{row[2]}</td>
+                  <td class="prop-highlight border-b border-line bg-[#F7FAFC] px-5 py-4 leading-6 text-ink"><strong>{row[3]}</strong></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- MAIN DUCT SPECIFICATIONS & CABLE CAPACITY -->
+  {capacity_table && (
+    <section class="bg-white py-20 sm:py-24 lg:py-28" id="capacity">
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mb-10 max-w-3xl sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {capacity_table.eyebrow}
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">
+            {capacity_table.title}
+          </h2>
+          {capacity_table.description && (
+            <p class="mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{capacity_table.description}</p>
+          )}
+        </div>
+
+        <div class="table-container overflow-x-auto border border-line bg-white shadow-[0_12px_40px_rgba(1,38,105,0.05)]">
+          <table class="spec-table capacity-matrix-table w-full min-w-[900px] border-collapse text-left text-sm">
+            <thead>
+              <tr>
+                {capacity_table.headers.map((h: string) => (
+                  <th class="border-b border-line bg-navy px-4 py-4 text-[10px] font-bold uppercase tracking-[.12em] text-white">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {capacity_table.rows.map((row: string[]) => (
+                <tr class="transition-colors hover:bg-[#F7FAFC]">
+                  <td class="prop-name border-b border-line px-4 py-4 font-semibold text-ink">{row[0]}</td>
+                  <td class="border-b border-line px-4 py-4 leading-6 text-muted">{row[1]}</td>
+                  <td class="prop-val border-b border-line px-4 py-4 text-ink">{row[2]}</td>
+                  <td class="prop-val border-b border-line px-4 py-4 text-ink">{row[3]}</td>
+                  <td class="prop-val border-b border-line px-4 py-4 text-ink">{row[4]}</td>
+                  <td class="prop-val border-b border-line px-4 py-4 text-ink">{row[5]}</td>
+                  <td class="prop-val border-b border-line px-4 py-4 text-ink">{row[6]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- SYSTEM ACCESSORIES -->
+  {accessories && (
+    <section
+      id="accessories"
+      class="relative isolate bg-transparent py-20 sm:py-24 lg:py-28 before:content-[''] before:absolute before:inset-0 before:z-[-1] before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:pointer-events-none"
+      style="--surface-diagonal: #E0F2FE;"
+    >
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {accessories.eyebrow}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">{accessories.title}</h2>
+          {accessories.description && (
+            <p class="mx-auto mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{accessories.description}</p>
+          )}
+        </div>
+
+        <div class="accessory-grid grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+          {accessories.items.map((item: any, idx: number) => (
+            <article
+              class="accessory-card js-lightbox-trigger group min-w-0 cursor-pointer border border-line bg-white transition-shadow duration-300 hover:shadow-[0_16px_40px_rgba(1,38,105,0.10)]"
+              data-full-img={item.image}
+              data-title={item.title}
+              data-spec={`${item.category} • ${item.spec}`}
+              role="button"
+              tabindex="0"
+              aria-label={`View accessory: ${item.title}`}
+            >
+              <div class="accessory-card-media relative aspect-[4/3] overflow-hidden bg-[#F7FAFC]">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-contain p-5 transition-transform duration-500 group-hover:scale-[1.03] sm:p-7"
+                />
+                {item.video && idx < 8 && (
+                  <button
+                    type="button"
+                    class="accessory-video-btn js-accessory-video-trigger absolute bottom-4 right-4 flex h-11 w-11 items-center justify-center border border-line bg-white text-navy shadow-sm transition-colors duration-300 hover:bg-navy hover:text-white"
+                    data-video-src={item.video}
+                    data-video-title={item.title}
+                    data-video-category={item.category}
+                    data-video-spec={item.spec}
+                    title={`Watch installation video: ${item.title}`}
+                    aria-label={`Watch installation video: ${item.title}`}
+                  >
+                    <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" width="22" height="22">
+                      <rect x="2" y="5" width="24" height="18" rx="5" fill="#ffffff" stroke="currentColor" stroke-width="1.8" />
+                      <path d="M11.5 9.5v9l7-4.5z" fill="currentColor" />
+                    </svg>
+                  </button>
+                )}
+              </div>
+              <div class="accessory-card-info p-5 sm:p-6">
+                <span class="accessory-category mb-2 block text-[10px] font-bold uppercase tracking-[.16em] text-navy">{item.category}</span>
+                <h3 class="editorial text-2xl font-medium leading-tight text-ink transition-colors group-hover:text-navy">{item.title}</h3>
+                <span class="accessory-spec-badge mt-4 inline-flex border border-line bg-[#F7FAFC] px-3 py-2 text-[10px] font-semibold uppercase tracking-[.12em] text-muted">{item.spec}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- INSTALLATION SYSTEM -->
+  {installation_system && (
+    <section class="bg-white py-20 sm:py-24 lg:py-28" id="installation-system">
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {installation_system.eyebrow}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">{installation_system.title}</h2>
+          {installation_system.description && (
+            <p class="mx-auto mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{installation_system.description}</p>
+          )}
+        </div>
+
+        <div class="ppo-media-cards-layout grid items-stretch gap-6 lg:grid-cols-[1.15fr_.85fr] lg:gap-8">
+          <div class="ppo-media-wrap min-w-0 overflow-hidden border border-line bg-[#F7FAFC] p-2 sm:p-3">
+            <div class="ppo-video-responsive aspect-video overflow-hidden bg-[#0B1728]">
+              <video
+                src="/videos/Fiber_Raceway_System_Installation.mp4"
+                controls
+                preload="metadata"
+                playsinline
+                class="ppo-local-video h-full w-full object-contain"
+              ></video>
+            </div>
+          </div>
+
+          <div class="ppo-side-cards grid content-start gap-4">
+            {installation_system.items.map((card: any) => (
+              <div class="strength-card border border-line bg-white p-6 transition-colors duration-300 hover:border-navy/40 sm:p-7">
+                <span class="mb-4 block h-px w-10 bg-navy"></span>
+                <h3 class="strength-title editorial text-2xl font-medium leading-tight text-ink">{card.title}</h3>
+                <p class="strength-text mt-3 text-sm leading-7 text-muted">{card.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- STRUCTURAL STRENGTH VERIFICATION -->
+  {structural_strength && (
+    <section
+      class="relative isolate bg-transparent py-20 sm:py-24 lg:py-28 before:content-[''] before:absolute before:inset-0 before:z-[-1] before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:pointer-events-none"
+      id="structural-strength"
+      style="--surface-diagonal: #F0EAF8;"
+    >
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {structural_strength.eyebrow}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">{structural_strength.title}</h2>
+          {structural_strength.description && (
+            <p class="mx-auto mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{structural_strength.description}</p>
+          )}
+        </div>
+
+        <div class="ppo-media-cards-layout grid items-stretch gap-6 lg:grid-cols-[1.15fr_.85fr] lg:gap-8">
+          <div class="ppo-media-wrap min-w-0 overflow-hidden border border-line bg-white p-2 sm:p-3">
+            <div class="ppo-video-responsive aspect-video overflow-hidden bg-[#0B1728]">
+              <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/zuNSaPQZPI0?si=NOLkcwW-Au1qvGc2"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                class="h-full w-full"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="ppo-side-cards grid content-start gap-4">
+            {structural_strength.items.map((card: any) => (
+              <div class="strength-card border border-line bg-white p-6 transition-colors duration-300 hover:border-navy/40 sm:p-7">
+                <span class="mb-4 block h-px w-10 bg-navy"></span>
+                <h3 class="strength-title editorial text-2xl font-medium leading-tight text-ink">{card.title}</h3>
+                <p class="strength-text mt-3 text-sm leading-7 text-muted">{card.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- OEM CUSTOMIZATION -->
+  {customization && (
+    <section class="bg-white py-20 sm:py-24 lg:py-28" id="customization">
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {customization.eyebrow}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">{customization.title}</h2>
+          {customization.description && (
+            <p class="mx-auto mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{customization.description}</p>
+          )}
+        </div>
+
+        <div class="customization-grid grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {customization.items.map((item: any) => (
             <article
-              class="customization-card js-lightbox-trigger"
+              class="customization-card js-lightbox-trigger group min-w-0 cursor-pointer overflow-hidden border border-line bg-white transition-shadow duration-300 hover:shadow-[0_16px_40px_rgba(1,38,105,0.10)]"
               data-full-img={item.image}
               data-title={item.title}
               data-spec={item.description}
@@ -461,144 +529,166 @@ const recentCases = home.cases?.items || [];
               tabindex="0"
               aria-label={`View customization: ${item.title}`}
             >
-              <div class="customization-media">
+              <div class="customization-media aspect-[4/3] overflow-hidden bg-[#F7FAFC]">
                 <img
                   src={item.image}
                   alt={item.title}
                   loading="lazy"
                   decoding="async"
+                  class="h-full w-full object-contain p-5 transition-transform duration-500 group-hover:scale-[1.03] sm:p-7"
                 />
               </div>
-              <div class="customization-info">
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
+              <div class="customization-info p-5 sm:p-6">
+                <span class="mb-3 block h-px w-9 bg-navy"></span>
+                <h3 class="editorial text-2xl font-medium leading-tight text-ink transition-colors group-hover:text-navy">{item.title}</h3>
+                <p class="mt-3 text-sm leading-7 text-muted">{item.description}</p>
               </div>
             </article>
           ))}
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
   )}
 
-  <!-- Certificates and Testing Reports -->
+  <!-- CERTIFICATES AND TESTING REPORTS -->
   {certificates_section && (
-    <section class="section ppo-cert-section" id="certificates">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{certificates_section.eyebrow}</p>
-        <h2>{certificates_section.title}</h2>
-        {certificates_section.description && (
-          <p class="ppo-section-subtitle">{certificates_section.description}</p>
-        )}
-      </div>
+    <section
+      class="relative isolate bg-transparent py-20 sm:py-24 lg:py-28 before:content-[''] before:absolute before:inset-0 before:z-[-1] before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:pointer-events-none"
+      id="certificates"
+      style="--surface-diagonal: #E0F2FE;"
+    >
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {certificates_section.eyebrow}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">{certificates_section.title}</h2>
+          {certificates_section.description && (
+            <p class="mx-auto mt-5 max-w-3xl text-sm leading-7 text-muted sm:text-base sm:leading-8">{certificates_section.description}</p>
+          )}
+        </div>
 
-      <div class="ppo-cert-cards-grid">
-        {certificates_section.items.map((cert: any) => (
-          <div class="ppo-cert-box">
-            <div class="ppo-cert-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              </svg>
+        <div class="ppo-cert-cards-grid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {certificates_section.items.map((cert: any) => (
+            <div class="ppo-cert-box border border-line bg-white p-6 sm:p-7">
+              <div class="ppo-cert-icon mb-5 flex h-11 w-11 items-center justify-center bg-[#F0EAF8] text-navy">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3 class="cert-title editorial text-2xl font-medium leading-tight text-ink">{cert.title}</h3>
+              <p class="cert-text mt-3 text-sm leading-7 text-muted">{cert.description}</p>
             </div>
-            <h4 class="cert-title">{cert.title}</h4>
-            <p class="cert-text">{cert.description}</p>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
 
-      <!-- Attached 4 Official Certificate Documents like in /about/ -->
-      <CertificatesGrid lang={lang} class="ppo-cert-documents-grid" />
+        <!-- ATTACHED OFFICIAL CERTIFICATE DOCUMENTS -->
+        <CertificatesGrid lang={lang} class="ppo-cert-documents-grid mt-10" />
+      </div>
     </section>
   )}
 
-  <!-- Recent Cases -->
+  <!-- RECENT CASES -->
   {recentCases.length > 0 && (
-    <section class="section ppo-cases-section" id="cases">
-      <div class="section-heading section-heading-center">
-        <p class="eyebrow">{lang === 'id' ? 'PROYEK TERBARU KAMI' : lang === 'ko' ? '최근 시공 및 공급 실적' : 'RECENT PROJECTS & DEPLOYMENTS'}</p>
-        <h2>{lang === 'id' ? 'Studi Kasus Proyek Fiber Raceway Zhongliang' : lang === 'ko' ? 'Zhongliang 광 레이스웨이 최근 실적' : 'Zhongliang Fiber Raceway Recent Cases'}</h2>
-      </div>
+    <section class="bg-white py-20 sm:py-24 lg:py-28" id="cases">
+      <div class="mx-auto w-[92%] max-w-7xl">
+        <div class="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <p class="eyebrow mb-4 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            {lang === 'id' ? 'PROYEK TERBARU KAMI' : lang === 'ko' ? '최근 시공 및 공급 실적' : 'RECENT PROJECTS & DEPLOYMENTS'}
+            <span class="h-px w-9 bg-navy"></span>
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl lg:text-6xl">
+            {lang === 'id' ? 'Studi Kasus Proyek Fiber Raceway Zhongliang' : lang === 'ko' ? 'Zhongliang 광 레이스웨이 최근 실적' : 'Zhongliang Fiber Raceway Recent Cases'}
+          </h2>
+        </div>
 
-      <div class="ppo-cases-grid">
-        {recentCases.map((item: any) => (
-          <article
-            class="case-card js-lightbox-trigger"
-            data-full-img={item.image}
-            data-title={item.title}
-            data-spec={`${item.location} • ${item.category}`}
-            role="button"
-            tabindex="0"
-            aria-label={`View project: ${item.title}`}
-          >
-            <div class="case-card-media">
-              <img
-                src={item.image}
-                alt={item.title}
-                loading="lazy"
-                decoding="async"
-              />
-              <span class="case-location-badge">{item.location}</span>
-            </div>
-            <div class="case-card-body">
-              <p class="case-category">{item.category}</p>
-              <h3>{item.title}</h3>
-              <p class="case-desc">{item.description}</p>
-            </div>
-          </article>
-        ))}
+        <div class="ppo-cases-grid grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+          {recentCases.map((item: any) => (
+            <article
+              class="case-card js-lightbox-trigger group min-w-0 cursor-pointer overflow-hidden border border-line bg-white transition-shadow duration-300 hover:shadow-[0_16px_40px_rgba(1,38,105,0.10)]"
+              data-full-img={item.image}
+              data-title={item.title}
+              data-spec={`${item.location} • ${item.category}`}
+              role="button"
+              tabindex="0"
+              aria-label={`View project: ${item.title}`}
+            >
+              <div class="case-card-media relative aspect-[4/3] overflow-hidden bg-[#F7FAFC]">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                />
+                <span class="case-location-badge absolute bottom-4 left-4 bg-white px-3 py-2 text-[10px] font-bold uppercase tracking-[.12em] text-navy shadow-sm">{item.location}</span>
+              </div>
+              <div class="case-card-body p-5 sm:p-6">
+                <p class="case-category mb-3 text-[10px] font-bold uppercase tracking-[.16em] text-navy">{item.category}</p>
+                <h3 class="editorial text-2xl font-medium leading-tight text-ink transition-colors group-hover:text-navy">{item.title}</h3>
+                <p class="case-desc mt-3 text-sm leading-7 text-muted">{item.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   )}
 
-  <!-- FAQs -->
+  <!-- FAQS -->
   {faqs && faqs.length > 0 && (
-    <div class="faq-section-wrap" id="faqs">
-      <section class="faq-section">
-        <div class="faq-inner">
-          <div class="faq-header">
-            <p class="eyebrow">FAQS</p>
-            <h2>{lang === 'id' ? 'Pertanyaan yang Sering Diajukan' : lang === 'ko' ? '자주 묻는 질문 (FAQ)' : 'PPO Fiber Optic Raceway FAQs'}</h2>
-            <p class="faq-subtitle">
-              {lang === 'id' 
-                ? 'Jawaban cepat seputar material PPO, pemasangan snap-fit, dan sertifikasi proyek data center.' 
-                : lang === 'ko' 
-                ? 'PPO 소재, 스냅핏 설치 및 데이터센터 인증 관련 주요 문의사항입니다.' 
+    <section class="relative isolate bg-transparent py-20 sm:py-24 lg:py-28 before:content-[''] before:absolute before:inset-0 before:z-[-1] before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:pointer-events-none" id="faqs" style="--surface-diagonal: #F0EAF8;">
+      <div class="mx-auto grid w-[92%] max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
+        <div class="faq-header">
+          <p class="eyebrow mb-4 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] text-navy sm:text-xs">
+            <span class="h-px w-9 bg-navy"></span>
+            FAQS
+          </p>
+          <h2 class="editorial text-4xl font-medium leading-[1.08] tracking-[-.02em] text-ink sm:text-5xl">
+            {lang === 'id' ? 'Pertanyaan yang Sering Diajukan' : lang === 'ko' ? '자주 묻는 질문 (FAQ)' : 'PPO Fiber Optic Raceway FAQs'}
+          </h2>
+          <p class="faq-subtitle mt-5 text-sm leading-7 text-muted sm:text-base">
+            {lang === 'id'
+              ? 'Jawaban cepat seputar material PPO, pemasangan snap-fit, dan sertifikasi proyek data center.'
+              : lang === 'ko'
+                ? 'PPO 소재, 스냅핏 설치 및 데이터센터 인증 관련 주요 문의사항입니다.'
                 : 'Key questions and answers regarding PPO materials, snap-fit deployment, and certifications.'}
-            </p>
-            <div class="faq-header-cta">
-              <p class="faq-contact-note">{lang === 'id' ? 'Masih ada pertanyaan?' : lang === 'ko' ? '추가 문의사항이 있으신가요?' : 'Still have questions?'}</p>
-              <a href="#quote" class="btn btn-outline-sm">{lang === 'id' ? 'Hubungi Tim Kami' : lang === 'ko' ? '문의하기' : 'Contact our team'}</a>
-            </div>
-          </div>
-
-          <div class="faq-list">
-            {faqs.map((faq: any, idx: number) => (
-              <details class="faq-item" open={idx === 0}>
-                <summary class="faq-question">
-                  <span class="faq-q-num">{String(idx + 1).padStart(2, '0')}</span>
-                  <span class="faq-q-text">{faq.question}</span>
-                  <span class="faq-chevron" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path class="faq-icon-v" d="M9 4V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                      <path class="faq-icon-h" d="M4 9H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                    </svg>
-                  </span>
-                </summary>
-                <div class="faq-answer">
-                  <div class="faq-answer-inner">
-                    <p>{faq.answer}</p>
-                  </div>
-                </div>
-              </details>
-            ))}
+          </p>
+          <div class="faq-header-cta mt-7 border-t border-line pt-5">
+            <p class="faq-contact-note mb-3 text-sm font-semibold text-ink">{lang === 'id' ? 'Masih ada pertanyaan?' : lang === 'ko' ? '추가 문의사항이 있으신가요?' : 'Still have questions?'}</p>
+            <a href="#quote" class="inline-flex min-h-11 items-center justify-center border border-navy px-5 py-3 text-xs font-bold uppercase tracking-[.12em] text-navy transition-colors hover:bg-navy hover:text-white">
+              {lang === 'id' ? 'Hubungi Tim Kami' : lang === 'ko' ? '문의하기' : 'Contact our team'}
+            </a>
           </div>
         </div>
-      </section>
-    </div>
+
+        <div class="faq-section-wrap faq-list divide-y divide-line border-y border-line bg-white/75">
+          {faqs.map((faq: any, idx: number) => (
+            <details class="faq-item group" open={idx === 0}>
+              <summary class="faq-question flex cursor-pointer list-none items-center gap-4 px-5 py-5 sm:px-7 sm:py-6 [&::-webkit-details-marker]:hidden">
+                <span class="faq-q-num shrink-0 text-[10px] font-bold tracking-[.12em] text-navy">{String(idx + 1).padStart(2, '0')}</span>
+                <span class="faq-q-text flex-1 text-sm font-semibold leading-6 text-ink sm:text-base">{faq.question}</span>
+                <span class="faq-chevron flex h-8 w-8 shrink-0 items-center justify-center border border-line text-navy transition-transform duration-300 group-open:rotate-45" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="faq-icon-v" d="M9 4V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <path class="faq-icon-h" d="M4 9H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-answer overflow-hidden">
+                <div class="faq-answer-inner px-5 pb-6 pl-12 text-sm leading-7 text-muted sm:px-7 sm:pb-7 sm:pl-16">
+                  <p>{faq.answer}</p>
+                </div>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
   )}
-
-
-
-
 
   <script>
     // FAQ accordion: fluid, seamless animation + one-open-at-a-time matching HomePage
@@ -787,9 +877,6 @@ const recentCases = home.cases?.items || [];
 
     initOverviewSlider();
   </script>
-
-
-
 
   <div id="quote">
     <QuoteSection lang={lang} />

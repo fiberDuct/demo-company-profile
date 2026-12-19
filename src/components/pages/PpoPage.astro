@@ -295,66 +295,73 @@ const recentCases = home.cases?.items || [];
     </section>
   )}
 
-  <!-- System Accessories (Full-width light blue section) -->
-  {accessories && (
-    <div class="band-featured relative isolate my-10 bg-transparent py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
-  style="--surface-diagonal: #E0F2FE;" id="accessories">
-      <section class="section ppo-accessories-section>
-        <div class="section-heading section-heading-center">
-          <p class="eyebrow">{accessories.eyebrow}</p>
-          <h2>{accessories.title}</h2>
-          {accessories.description && (
-            <p class="ppo-section-subtitle">{accessories.description}</p>
-          )}
-        </div>
+  
+<!-- SYSTEM ACCESSORIES (ICE BLUE DIAGONAL BACKGROUND) -->
+{accessories && (
+  <div class="ppo-accessories-wrap">
+    <section
+      id="accessories"
+      class="section ppo-accessories-section band relative my-10 bg-transparent py-[100px] pb-[90px] lg:py-[150px] lg:pb-[140px]"
+      style="--surface-diagonal: #E0F2FE;"
+    >
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow">{accessories.eyebrow}</p>
+        <h2>{accessories.title}</h2>
+        {accessories.description && (
+          <p class="ppo-section-subtitle">{accessories.description}</p>
+        )}
+      </div>
 
-        <div class="accessory-grid">
-          {accessories.items.map((item: any, idx: number) => (
-            <article
-              class="accessory-card js-lightbox-trigger"
-              data-full-img={item.image}
-              data-title={item.title}
-              data-spec={`${item.category} • ${item.spec}`}
-              role="button"
-              tabindex="0"
-              aria-label={`View accessory: ${item.title}`}
-            >
-              <div class="accessory-card-media">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  loading="lazy"
-                  decoding="async"
-                />
-                {item.video && idx < 8 && (
-                  <button
-                    type="button"
-                    class="accessory-video-btn js-accessory-video-trigger"
-                    data-video-src={item.video}
-                    data-video-title={item.title}
-                    data-video-category={item.category}
-                    data-video-spec={item.spec}
-                    title={`Watch installation video: ${item.title}`}
-                    aria-label={`Watch installation video: ${item.title}`}
-                  >
-                    <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" width="22" height="22">
-                      <rect x="2" y="5" width="24" height="18" rx="5" fill="#ffffff" stroke="currentColor" stroke-width="1.8" />
-                      <path d="M11.5 9.5v9l7-4.5z" fill="currentColor" />
-                    </svg>
-                  </button>
-                )}
-              </div>
-              <div class="accessory-card-info">
-                <span class="accessory-category">{item.category}</span>
-                <h4>{item.title}</h4>
-                <span class="accessory-spec-badge">{item.spec}</span>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-    </div>
-  )}
+      <div class="accessory-grid">
+        {accessories.items.map((item: any, idx: number) => (
+          <article
+            class="accessory-card js-lightbox-trigger"
+            data-full-img={item.image}
+            data-title={item.title}
+            data-spec={`${item.category} • ${item.spec}`}
+            role="button"
+            tabindex="0"
+            aria-label={`View accessory: ${item.title}`}
+          >
+            <div class="accessory-card-media">
+              <img
+                src={item.image}
+                alt={item.title}
+                loading="lazy"
+                decoding="async"
+              />
+
+              {item.video && idx < 8 && (
+                <button
+                  type="button"
+                  class="accessory-video-btn js-accessory-video-trigger"
+                  data-video-src={item.video}
+                  data-video-title={item.title}
+                  data-video-category={item.category}
+                  data-video-spec={item.spec}
+                  title={`Watch installation video: ${item.title}`}
+                  aria-label={`Watch installation video: ${item.title}`}
+                >
+                  <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false" width="22" height="22">
+                    <rect x="2" y="5" width="24" height="18" rx="5" fill="#ffffff" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M11.5 9.5v9l7-4.5z" fill="currentColor" />
+                  </svg>
+                </button>
+              )}
+            </div>
+
+            <div class="accessory-card-info">
+              <span class="accessory-category">{item.category}</span>
+              <h4>{item.title}</h4>
+              <span class="accessory-spec-badge">{item.spec}</span>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  </div>
+)}
+
 
   <!-- Installation System (2-Column Side-by-Side with Video Embed) -->
   {installation_system && (

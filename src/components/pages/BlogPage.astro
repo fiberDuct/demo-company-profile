@@ -60,54 +60,60 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
   
 
 {/* BLOG HERO */}
-<section class="relative overflow-hidden bg-[#E0F2FE]">
-  <div class="absolute inset-y-0 right-0 hidden w-1/2 lg:block">
-    <img
-      src={hero.image || "/images/Banner-17.webp"}
-      alt={hero.title}
-      class="h-full w-full object-cover"
-      loading="eager"
-      decoding="async"
-    />
-    <div class="absolute inset-0 bg-gradient-to-r from-[#E0F2FE] via-[#E0F2FE]/70 to-transparent"></div>
-  </div>
-
-  <div class="relative mx-auto max-w-7xl px-5 py-16 sm:px-6 lg:px-10 lg:py-24">
-    <div class="max-w-2xl">
-      <p class="eyebrow flex items-center gap-3 text-[10px] font-extrabold uppercase text-navy sm:text-xs">
-        <span class="h-px w-8 bg-navy"></span>
+<section
+  class="relative isolate bg-transparent before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:content-['']"
+  style="--surface-diagonal: #E0F2FE;"
+>
+  <div class="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-5 py-12 sm:px-6 sm:py-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14 lg:px-10 lg:py-20 xl:py-24">
+    {/* HERO CONTENT */}
+    <div class="order-1 min-w-0 max-w-2xl">
+      <p class="eyebrow flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-xs">
+        <span class="h-px w-8 shrink-0 bg-navy"></span>
         {hero.eyebrow}
       </p>
 
-      <h1 class="editorial mt-5 text-5xl leading-[.98] text-ink sm:text-6xl lg:text-7xl">
+      <h1 class="editorial mt-5 text-[clamp(2.5rem,8vw,3.75rem)] leading-[1.02] tracking-[-.02em] text-ink sm:text-6xl lg:text-[72px]">
         {hero.title}
       </h1>
 
-      <p class="mt-5 max-w-xl text-sm leading-7 text-muted sm:text-base">
+      <p class="mt-5 max-w-xl text-sm leading-7 text-muted sm:text-base sm:leading-8">
         {hero.description}
       </p>
 
       {hero.tagline && (
-        <p class="mt-4 text-sm font-semibold text-navy">
+        <p class="mt-4 text-xs font-semibold leading-6 text-navy sm:text-sm">
           {hero.tagline}
         </p>
       )}
 
       <a
         href="#quote"
-        class="mt-8 inline-flex items-center gap-4 bg-navy px-6 py-4 text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
+        class="mt-7 inline-flex min-h-11 items-center gap-4 bg-navy px-5 py-3 text-[11px] font-semibold uppercase tracking-[.12em] !text-white transition hover:bg-ink hover:!text-white sm:mt-8 sm:min-h-12 sm:px-6 sm:py-4 sm:text-xs"
       >
         {hero.button_quote || (lang === 'id' ? 'Dapatkan Solusi' : lang === 'ko' ? '솔루션 문의' : 'Get Solution')}
         <span aria-hidden="true" class="!text-white">↗</span>
       </a>
+    </div>
+
+    {/* HERO IMAGE */}
+    <div class="order-2 min-w-0 lg:pl-2">
+      <div class="image-frame relative aspect-[16/10] w-full overflow-hidden border border-line bg-white sm:aspect-[16/9] lg:aspect-[4/3]">
+        <img
+          src={hero.image || "/images/Banner-17.webp"}
+          alt={hero.title}
+          class="absolute inset-0 block h-full w-full object-cover object-center"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
     </div>
   </div>
 </section>
 
 
 {/* BLOG CONTENT: MAIN + SIDEBAR */}
-<section class="bg-white py-12 lg:py-16">
-  <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,1fr)_310px] lg:gap-12 lg:px-10">
+<section class="bg-white py-12 sm:py-14 lg:py-20">
+  <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,1fr)_290px] lg:gap-12 lg:px-10 xl:grid-cols-[minmax(0,1fr)_300px]">
 
     {/* MAIN CONTENT */}
     <div class="min-w-0">
@@ -116,11 +122,11 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
       {hubs && (
         <section id="knowledge-hubs" class="mb-12">
           <div class="mb-7 max-w-2xl">
-            <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+            <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
               {hubs.eyebrow}
             </p>
 
-            <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+            <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
               {hubs.title}
             </h2>
 
@@ -134,29 +140,29 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
           <div class="grid grid-cols-1 gap-0 border-t border-line sm:grid-cols-2">
             {hubs.items.map((hub: any, index: number) => (
               <article
-                class="js-hub-filter group border-b border-line py-6 sm:px-5"
+                class="js-hub-filter group border-b border-line py-6 sm:px-5 sm:py-7"
                 data-hub-category={hub.category}
               >
                 <div class="flex items-center justify-between gap-4">
-                  <span class="text-2xl text-navy">{hub.icon}</span>
+                  <span class="text-xl text-navy sm:text-2xl">{hub.icon}</span>
                   <span class="editorial text-xl text-navy/40">
                     0{index + 1}
                   </span>
                 </div>
 
-                <h3 class="mt-4 text-base font-bold text-ink transition group-hover:text-navy">
+                <h3 class="mt-4 text-base font-semibold leading-snug text-ink transition group-hover:text-navy sm:text-lg">
                   {hub.title}
                 </h3>
 
-                <p class="mt-2 text-xs leading-6 text-muted">
+                <p class="mt-2 text-[13px] leading-6 text-muted sm:text-sm">
                   {hub.desc}
                 </p>
 
-                <p class="mt-3 text-[11px] leading-5 text-muted">
+                <p class="mt-3 text-[11px] leading-5 text-muted sm:text-xs">
                   {hub.topics}
                 </p>
 
-                <span class="mt-3 inline-block text-xs font-bold text-navy">
+                <span class="mt-3 inline-block text-[11px] font-semibold uppercase tracking-[.08em] text-navy sm:text-xs">
                   {hub.count}
                 </span>
               </article>
@@ -168,32 +174,32 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
       {/* FEATURED GUIDES */}
       {featured_guides && (
-        <section id="featured-guides" class="mb-14 border-y border-line py-9">
+        <section id="featured-guides" class="mb-12 border-y border-line py-8 sm:mb-14 sm:py-10">
           <div class="mb-7">
-            <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+            <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
               {featured_guides.eyebrow}
             </p>
 
-            <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+            <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
               {featured_guides.title}
             </h2>
           </div>
 
-          <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3 xl:gap-5">
             {featured_guides.items.map((guide: any, index: number) => (
               <a
                 href={getLocalizedPath(guide.link || "/blog/ppo-vs-pc-abs-comparison/", lang)}
-                class="group border border-line p-5 transition hover:border-navy"
+                class="group flex h-full flex-col border border-line bg-white p-5 transition-colors duration-300 hover:border-navy sm:p-6"
               >
-                <span class="editorial text-2xl text-navy/50">
+                <span class="editorial text-2xl text-navy/50 sm:text-3xl">
                   0{index + 1}
                 </span>
 
-                <h3 class="mt-4 text-base font-bold leading-snug text-ink group-hover:text-navy">
+                <h3 class="mt-4 text-base font-semibold leading-snug text-ink transition-colors group-hover:text-navy sm:text-lg">
                   {guide.title}
                 </h3>
 
-                <p class="mt-3 text-xs leading-6 text-muted">
+                <p class="mt-3 text-[13px] leading-6 text-muted sm:text-sm">
                   {guide.desc}
                 </p>
 
@@ -212,27 +218,27 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
       {/* FEATURED ARTICLE */}
       {articles.length > 0 && (
-        <section class="mb-12 border-b border-line pb-9">
-          <div class="grid grid-cols-1 gap-6 md:grid-cols-[1.15fr_1fr] md:items-center">
+        <section class="mb-12 border-b border-line pb-9 sm:mb-14 sm:pb-10">
+          <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:items-center lg:gap-8">
 
             {articles[0].data.cover && (
               <a
                 href={getLocalizedPath(`/blog/${articles[0].id}/`, lang)}
-                class="image-frame block overflow-hidden border border-line"
+                class="image-frame group block aspect-[16/10] w-full overflow-hidden border border-line bg-white"
               >
                 <img
                   src={articles[0].data.cover}
                   alt={articles[0].data.title}
                   loading="eager"
                   decoding="async"
-                  class="aspect-[16/10] w-full object-cover transition duration-500 hover:scale-105"
+                  class="block h-full w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
                 />
               </a>
             )}
 
             <div>
-              <div class="flex flex-wrap items-center gap-3 text-[11px]">
-                <span class="bg-[#E0F2FE] px-3 py-1 font-semibold text-navy">
+              <div class="flex flex-wrap items-center gap-2.5 text-[10px] sm:gap-3 sm:text-[11px]">
+                <span class="bg-[#E0F2FE] px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[.12em] text-navy sm:text-[10px]">
                   {articles[0].data.category}
                 </span>
 
@@ -241,7 +247,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
                 </time>
               </div>
 
-              <h2 class="editorial mt-4 text-3xl leading-tight text-ink sm:text-4xl">
+              <h2 class="editorial mt-4 text-[26px] leading-[1.08] tracking-[-.01em] text-ink sm:text-3xl lg:text-4xl">
                 <a
                   href={getLocalizedPath(`/blog/${articles[0].id}/`, lang)}
                   class="transition hover:text-navy"
@@ -250,13 +256,13 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
                 </a>
               </h2>
 
-              <p class="mt-3 text-sm leading-7 text-muted">
+              <p class="mt-3 text-[13px] leading-7 text-muted sm:text-sm">
                 {articles[0].data.description}
               </p>
 
               <a
                 href={getLocalizedPath(`/blog/${articles[0].id}/`, lang)}
-                class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-navy"
+                class="mt-5 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.12em] text-navy transition-colors hover:text-ink sm:text-xs"
               >
                 {latest_articles?.read_more || (lang === 'id' ? 'Baca Artikel' : lang === 'ko' ? '아티클 읽기' : 'Read Featured Article')}
                 <span>→</span>
@@ -271,11 +277,11 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
       <section id="articles">
 
         <div class="mb-7">
-          <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+          <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
             {latest_articles?.eyebrow || (lang === 'id' ? 'ARTIKEL TERBARU' : lang === 'ko' ? '최신 기술 아티클' : 'LATEST POSTS')}
           </p>
 
-          <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+          <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
             {latest_articles?.title || (lang === 'id' ? 'Artikel & Wawasan Terbaru' : lang === 'ko' ? '최신 광 레이스웨이 아티클' : 'Latest Fiber Raceway Articles')}
           </h2>
         </div>
@@ -283,7 +289,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
         {/* CATEGORY FILTER */}
         <div class="blog-categories mb-6 flex flex-wrap gap-2" aria-label="Article categories">
           <button
-            class="category-button active border border-navy bg-navy px-4 py-2.5 text-[11px] font-bold !text-white"
+            class="category-button active min-h-9 border border-navy bg-navy px-3 py-2 text-[10px] font-semibold uppercase tracking-[.08em] !text-white sm:px-4 sm:text-[11px]"
             type="button"
             data-category="All Articles"
             aria-pressed="true"
@@ -293,7 +299,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
           {categories.map((category) => (
             <button
-              class="category-button border border-line bg-white px-4 py-2.5 text-[11px] font-semibold text-muted transition hover:border-navy hover:text-navy"
+              class="category-button min-h-9 border border-line bg-white px-3 py-2 text-[10px] font-semibold uppercase tracking-[.08em] text-muted transition hover:border-navy hover:text-navy sm:px-4 sm:text-[11px]"
               type="button"
               data-category={category}
               aria-pressed="false"
@@ -304,13 +310,13 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
         </div>
 
         {/* SORTING */}
-        <div class="blog-toolbar mb-7 flex flex-wrap items-center justify-between gap-4 border-y border-line py-4">
-          <div class="toolbar-group flex items-center gap-2">
+        <div class="blog-toolbar mb-7 flex flex-col items-stretch justify-between gap-3 border-y border-line py-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+          <div class="toolbar-group flex min-w-0 items-center justify-between gap-3 sm:justify-start">
             <label for="blog-sort" class="text-xs text-muted">
               {sortLabel}:
             </label>
 
-            <select id="blog-sort" class="border border-line bg-white px-3 py-2 text-xs text-ink">
+            <select id="blog-sort" class="min-w-0 max-w-[68%] border border-line bg-white px-3 py-2 text-[11px] text-ink sm:max-w-none sm:text-xs">
               <option value="date-desc">{newestFirst}</option>
               <option value="date-asc">{oldestFirst}</option>
               <option value="title-asc">{titleAsc}</option>
@@ -318,12 +324,12 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
             </select>
           </div>
 
-          <div class="toolbar-group flex items-center gap-2">
+          <div class="toolbar-group flex min-w-0 items-center justify-between gap-3 sm:justify-start">
             <label for="blog-page-size" class="text-xs text-muted">
               {perPageLabel}:
             </label>
 
-            <select id="blog-page-size" class="border border-line bg-white px-3 py-2 text-xs text-ink">
+            <select id="blog-page-size" class="min-w-0 max-w-[68%] border border-line bg-white px-3 py-2 text-[11px] text-ink sm:max-w-none sm:text-xs">
               <option value="6" selected>6</option>
               <option value="12">12</option>
               <option value="18">18</option>
@@ -332,11 +338,11 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
         </div>
 
         {/* ARTICLE GRID */}
-        <div class="article-grid grid grid-cols-1 gap-7 sm:grid-cols-2 xl:grid-cols-3" id="article-grid">
+        <div class="article-grid grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 xl:grid-cols-3 xl:gap-x-5 xl:gap-y-9" id="article-grid">
           {articles.map((article) => (
             <article
               class:list={[
-                "article-card group min-w-0 border-b border-line pb-5",
+                "article-card group min-w-0 border-b border-line pb-6",
                 { "no-cover": !article.data.cover }
               ]}
               data-article-category={article.data.category}
@@ -345,7 +351,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
             >
               {article.data.cover && (
                 <a
-                  class="article-image-wrap image-frame mb-4 block overflow-hidden border border-line"
+                  class="article-image-wrap image-frame group/image mb-4 block aspect-[16/10] w-full overflow-hidden border border-line bg-white"
                   href={getLocalizedPath(`/blog/${article.id}/`, lang)}
                   aria-label={`Read ${article.data.title}`}
                 >
@@ -354,13 +360,13 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
                     alt={article.data.title}
                     loading="lazy"
                     decoding="async"
-                    class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
+                    class="block h-full w-full object-cover object-center transition duration-500 group-hover/image:scale-[1.04]"
                   />
                 </a>
               )}
 
               <div class="article-content">
-                <p class="article-meta flex flex-wrap items-center gap-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+                <p class="article-meta flex flex-wrap items-center gap-2 text-[9px] font-semibold uppercase tracking-[.12em] text-muted sm:text-[10px]">
                   <time datetime={getDateISO(article.data.date)}>
                     {getDateLabel(article.data.date)}
                   </time>
@@ -372,7 +378,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
                   </span>
                 </p>
 
-                <h3 class="editorial mt-3 text-2xl leading-tight text-ink">
+                <h3 class="editorial mt-3 text-[21px] leading-[1.12] tracking-[-.01em] text-ink sm:text-[22px] xl:text-2xl">
                   <a
                     href={getLocalizedPath(`/blog/${article.id}/`, lang)}
                     class="transition hover:text-navy"
@@ -381,12 +387,12 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
                   </a>
                 </h3>
 
-                <p class="article-excerpt mt-3 text-xs leading-6 text-muted">
+                <p class="article-excerpt mt-3 text-[12px] leading-6 text-muted sm:text-[13px]">
                   {article.data.description}
                 </p>
 
                 <a
-                  class="article-read-more mt-4 inline-flex text-xs font-bold text-navy"
+                  class="article-read-more mt-4 inline-flex text-[10px] font-semibold uppercase tracking-[.12em] text-navy transition-colors hover:text-ink sm:text-[11px]"
                   href={getLocalizedPath(`/blog/${article.id}/`, lang)}
                 >
                   {latest_articles?.read_more || (lang === 'id' ? 'Baca Artikel →' : lang === 'ko' ? '아티클 읽기 →' : 'Read Article →')}
@@ -401,12 +407,12 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
         </p>
 
         {/* PAGINATION */}
-        <nav class="blog-pagination mt-10 flex items-center justify-center gap-5" aria-label="Article pages">
+        <nav class="blog-pagination mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-5" aria-label="Article pages">
           <button
             type="button"
             id="blog-prev"
             disabled
-            class="border border-line px-4 py-2.5 text-xs font-semibold text-muted transition hover:border-navy hover:text-navy disabled:opacity-40"
+            class="min-h-10 border border-line px-3 py-2.5 text-[10px] font-semibold uppercase tracking-[.08em] text-muted transition hover:border-navy hover:text-navy disabled:opacity-40 sm:px-4 sm:text-xs"
           >
             {prevLabel}
           </button>
@@ -429,17 +435,17 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
     <aside class="space-y-6 lg:sticky lg:top-28 lg:self-start">
 
       {/* SEARCH */}
-      <form id="searchForm" class="flex border border-line" role="search">
+      <form id="searchForm" class="flex min-w-0 border border-line bg-white" role="search">
         <label for="articleSearch" class="sr-only">Search articles</label>
 
         <input
           id="articleSearch"
           type="search"
           placeholder={lang === 'id' ? 'Cari artikel...' : lang === 'ko' ? '아티클 검색...' : 'Search articles...'}
-          class="min-w-0 flex-1 bg-white px-4 py-3 text-xs outline-none focus:ring-2 focus:ring-navy/20"
+          class="min-w-0 flex-1 bg-white px-3 py-3 text-[11px] outline-none focus:ring-2 focus:ring-navy/20 sm:px-4 sm:text-xs"
         />
 
-        <button type="submit" class="bg-navy px-4 !text-white" aria-label="Search">
+        <button type="submit" class="shrink-0 bg-navy px-4 !text-white" aria-label="Search">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="7"/>
             <path stroke-linecap="round" d="m16 16 4 4"/>
@@ -449,8 +455,8 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 
       {/* SIDEBAR CATEGORIES */}
-      <section class="border border-line p-5">
-        <h2 class="text-sm font-bold text-ink">
+      <section class="border border-line bg-white p-4 sm:p-5">
+        <h2 class="editorial text-lg font-medium text-ink sm:text-xl">
           {lang === 'id' ? 'Kategori' : lang === 'ko' ? '카테고리' : 'Categories'}
         </h2>
 
@@ -459,7 +465,7 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
             <li>
               <button
                 type="button"
-                class="category-btn flex w-full items-center justify-between gap-3 text-left text-xs text-muted transition hover:text-navy"
+                class="category-btn flex w-full items-center justify-between gap-3 text-left text-[11px] text-muted transition hover:text-navy sm:text-xs"
                 data-category={category}
               >
                 <span>{category}</span>
@@ -472,8 +478,8 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 
       {/* POPULAR ARTICLES */}
-      <section class="border border-line p-5">
-        <h2 class="text-sm font-bold text-ink">
+      <section class="border border-line bg-white p-4 sm:p-5">
+        <h2 class="editorial text-lg font-medium text-ink sm:text-xl">
           {lang === 'id' ? 'Artikel Populer' : lang === 'ko' ? '인기 아티클' : 'Popular Articles'}
         </h2>
 
@@ -481,23 +487,23 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
           {articles.slice(0, 3).map((article) => (
             <a
               href={getLocalizedPath(`/blog/${article.id}/`, lang)}
-              class="group flex gap-3 border-b border-line pb-4 last:border-0 last:pb-0"
+              class="group flex min-w-0 gap-3 border-b border-line pb-4 last:border-0 last:pb-0"
             >
               {article.data.cover && (
                 <img
                   src={article.data.cover}
                   alt={article.data.title}
-                  class="h-16 w-20 shrink-0 object-cover"
+                  class="h-[68px] w-[88px] shrink-0 object-cover object-center sm:h-[72px] sm:w-24"
                   loading="lazy"
                 />
               )}
 
               <span class="min-w-0">
-                <strong class="block text-xs leading-5 text-ink transition group-hover:text-navy">
+                <strong class="block text-[11px] font-semibold leading-5 text-ink transition group-hover:text-navy sm:text-xs">
                   {article.data.title}
                 </strong>
 
-                <small class="mt-1 block text-[10px] text-muted">
+                <small class="mt-1 block text-[9px] tracking-wide text-muted sm:text-[10px]">
                   {getDateLabel(article.data.date)}
                 </small>
               </span>
@@ -508,14 +514,14 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 
       {/* NEWSLETTER */}
-      <section class="bg-[#E0F2FE] p-6">
-        <div class="text-2xl text-navy" aria-hidden="true">✉</div>
+      <section class="bg-[rgba(155,114,203,0.10)] p-5 sm:p-6">
+        <div class="text-xl text-navy sm:text-2xl" aria-hidden="true">✉</div>
 
-        <h2 class="editorial mt-3 text-3xl leading-tight text-ink">
+        <h2 class="editorial mt-3 text-[26px] leading-[1.08] text-ink sm:text-3xl">
           {lang === 'id' ? 'Berlangganan Newsletter' : lang === 'ko' ? '뉴스레터 구독' : 'Subscribe to Our Newsletter'}
         </h2>
 
-        <p class="mt-3 text-xs leading-6 text-muted">
+        <p class="mt-3 text-[13px] leading-6 text-muted sm:text-sm">
           {lang === 'id'
             ? 'Dapatkan artikel terbaru, pembaruan produk, dan wawasan industri.'
             : lang === 'ko'
@@ -531,12 +537,12 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
             type="email"
             required
             placeholder="Enter your email"
-            class="w-full border border-line bg-white px-3 py-3 text-xs outline-none focus:border-navy"
+            class="w-full border border-line bg-white px-3 py-3 text-[11px] outline-none focus:border-navy sm:text-xs"
           />
 
           <button
             type="submit"
-            class="w-full bg-navy px-5 py-3 text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
+            class="w-full bg-navy px-5 py-3 text-[10px] font-semibold uppercase tracking-[.12em] !text-white transition hover:bg-ink hover:!text-white sm:text-xs"
           >
             {lang === 'id' ? 'Berlangganan' : lang === 'ko' ? '구독하기' : 'Subscribe'} →
           </button>
@@ -551,14 +557,14 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 {/* COMMON PROBLEMS */}
 {common_problems && (
-  <section id="common-problems" class="bg-[#E0F2FE] py-16 lg:py-20">
+  <section id="common-problems" class="relative isolate bg-transparent py-14 sm:py-16 lg:py-20 before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:content-['']" style="--surface-diagonal: #E0F2FE;">
     <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
-      <div class="mb-10 max-w-3xl">
-        <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+      <div class="mb-8 max-w-3xl sm:mb-10">
+        <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
           {common_problems.eyebrow}
         </p>
 
-        <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+        <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
           {common_problems.title}
         </h2>
       </div>
@@ -567,8 +573,8 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
         {common_problems.items.map((prob: any, index: number) => (
           <article class="border-b border-line py-7 sm:px-7">
             <span class="editorial text-3xl text-navy/50">0{index + 1}</span>
-            <h3 class="mt-4 text-lg font-bold text-ink">{prob.title}</h3>
-            <p class="mt-3 text-sm leading-7 text-muted">{prob.desc}</p>
+            <h3 class="mt-4 text-base font-semibold text-ink sm:text-lg">{prob.title}</h3>
+            <p class="mt-3 text-[13px] leading-7 text-muted sm:text-sm">{prob.desc}</p>
           </article>
         ))}
       </div>
@@ -579,19 +585,19 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 {/* APPLICATIONS */}
 {applications && (
-  <section id="applications" class="bg-white py-16 lg:py-20">
+  <section id="applications" class="bg-white py-14 sm:py-16 lg:py-20">
     <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
-      <div class="mb-10 max-w-3xl">
-        <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+      <div class="mb-8 max-w-3xl sm:mb-10">
+        <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
           {applications.eyebrow}
         </p>
 
-        <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+        <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
           {applications.title}
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
         {applications.items.map((app: any) => (
           <article
             class="case-card js-lightbox-trigger group min-w-0 cursor-pointer"
@@ -602,34 +608,34 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
             tabindex="0"
             aria-label={`View image: ${app.title}`}
           >
-            <div class="relative overflow-hidden border border-line bg-[#F5FAFD]">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border border-line bg-[#F5FAFD]">
               <img
                 src={app.image}
                 alt={app.title}
                 loading="lazy"
                 decoding="async"
-                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                class="block h-full w-full object-cover object-center transition duration-500 group-hover:scale-[1.04]"
               />
 
               {app.location && (
-                <span class="absolute bottom-3 left-3 bg-white px-3 py-2 text-[10px] font-bold text-navy">
+                <span class="absolute bottom-3 left-3 bg-white px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[.1em] text-navy sm:py-2 sm:text-[10px]">
                   {app.location}
                 </span>
               )}
             </div>
 
-            <div class="border-b border-line py-5">
+            <div class="border-b border-line py-4 sm:py-5">
               {app.category && (
-                <p class="mb-2 text-[10px] font-bold uppercase tracking-wider text-navy">
+                <p class="mb-2 text-[9px] font-semibold uppercase tracking-[.14em] text-navy sm:text-[10px]">
                   {app.category}
                 </p>
               )}
 
-              <h3 class="text-base font-bold text-ink transition group-hover:text-navy">
+              <h3 class="text-base font-semibold leading-snug text-ink transition group-hover:text-navy sm:text-lg">
                 {app.title}
               </h3>
 
-              <p class="mt-2 text-xs leading-6 text-muted">
+              <p class="mt-2 text-[13px] leading-6 text-muted sm:text-sm">
                 {app.desc}
               </p>
             </div>
@@ -643,36 +649,36 @@ const nextLabel = lang === "id" ? "Selanjutnya" : lang === "ko" ? "다음" : "Ne
 
 {/* DECISION GUIDE */}
 {decision_steps && (
-  <section id="decision-guide" class="bg-[#E0F2FE] py-16 lg:py-20">
+  <section id="decision-guide" class="relative isolate bg-transparent py-14 sm:py-16 lg:py-20 before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:skew-y-[-8deg] before:bg-[var(--surface-diagonal)] before:content-['']" style="--surface-diagonal: rgba(155, 114, 203, 0.10);">
     <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-10">
-      <div class="mb-10 max-w-3xl">
-        <p class="eyebrow text-[10px] font-extrabold uppercase text-navy">
+      <div class="mb-8 max-w-3xl sm:mb-10">
+        <p class="eyebrow text-[10px] font-semibold uppercase tracking-[.28em] text-navy sm:text-[11px]">
           {decision_steps.eyebrow}
         </p>
 
-        <h2 class="editorial mt-3 text-4xl leading-tight text-ink sm:text-5xl">
+        <h2 class="editorial mt-3 text-3xl leading-[1.08] tracking-[-.01em] text-ink sm:text-4xl lg:text-5xl">
           {decision_steps.title}
         </h2>
       </div>
 
       <div class="grid grid-cols-1 border-t border-line sm:grid-cols-3">
         {decision_steps.steps.map((st: any) => (
-          <article class="border-b border-line py-7 sm:px-6">
-            <span class="editorial text-4xl text-navy/50">{st.step}</span>
-            <h3 class="mt-4 text-lg font-bold text-ink">{st.title}</h3>
-            <p class="mt-3 text-sm leading-7 text-muted">{st.desc}</p>
+          <article class="border-b border-line py-6 sm:px-6 sm:py-7">
+            <span class="editorial text-3xl text-navy/50 sm:text-4xl">{st.step}</span>
+            <h3 class="mt-4 text-base font-semibold text-ink sm:text-lg">{st.title}</h3>
+            <p class="mt-3 text-[13px] leading-7 text-muted sm:text-sm">{st.desc}</p>
           </article>
         ))}
       </div>
 
-      <div class="mt-9 flex flex-col gap-5 border-t border-line pt-7 sm:flex-row sm:items-center sm:justify-between">
-        <p class="max-w-2xl text-sm leading-7 text-muted">
+      <div class="mt-8 flex flex-col gap-5 border-t border-line pt-6 sm:mt-9 sm:flex-row sm:items-center sm:justify-between sm:pt-7">
+        <p class="max-w-2xl text-[13px] leading-7 text-muted sm:text-sm">
           {decision_steps.note}
         </p>
 
         <a
           href={getLocalizedPath("/contact/", lang)}
-          class="inline-flex w-fit items-center gap-3 bg-navy px-6 py-4 text-xs font-bold !text-white transition hover:bg-ink hover:!text-white"
+          class="inline-flex min-h-11 w-fit items-center gap-3 bg-navy px-5 py-3 text-[10px] font-semibold uppercase tracking-[.12em] !text-white transition hover:bg-ink hover:!text-white sm:min-h-12 sm:px-6 sm:py-4 sm:text-xs"
         >
           {decision_steps.action_text}
           <span class="!text-white">↗</span>

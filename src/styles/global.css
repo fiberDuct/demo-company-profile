@@ -20,6 +20,19 @@
   --font-editorial: "Cormorant Garamond", serif;
 }
 
+.band-featured {
+  position: relative;
+  isolation: isolate;
+}
+
+.band-featured::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--surface-diagonal);
+  transform: skewY(-8deg);
+  z-index: -1;
+}
 /* Google Fonts are loaded in the main Layout.astro <head>. */
 
 @layer base {

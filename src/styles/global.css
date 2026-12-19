@@ -30,10 +30,11 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--surface-diagonal);
+  background: var(--surface-diagonal, #F0EAF8);
   transform: skewY(-8deg);
   transform-origin: center center;
   z-index: -1;
+  pointer-events: none;
 }
 /* Google Fonts are loaded in the main Layout.astro <head>. */
 

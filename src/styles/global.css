@@ -36,6 +36,18 @@
   z-index: -1;
   pointer-events: none;
 }
+
+.band-featured::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: #D6E4EF;
+  z-index: 2;
+  pointer-events: none;
+}
 /* Google Fonts are loaded in the main Layout.astro <head>. */
 
 @layer base {
